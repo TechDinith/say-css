@@ -37,8 +37,8 @@
 <!-- HERO -->
 <section id="hero" class="container section text-center">
   <div class="animate-fade-in">
-    <span class="badge badge-secondary mb-4">v2.0 - Modern by default</span>
-    <h1 class="text-5xl md:text-7xl font-bold tracking-tight mb-6 text-neutral-900 dark:text-neutral-100">
+    <span class="badge badge-secondary mb-4">v0.1.0 - First public release</span>
+    <h1 class="text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight mb-6 text-neutral-900 dark:text-neutral-100">
       Build modern UIs with less code
     </h1>
     <p class="text-xl text-neutral-600 dark:text-neutral-400 max-w-2xl mx-auto leading-relaxed mb-10">
@@ -49,10 +49,10 @@
       <button class="btn btn-outline btn-lg">View components</button>
     </div>
     <div class="cluster justify-center gap-6 text-sm text-neutral-500 dark:text-neutral-400">
-      <span>4kb gzipped</span>
-      <span>30+ themes</span>
-      <span>WCAG AA+</span>
-      <span>Dark-first</span>
+      <span>1 file, zero config</span>
+      <span>20+ OKLCH scales</span>
+      <span>AA contrast tokens</span>
+      <span>Zero runtime JS</span>
     </div>
   </div>
 </section>
@@ -216,18 +216,18 @@
     <div class="card card-body">
       <h3 class="font-bold mb-2">Vite plugin</h3>
       <p class="text-sm text-neutral-600 dark:text-neutral-400 mb-3">Zero-config. Base CSS + JIT injected automatically.</p>
-      <pre class="text-xs"><code>import sayCss from "@say-css/core/vite";
+      <pre class="text-xs overflow-x-auto"><code>import sayCss from "@say-css/core/vite";
 export default { plugins: [sayCss()] };</code></pre>
     </div>
     <div class="card card-body">
       <h3 class="font-bold mb-2">TypeScript</h3>
       <p class="text-sm text-neutral-600 dark:text-neutral-400 mb-3">Full autocomplete for every class name.</p>
-      <pre class="text-xs"><code>import type { SayClass } from "@say-css/core";</code></pre>
+      <pre class="text-xs overflow-x-auto"><code>import type { SayClass } from "@say-css/core";</code></pre>
     </div>
     <div class="card card-body">
       <h3 class="font-bold mb-2">Customize</h3>
       <p class="text-sm text-neutral-600 dark:text-neutral-400 mb-3">Override --say-* variables anywhere, even inline.</p>
-      <pre class="text-xs"><code>:root { --say-color-primary-500: coral; }</code></pre>
+      <pre class="text-xs overflow-x-auto"><code>:root { --say-color-primary-500: coral; }</code></pre>
     </div>
   </div>
 </section>

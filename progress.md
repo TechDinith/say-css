@@ -11,7 +11,7 @@ step not marked DONE.
 - BLOCKED: needs decision
 
 ## Current step
-Phase 2 in progress — styled components & design primitives added
+Phase 3 — first public release prep (npm publish guide + package README)
 
 ## Phase 1 steps
 
@@ -38,6 +38,15 @@ Phase 2 in progress — styled components & design primitives added
 - Styled reusable components (btn, card, modal, etc.) using data-* variants
 - Themes package
 - Plugin system
+
+## Phase 3 — release
+| # | Step | Status |
+|---|------|--------|
+| 1 | Package metadata, exports, `files` allowlist, `publishConfig.access` | DONE |
+| 2 | npm landing-page README (install, utilities, components, theming, FAQ) | DONE |
+| 3 | Manual publish walkthrough (`PUBLISHING.md`) | DONE |
+| 4 | Layer order: utilities now override components | DONE |
+| 5 | Create/claim the `say-css` npm org and run `npm publish` | TODO (manual) |
 
 ## Notes / decisions
 - npm scope: @say-css (core package @say-css/core)

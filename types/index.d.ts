@@ -337,6 +337,72 @@ export type SayClass =
   "-right-80" | 
   "-right-9" | 
   "-right-96" | 
+  "-space-x-0.5" | 
+  "-space-x-1" | 
+  "-space-x-1.5" | 
+  "-space-x-10" | 
+  "-space-x-11" | 
+  "-space-x-12" | 
+  "-space-x-14" | 
+  "-space-x-16" | 
+  "-space-x-2" | 
+  "-space-x-2.5" | 
+  "-space-x-20" | 
+  "-space-x-24" | 
+  "-space-x-28" | 
+  "-space-x-3" | 
+  "-space-x-3.5" | 
+  "-space-x-32" | 
+  "-space-x-36" | 
+  "-space-x-4" | 
+  "-space-x-40" | 
+  "-space-x-44" | 
+  "-space-x-48" | 
+  "-space-x-5" | 
+  "-space-x-52" | 
+  "-space-x-56" | 
+  "-space-x-6" | 
+  "-space-x-60" | 
+  "-space-x-64" | 
+  "-space-x-7" | 
+  "-space-x-72" | 
+  "-space-x-8" | 
+  "-space-x-80" | 
+  "-space-x-9" | 
+  "-space-x-96" | 
+  "-space-y-0.5" | 
+  "-space-y-1" | 
+  "-space-y-1.5" | 
+  "-space-y-10" | 
+  "-space-y-11" | 
+  "-space-y-12" | 
+  "-space-y-14" | 
+  "-space-y-16" | 
+  "-space-y-2" | 
+  "-space-y-2.5" | 
+  "-space-y-20" | 
+  "-space-y-24" | 
+  "-space-y-28" | 
+  "-space-y-3" | 
+  "-space-y-3.5" | 
+  "-space-y-32" | 
+  "-space-y-36" | 
+  "-space-y-4" | 
+  "-space-y-40" | 
+  "-space-y-44" | 
+  "-space-y-48" | 
+  "-space-y-5" | 
+  "-space-y-52" | 
+  "-space-y-56" | 
+  "-space-y-6" | 
+  "-space-y-60" | 
+  "-space-y-64" | 
+  "-space-y-7" | 
+  "-space-y-72" | 
+  "-space-y-8" | 
+  "-space-y-80" | 
+  "-space-y-9" | 
+  "-space-y-96" | 
   "-top-0.5" | 
   "-top-1" | 
   "-top-1.5" | 
@@ -441,22 +507,30 @@ export type SayClass =
   "01em;" | 
   "04)," | 
   "04);" | 
+  "04;" | 
+  "05)" | 
   "05);" | 
   "05;" | 
   "05;--say-tw-scale-y:1" | 
   "05;transform:scale(1" | 
   "06);" | 
+  "0625rem;" | 
   "08)," | 
+  "1)" | 
   "1);" | 
   "125rem" | 
   "125rem);" | 
   "125rem;" | 
   "125rem;margin-bottom:-0" | 
   "125rem;margin-right:-0" | 
+  "14" | 
   "15em" | 
+  "15s;" | 
+  "16" | 
   "1;" | 
   "1;--say-tw-scale-y:1" | 
   "1;transform:scale(1" | 
+  "2" | 
   "2,1)" | 
   "2,1);" | 
   "25);" | 
@@ -812,6 +886,72 @@ export type SayClass =
   "2xl:-right-80" | 
   "2xl:-right-9" | 
   "2xl:-right-96" | 
+  "2xl:-space-x-0.5" | 
+  "2xl:-space-x-1" | 
+  "2xl:-space-x-1.5" | 
+  "2xl:-space-x-10" | 
+  "2xl:-space-x-11" | 
+  "2xl:-space-x-12" | 
+  "2xl:-space-x-14" | 
+  "2xl:-space-x-16" | 
+  "2xl:-space-x-2" | 
+  "2xl:-space-x-2.5" | 
+  "2xl:-space-x-20" | 
+  "2xl:-space-x-24" | 
+  "2xl:-space-x-28" | 
+  "2xl:-space-x-3" | 
+  "2xl:-space-x-3.5" | 
+  "2xl:-space-x-32" | 
+  "2xl:-space-x-36" | 
+  "2xl:-space-x-4" | 
+  "2xl:-space-x-40" | 
+  "2xl:-space-x-44" | 
+  "2xl:-space-x-48" | 
+  "2xl:-space-x-5" | 
+  "2xl:-space-x-52" | 
+  "2xl:-space-x-56" | 
+  "2xl:-space-x-6" | 
+  "2xl:-space-x-60" | 
+  "2xl:-space-x-64" | 
+  "2xl:-space-x-7" | 
+  "2xl:-space-x-72" | 
+  "2xl:-space-x-8" | 
+  "2xl:-space-x-80" | 
+  "2xl:-space-x-9" | 
+  "2xl:-space-x-96" | 
+  "2xl:-space-y-0.5" | 
+  "2xl:-space-y-1" | 
+  "2xl:-space-y-1.5" | 
+  "2xl:-space-y-10" | 
+  "2xl:-space-y-11" | 
+  "2xl:-space-y-12" | 
+  "2xl:-space-y-14" | 
+  "2xl:-space-y-16" | 
+  "2xl:-space-y-2" | 
+  "2xl:-space-y-2.5" | 
+  "2xl:-space-y-20" | 
+  "2xl:-space-y-24" | 
+  "2xl:-space-y-28" | 
+  "2xl:-space-y-3" | 
+  "2xl:-space-y-3.5" | 
+  "2xl:-space-y-32" | 
+  "2xl:-space-y-36" | 
+  "2xl:-space-y-4" | 
+  "2xl:-space-y-40" | 
+  "2xl:-space-y-44" | 
+  "2xl:-space-y-48" | 
+  "2xl:-space-y-5" | 
+  "2xl:-space-y-52" | 
+  "2xl:-space-y-56" | 
+  "2xl:-space-y-6" | 
+  "2xl:-space-y-60" | 
+  "2xl:-space-y-64" | 
+  "2xl:-space-y-7" | 
+  "2xl:-space-y-72" | 
+  "2xl:-space-y-8" | 
+  "2xl:-space-y-80" | 
+  "2xl:-space-y-9" | 
+  "2xl:-space-y-96" | 
   "2xl:-top-0.5" | 
   "2xl:-top-1" | 
   "2xl:-top-1.5" | 
@@ -978,6 +1118,7 @@ export type SayClass =
   "2xl:bg-amber-800" | 
   "2xl:bg-amber-900" | 
   "2xl:bg-amber-950" | 
+  "2xl:bg-black" | 
   "2xl:bg-blue-100" | 
   "2xl:bg-blue-200" | 
   "2xl:bg-blue-300" | 
@@ -1112,6 +1253,17 @@ export type SayClass =
   "2xl:bg-pink-800" | 
   "2xl:bg-pink-900" | 
   "2xl:bg-pink-950" | 
+  "2xl:bg-primary-100" | 
+  "2xl:bg-primary-200" | 
+  "2xl:bg-primary-300" | 
+  "2xl:bg-primary-400" | 
+  "2xl:bg-primary-50" | 
+  "2xl:bg-primary-500" | 
+  "2xl:bg-primary-600" | 
+  "2xl:bg-primary-700" | 
+  "2xl:bg-primary-800" | 
+  "2xl:bg-primary-900" | 
+  "2xl:bg-primary-950" | 
   "2xl:bg-purple-100" | 
   "2xl:bg-purple-200" | 
   "2xl:bg-purple-300" | 
@@ -1203,6 +1355,7 @@ export type SayClass =
   "2xl:bg-violet-900" | 
   "2xl:bg-violet-950" | 
   "2xl:bg-warning" | 
+  "2xl:bg-white" | 
   "2xl:bg-yellow-100" | 
   "2xl:bg-yellow-200" | 
   "2xl:bg-yellow-300" | 
@@ -1252,6 +1405,7 @@ export type SayClass =
   "2xl:border-amber-950" | 
   "2xl:border-b" | 
   "2xl:border-b-0" | 
+  "2xl:border-black" | 
   "2xl:border-blue-100" | 
   "2xl:border-blue-200" | 
   "2xl:border-blue-300" | 
@@ -1384,6 +1538,17 @@ export type SayClass =
   "2xl:border-pink-800" | 
   "2xl:border-pink-900" | 
   "2xl:border-pink-950" | 
+  "2xl:border-primary-100" | 
+  "2xl:border-primary-200" | 
+  "2xl:border-primary-300" | 
+  "2xl:border-primary-400" | 
+  "2xl:border-primary-50" | 
+  "2xl:border-primary-500" | 
+  "2xl:border-primary-600" | 
+  "2xl:border-primary-700" | 
+  "2xl:border-primary-800" | 
+  "2xl:border-primary-900" | 
+  "2xl:border-primary-950" | 
   "2xl:border-purple-100" | 
   "2xl:border-purple-200" | 
   "2xl:border-purple-300" | 
@@ -1481,6 +1646,7 @@ export type SayClass =
   "2xl:border-violet-900" | 
   "2xl:border-violet-950" | 
   "2xl:border-warning" | 
+  "2xl:border-white" | 
   "2xl:border-yellow-100" | 
   "2xl:border-yellow-200" | 
   "2xl:border-yellow-300" | 
@@ -1681,6 +1847,7 @@ export type SayClass =
   "2xl:from-amber-800" | 
   "2xl:from-amber-900" | 
   "2xl:from-amber-950" | 
+  "2xl:from-black" | 
   "2xl:from-blue-100" | 
   "2xl:from-blue-200" | 
   "2xl:from-blue-300" | 
@@ -1805,6 +1972,17 @@ export type SayClass =
   "2xl:from-pink-900" | 
   "2xl:from-pink-950" | 
   "2xl:from-primary" | 
+  "2xl:from-primary-100" | 
+  "2xl:from-primary-200" | 
+  "2xl:from-primary-300" | 
+  "2xl:from-primary-400" | 
+  "2xl:from-primary-50" | 
+  "2xl:from-primary-500" | 
+  "2xl:from-primary-600" | 
+  "2xl:from-primary-700" | 
+  "2xl:from-primary-800" | 
+  "2xl:from-primary-900" | 
+  "2xl:from-primary-950" | 
   "2xl:from-purple-100" | 
   "2xl:from-purple-200" | 
   "2xl:from-purple-300" | 
@@ -1895,6 +2073,7 @@ export type SayClass =
   "2xl:from-violet-900" | 
   "2xl:from-violet-950" | 
   "2xl:from-warning" | 
+  "2xl:from-white" | 
   "2xl:from-yellow-100" | 
   "2xl:from-yellow-200" | 
   "2xl:from-yellow-300" | 
@@ -2210,11 +2389,30 @@ export type SayClass =
   "2xl:max-h-full" | 
   "2xl:max-h-max" | 
   "2xl:max-h-min" | 
+  "2xl:max-h-screen" | 
   "2xl:max-w-0" | 
+  "2xl:max-w-2xl" | 
+  "2xl:max-w-3xl" | 
+  "2xl:max-w-4xl" | 
+  "2xl:max-w-5xl" | 
+  "2xl:max-w-6xl" | 
+  "2xl:max-w-7xl" | 
   "2xl:max-w-fit" | 
   "2xl:max-w-full" | 
+  "2xl:max-w-lg" | 
   "2xl:max-w-max" | 
+  "2xl:max-w-md" | 
   "2xl:max-w-min" | 
+  "2xl:max-w-none" | 
+  "2xl:max-w-prose" | 
+  "2xl:max-w-screen-2xl" | 
+  "2xl:max-w-screen-lg" | 
+  "2xl:max-w-screen-md" | 
+  "2xl:max-w-screen-sm" | 
+  "2xl:max-w-screen-xl" | 
+  "2xl:max-w-sm" | 
+  "2xl:max-w-xl" | 
+  "2xl:max-w-xs" | 
   "2xl:mb-0" | 
   "2xl:mb-0.5" | 
   "2xl:mb-1" | 
@@ -2256,6 +2454,7 @@ export type SayClass =
   "2xl:min-h-full" | 
   "2xl:min-h-max" | 
   "2xl:min-h-min" | 
+  "2xl:min-h-screen" | 
   "2xl:min-w-0" | 
   "2xl:min-w-fit" | 
   "2xl:min-w-full" | 
@@ -2806,6 +3005,7 @@ export type SayClass =
   "2xl:right-9" | 
   "2xl:right-96" | 
   "2xl:right-px" | 
+  "2xl:ring" | 
   "2xl:ring-0" | 
   "2xl:ring-1" | 
   "2xl:ring-2" | 
@@ -2822,6 +3022,7 @@ export type SayClass =
   "2xl:ring-amber-800" | 
   "2xl:ring-amber-900" | 
   "2xl:ring-amber-950" | 
+  "2xl:ring-black" | 
   "2xl:ring-blue-100" | 
   "2xl:ring-blue-200" | 
   "2xl:ring-blue-300" | 
@@ -2949,6 +3150,17 @@ export type SayClass =
   "2xl:ring-pink-800" | 
   "2xl:ring-pink-900" | 
   "2xl:ring-pink-950" | 
+  "2xl:ring-primary-100" | 
+  "2xl:ring-primary-200" | 
+  "2xl:ring-primary-300" | 
+  "2xl:ring-primary-400" | 
+  "2xl:ring-primary-50" | 
+  "2xl:ring-primary-500" | 
+  "2xl:ring-primary-600" | 
+  "2xl:ring-primary-700" | 
+  "2xl:ring-primary-800" | 
+  "2xl:ring-primary-900" | 
+  "2xl:ring-primary-950" | 
   "2xl:ring-purple-100" | 
   "2xl:ring-purple-200" | 
   "2xl:ring-purple-300" | 
@@ -3037,6 +3249,7 @@ export type SayClass =
   "2xl:ring-violet-800" | 
   "2xl:ring-violet-900" | 
   "2xl:ring-violet-950" | 
+  "2xl:ring-white" | 
   "2xl:ring-yellow-100" | 
   "2xl:ring-yellow-200" | 
   "2xl:ring-yellow-300" | 
@@ -3218,6 +3431,76 @@ export type SayClass =
   "2xl:snap-start" | 
   "2xl:snap-x" | 
   "2xl:snap-y" | 
+  "2xl:space-x-0" | 
+  "2xl:space-x-0.5" | 
+  "2xl:space-x-1" | 
+  "2xl:space-x-1.5" | 
+  "2xl:space-x-10" | 
+  "2xl:space-x-11" | 
+  "2xl:space-x-12" | 
+  "2xl:space-x-14" | 
+  "2xl:space-x-16" | 
+  "2xl:space-x-2" | 
+  "2xl:space-x-2.5" | 
+  "2xl:space-x-20" | 
+  "2xl:space-x-24" | 
+  "2xl:space-x-28" | 
+  "2xl:space-x-3" | 
+  "2xl:space-x-3.5" | 
+  "2xl:space-x-32" | 
+  "2xl:space-x-36" | 
+  "2xl:space-x-4" | 
+  "2xl:space-x-40" | 
+  "2xl:space-x-44" | 
+  "2xl:space-x-48" | 
+  "2xl:space-x-5" | 
+  "2xl:space-x-52" | 
+  "2xl:space-x-56" | 
+  "2xl:space-x-6" | 
+  "2xl:space-x-60" | 
+  "2xl:space-x-64" | 
+  "2xl:space-x-7" | 
+  "2xl:space-x-72" | 
+  "2xl:space-x-8" | 
+  "2xl:space-x-80" | 
+  "2xl:space-x-9" | 
+  "2xl:space-x-96" | 
+  "2xl:space-x-px" | 
+  "2xl:space-y-0" | 
+  "2xl:space-y-0.5" | 
+  "2xl:space-y-1" | 
+  "2xl:space-y-1.5" | 
+  "2xl:space-y-10" | 
+  "2xl:space-y-11" | 
+  "2xl:space-y-12" | 
+  "2xl:space-y-14" | 
+  "2xl:space-y-16" | 
+  "2xl:space-y-2" | 
+  "2xl:space-y-2.5" | 
+  "2xl:space-y-20" | 
+  "2xl:space-y-24" | 
+  "2xl:space-y-28" | 
+  "2xl:space-y-3" | 
+  "2xl:space-y-3.5" | 
+  "2xl:space-y-32" | 
+  "2xl:space-y-36" | 
+  "2xl:space-y-4" | 
+  "2xl:space-y-40" | 
+  "2xl:space-y-44" | 
+  "2xl:space-y-48" | 
+  "2xl:space-y-5" | 
+  "2xl:space-y-52" | 
+  "2xl:space-y-56" | 
+  "2xl:space-y-6" | 
+  "2xl:space-y-60" | 
+  "2xl:space-y-64" | 
+  "2xl:space-y-7" | 
+  "2xl:space-y-72" | 
+  "2xl:space-y-8" | 
+  "2xl:space-y-80" | 
+  "2xl:space-y-9" | 
+  "2xl:space-y-96" | 
+  "2xl:space-y-px" | 
   "2xl:static" | 
   "2xl:sticky" | 
   "2xl:table" | 
@@ -3245,6 +3528,7 @@ export type SayClass =
   "2xl:text-amber-900" | 
   "2xl:text-amber-950" | 
   "2xl:text-base" | 
+  "2xl:text-black" | 
   "2xl:text-blue-100" | 
   "2xl:text-blue-200" | 
   "2xl:text-blue-300" | 
@@ -3377,6 +3661,17 @@ export type SayClass =
   "2xl:text-pink-800" | 
   "2xl:text-pink-900" | 
   "2xl:text-pink-950" | 
+  "2xl:text-primary-100" | 
+  "2xl:text-primary-200" | 
+  "2xl:text-primary-300" | 
+  "2xl:text-primary-400" | 
+  "2xl:text-primary-50" | 
+  "2xl:text-primary-500" | 
+  "2xl:text-primary-600" | 
+  "2xl:text-primary-700" | 
+  "2xl:text-primary-800" | 
+  "2xl:text-primary-900" | 
+  "2xl:text-primary-950" | 
   "2xl:text-purple-100" | 
   "2xl:text-purple-200" | 
   "2xl:text-purple-300" | 
@@ -3471,6 +3766,7 @@ export type SayClass =
   "2xl:text-violet-900" | 
   "2xl:text-violet-950" | 
   "2xl:text-warning" | 
+  "2xl:text-white" | 
   "2xl:text-xl" | 
   "2xl:text-xs" | 
   "2xl:text-yellow-100" | 
@@ -3506,6 +3802,7 @@ export type SayClass =
   "2xl:to-amber-800" | 
   "2xl:to-amber-900" | 
   "2xl:to-amber-950" | 
+  "2xl:to-black" | 
   "2xl:to-blue-100" | 
   "2xl:to-blue-200" | 
   "2xl:to-blue-300" | 
@@ -3630,6 +3927,17 @@ export type SayClass =
   "2xl:to-pink-900" | 
   "2xl:to-pink-950" | 
   "2xl:to-primary" | 
+  "2xl:to-primary-100" | 
+  "2xl:to-primary-200" | 
+  "2xl:to-primary-300" | 
+  "2xl:to-primary-400" | 
+  "2xl:to-primary-50" | 
+  "2xl:to-primary-500" | 
+  "2xl:to-primary-600" | 
+  "2xl:to-primary-700" | 
+  "2xl:to-primary-800" | 
+  "2xl:to-primary-900" | 
+  "2xl:to-primary-950" | 
   "2xl:to-purple-100" | 
   "2xl:to-purple-200" | 
   "2xl:to-purple-300" | 
@@ -3720,6 +4028,7 @@ export type SayClass =
   "2xl:to-violet-900" | 
   "2xl:to-violet-950" | 
   "2xl:to-warning" | 
+  "2xl:to-white" | 
   "2xl:to-yellow-100" | 
   "2xl:to-yellow-200" | 
   "2xl:to-yellow-300" | 
@@ -3953,6 +4262,7 @@ export type SayClass =
   "2xl:z-40" | 
   "2xl:z-50" | 
   "2xl:z-auto" | 
+  "3" | 
   "333333%;" | 
   "35s" | 
   "375;" | 
@@ -3961,18 +4271,30 @@ export type SayClass =
   "375rem;" | 
   "375rem;margin-bottom:-0" | 
   "375rem;margin-right:-0" | 
+  "38" | 
   "3;" | 
+  "3s" | 
+  "3s;" | 
+  "4" | 
   "4,0,0" | 
+  "42" | 
+  "44" | 
+  "45" | 
+  "48" | 
   "4;" | 
   "4em;" | 
   "4s" | 
+  "5" | 
   "5);" | 
+  "52" | 
   "5625rem" | 
+  "58" | 
   "5;" | 
   "5;--say-tw-scale-y:0" | 
   "5;--say-tw-scale-y:1" | 
   "5;transform:scale(0" | 
   "5;transform:scale(1" | 
+  "5rem" | 
   "5rem);" | 
   "5rem;" | 
   "5rem;margin-bottom:-0" | 
@@ -3984,7 +4306,10 @@ export type SayClass =
   "5rem;margin-right:-2" | 
   "5rem;margin-right:-3" | 
   "5s" | 
+  "6" | 
+  "6);" | 
   "6,1)" | 
+  "62" | 
   "625;" | 
   "625rem" | 
   "625rem);" | 
@@ -3993,6 +4318,7 @@ export type SayClass =
   "625rem;margin-right:-0" | 
   "666667%;" | 
   "6;" | 
+  "6s" | 
   "75);" | 
   "75;" | 
   "75;--say-tw-scale-y:0" | 
@@ -4015,7 +4341,9 @@ export type SayClass =
   "875rem;margin-right:-0" | 
   "8;" | 
   "8s" | 
+  "9'" | 
   "9);" | 
+  "9375rem;" | 
   "95);" | 
   "95;" | 
   "95;--say-tw-scale-y:0" | 
@@ -4027,7 +4355,22 @@ export type SayClass =
   "9;transform:scale(0" | 
   "9em;" | 
   "absolute" | 
+  "accordion" | 
+  "accordion-content" | 
+  "accordion-item" | 
+  "accordion-item[open]" | 
+  "accordion-trigger" | 
   "active" | 
+  "active:scale-0:active" | 
+  "active:scale-100:active" | 
+  "active:scale-105:active" | 
+  "active:scale-110:active" | 
+  "active:scale-125:active" | 
+  "active:scale-150:active" | 
+  "active:scale-50:active" | 
+  "active:scale-75:active" | 
+  "active:scale-90:active" | 
+  "active:scale-95:active" | 
   "alert" | 
   "alert-danger" | 
   "alert-danger," | 
@@ -4038,6 +4381,8 @@ export type SayClass =
   "alert-title" | 
   "alert-warning" | 
   "alert-warning," | 
+  "anchor" | 
+  "anchored" | 
   "animate-bounce" | 
   "animate-fade-in" | 
   "animate-none" | 
@@ -4046,6 +4391,7 @@ export type SayClass =
   "animate-scale-in" | 
   "animate-slide-up" | 
   "animate-spin" | 
+  "app-shell" | 
   "appearance-auto" | 
   "appearance-none" | 
   "aspect-auto" | 
@@ -4064,6 +4410,7 @@ export type SayClass =
   "backdrop-blur-sm" | 
   "backdrop-blur-xl" | 
   "badge" | 
+  "badge," | 
   "badge-danger" | 
   "badge-danger," | 
   "badge-info" | 
@@ -4128,6 +4475,7 @@ export type SayClass =
   "bg-amber-800" | 
   "bg-amber-900" | 
   "bg-amber-950" | 
+  "bg-black" | 
   "bg-blue-100" | 
   "bg-blue-200" | 
   "bg-blue-300" | 
@@ -4262,6 +4610,17 @@ export type SayClass =
   "bg-pink-800" | 
   "bg-pink-900" | 
   "bg-pink-950" | 
+  "bg-primary-100" | 
+  "bg-primary-200" | 
+  "bg-primary-300" | 
+  "bg-primary-400" | 
+  "bg-primary-50" | 
+  "bg-primary-500" | 
+  "bg-primary-600" | 
+  "bg-primary-700" | 
+  "bg-primary-800" | 
+  "bg-primary-900" | 
+  "bg-primary-950" | 
   "bg-purple-100" | 
   "bg-purple-200" | 
   "bg-purple-300" | 
@@ -4353,6 +4712,7 @@ export type SayClass =
   "bg-violet-900" | 
   "bg-violet-950" | 
   "bg-warning" | 
+  "bg-white" | 
   "bg-yellow-100" | 
   "bg-yellow-200" | 
   "bg-yellow-300" | 
@@ -4402,6 +4762,7 @@ export type SayClass =
   "border-amber-950" | 
   "border-b" | 
   "border-b-0" | 
+  "border-black" | 
   "border-blue-100" | 
   "border-blue-200" | 
   "border-blue-300" | 
@@ -4534,6 +4895,17 @@ export type SayClass =
   "border-pink-800" | 
   "border-pink-900" | 
   "border-pink-950" | 
+  "border-primary-100" | 
+  "border-primary-200" | 
+  "border-primary-300" | 
+  "border-primary-400" | 
+  "border-primary-50" | 
+  "border-primary-500" | 
+  "border-primary-600" | 
+  "border-primary-700" | 
+  "border-primary-800" | 
+  "border-primary-900" | 
+  "border-primary-950" | 
   "border-purple-100" | 
   "border-purple-200" | 
   "border-purple-300" | 
@@ -4631,6 +5003,7 @@ export type SayClass =
   "border-violet-900" | 
   "border-violet-950" | 
   "border-warning" | 
+  "border-white" | 
   "border-yellow-100" | 
   "border-yellow-200" | 
   "border-yellow-300" | 
@@ -4693,6 +5066,7 @@ export type SayClass =
   "break-normal" | 
   "break-words" | 
   "btn" | 
+  "btn," | 
   "btn-block" | 
   "btn-danger" | 
   "btn-danger:hover" | 
@@ -4717,6 +5091,7 @@ export type SayClass =
   "btn[aria-disabled=\"true\"]" | 
   "capitalize" | 
   "card" | 
+  "card," | 
   "card-body" | 
   "card-elevated" | 
   "card-footer" | 
@@ -4726,6 +5101,7 @@ export type SayClass =
   "card-interactive:hover" | 
   "card:hover" | 
   "center" | 
+  "chart-bar" | 
   "checkbox," | 
   "cluster" | 
   "col-auto" | 
@@ -4759,6 +5135,10 @@ export type SayClass =
   "col-start-7" | 
   "col-start-auto" | 
   "collapse" | 
+  "command-input" | 
+  "command-item" | 
+  "command-item:hover" | 
+  "command-palette" | 
   "components" | 
   "container" | 
   "container-inline" | 
@@ -4831,6 +5211,8 @@ export type SayClass =
   "dark:bg-amber-900," | 
   "dark:bg-amber-950" | 
   "dark:bg-amber-950," | 
+  "dark:bg-black" | 
+  "dark:bg-black," | 
   "dark:bg-blue-100" | 
   "dark:bg-blue-100," | 
   "dark:bg-blue-200" | 
@@ -5077,6 +5459,28 @@ export type SayClass =
   "dark:bg-pink-900," | 
   "dark:bg-pink-950" | 
   "dark:bg-pink-950," | 
+  "dark:bg-primary-100" | 
+  "dark:bg-primary-100," | 
+  "dark:bg-primary-200" | 
+  "dark:bg-primary-200," | 
+  "dark:bg-primary-300" | 
+  "dark:bg-primary-300," | 
+  "dark:bg-primary-400" | 
+  "dark:bg-primary-400," | 
+  "dark:bg-primary-50" | 
+  "dark:bg-primary-50," | 
+  "dark:bg-primary-500" | 
+  "dark:bg-primary-500," | 
+  "dark:bg-primary-600" | 
+  "dark:bg-primary-600," | 
+  "dark:bg-primary-700" | 
+  "dark:bg-primary-700," | 
+  "dark:bg-primary-800" | 
+  "dark:bg-primary-800," | 
+  "dark:bg-primary-900" | 
+  "dark:bg-primary-900," | 
+  "dark:bg-primary-950" | 
+  "dark:bg-primary-950," | 
   "dark:bg-purple-100" | 
   "dark:bg-purple-100," | 
   "dark:bg-purple-200" | 
@@ -5257,6 +5661,8 @@ export type SayClass =
   "dark:bg-violet-950," | 
   "dark:bg-warning" | 
   "dark:bg-warning," | 
+  "dark:bg-white" | 
+  "dark:bg-white," | 
   "dark:bg-yellow-100" | 
   "dark:bg-yellow-100," | 
   "dark:bg-yellow-200" | 
@@ -5301,6 +5707,8 @@ export type SayClass =
   "dark:bg-zinc-900," | 
   "dark:bg-zinc-950" | 
   "dark:bg-zinc-950," | 
+  "dark:block" | 
+  "dark:block," | 
   "dark:border-amber-100" | 
   "dark:border-amber-100," | 
   "dark:border-amber-200" | 
@@ -5323,6 +5731,8 @@ export type SayClass =
   "dark:border-amber-900," | 
   "dark:border-amber-950" | 
   "dark:border-amber-950," | 
+  "dark:border-black" | 
+  "dark:border-black," | 
   "dark:border-blue-100" | 
   "dark:border-blue-100," | 
   "dark:border-blue-200" | 
@@ -5569,6 +5979,28 @@ export type SayClass =
   "dark:border-pink-900," | 
   "dark:border-pink-950" | 
   "dark:border-pink-950," | 
+  "dark:border-primary-100" | 
+  "dark:border-primary-100," | 
+  "dark:border-primary-200" | 
+  "dark:border-primary-200," | 
+  "dark:border-primary-300" | 
+  "dark:border-primary-300," | 
+  "dark:border-primary-400" | 
+  "dark:border-primary-400," | 
+  "dark:border-primary-50" | 
+  "dark:border-primary-50," | 
+  "dark:border-primary-500" | 
+  "dark:border-primary-500," | 
+  "dark:border-primary-600" | 
+  "dark:border-primary-600," | 
+  "dark:border-primary-700" | 
+  "dark:border-primary-700," | 
+  "dark:border-primary-800" | 
+  "dark:border-primary-800," | 
+  "dark:border-primary-900" | 
+  "dark:border-primary-900," | 
+  "dark:border-primary-950" | 
+  "dark:border-primary-950," | 
   "dark:border-purple-100" | 
   "dark:border-purple-100," | 
   "dark:border-purple-200" | 
@@ -5749,6 +6181,8 @@ export type SayClass =
   "dark:border-violet-950," | 
   "dark:border-warning" | 
   "dark:border-warning," | 
+  "dark:border-white" | 
+  "dark:border-white," | 
   "dark:border-yellow-100" | 
   "dark:border-yellow-100," | 
   "dark:border-yellow-200" | 
@@ -5793,6 +6227,30 @@ export type SayClass =
   "dark:border-zinc-900," | 
   "dark:border-zinc-950" | 
   "dark:border-zinc-950," | 
+  "dark:contents" | 
+  "dark:contents," | 
+  "dark:flex" | 
+  "dark:flex," | 
+  "dark:flow-root" | 
+  "dark:flow-root," | 
+  "dark:grid" | 
+  "dark:grid," | 
+  "dark:hidden" | 
+  "dark:hidden," | 
+  "dark:inline" | 
+  "dark:inline," | 
+  "dark:inline-block" | 
+  "dark:inline-block," | 
+  "dark:inline-flex" | 
+  "dark:inline-flex," | 
+  "dark:inline-grid" | 
+  "dark:inline-grid," | 
+  "dark:table" | 
+  "dark:table," | 
+  "dark:table-cell" | 
+  "dark:table-cell," | 
+  "dark:table-row" | 
+  "dark:table-row," | 
   "dark:text-amber-100" | 
   "dark:text-amber-100," | 
   "dark:text-amber-200" | 
@@ -5815,6 +6273,8 @@ export type SayClass =
   "dark:text-amber-900," | 
   "dark:text-amber-950" | 
   "dark:text-amber-950," | 
+  "dark:text-black" | 
+  "dark:text-black," | 
   "dark:text-blue-100" | 
   "dark:text-blue-100," | 
   "dark:text-blue-200" | 
@@ -6061,6 +6521,28 @@ export type SayClass =
   "dark:text-pink-900," | 
   "dark:text-pink-950" | 
   "dark:text-pink-950," | 
+  "dark:text-primary-100" | 
+  "dark:text-primary-100," | 
+  "dark:text-primary-200" | 
+  "dark:text-primary-200," | 
+  "dark:text-primary-300" | 
+  "dark:text-primary-300," | 
+  "dark:text-primary-400" | 
+  "dark:text-primary-400," | 
+  "dark:text-primary-50" | 
+  "dark:text-primary-50," | 
+  "dark:text-primary-500" | 
+  "dark:text-primary-500," | 
+  "dark:text-primary-600" | 
+  "dark:text-primary-600," | 
+  "dark:text-primary-700" | 
+  "dark:text-primary-700," | 
+  "dark:text-primary-800" | 
+  "dark:text-primary-800," | 
+  "dark:text-primary-900" | 
+  "dark:text-primary-900," | 
+  "dark:text-primary-950" | 
+  "dark:text-primary-950," | 
   "dark:text-purple-100" | 
   "dark:text-purple-100," | 
   "dark:text-purple-200" | 
@@ -6241,6 +6723,8 @@ export type SayClass =
   "dark:text-violet-950," | 
   "dark:text-warning" | 
   "dark:text-warning," | 
+  "dark:text-white" | 
+  "dark:text-white," | 
   "dark:text-yellow-100" | 
   "dark:text-yellow-100," | 
   "dark:text-yellow-200" | 
@@ -6340,6 +6824,7 @@ export type SayClass =
   "flex-row-reverse" | 
   "flex-wrap" | 
   "flex-wrap-reverse" | 
+  "floaty" | 
   "flow-root" | 
   "focus:bg-amber-100:focus" | 
   "focus:bg-amber-200:focus" | 
@@ -6352,6 +6837,7 @@ export type SayClass =
   "focus:bg-amber-800:focus" | 
   "focus:bg-amber-900:focus" | 
   "focus:bg-amber-950:focus" | 
+  "focus:bg-black:focus" | 
   "focus:bg-blue-100:focus" | 
   "focus:bg-blue-200:focus" | 
   "focus:bg-blue-300:focus" | 
@@ -6475,6 +6961,17 @@ export type SayClass =
   "focus:bg-pink-800:focus" | 
   "focus:bg-pink-900:focus" | 
   "focus:bg-pink-950:focus" | 
+  "focus:bg-primary-100:focus" | 
+  "focus:bg-primary-200:focus" | 
+  "focus:bg-primary-300:focus" | 
+  "focus:bg-primary-400:focus" | 
+  "focus:bg-primary-500:focus" | 
+  "focus:bg-primary-50:focus" | 
+  "focus:bg-primary-600:focus" | 
+  "focus:bg-primary-700:focus" | 
+  "focus:bg-primary-800:focus" | 
+  "focus:bg-primary-900:focus" | 
+  "focus:bg-primary-950:focus" | 
   "focus:bg-purple-100:focus" | 
   "focus:bg-purple-200:focus" | 
   "focus:bg-purple-300:focus" | 
@@ -6565,6 +7062,7 @@ export type SayClass =
   "focus:bg-violet-900:focus" | 
   "focus:bg-violet-950:focus" | 
   "focus:bg-warning:focus" | 
+  "focus:bg-white:focus" | 
   "focus:bg-yellow-100:focus" | 
   "focus:bg-yellow-200:focus" | 
   "focus:bg-yellow-300:focus" | 
@@ -6598,6 +7096,7 @@ export type SayClass =
   "focus:border-amber-800:focus" | 
   "focus:border-amber-900:focus" | 
   "focus:border-amber-950:focus" | 
+  "focus:border-black:focus" | 
   "focus:border-blue-100:focus" | 
   "focus:border-blue-200:focus" | 
   "focus:border-blue-300:focus" | 
@@ -6721,6 +7220,17 @@ export type SayClass =
   "focus:border-pink-800:focus" | 
   "focus:border-pink-900:focus" | 
   "focus:border-pink-950:focus" | 
+  "focus:border-primary-100:focus" | 
+  "focus:border-primary-200:focus" | 
+  "focus:border-primary-300:focus" | 
+  "focus:border-primary-400:focus" | 
+  "focus:border-primary-500:focus" | 
+  "focus:border-primary-50:focus" | 
+  "focus:border-primary-600:focus" | 
+  "focus:border-primary-700:focus" | 
+  "focus:border-primary-800:focus" | 
+  "focus:border-primary-900:focus" | 
+  "focus:border-primary-950:focus" | 
   "focus:border-purple-100:focus" | 
   "focus:border-purple-200:focus" | 
   "focus:border-purple-300:focus" | 
@@ -6811,6 +7321,7 @@ export type SayClass =
   "focus:border-violet-900:focus" | 
   "focus:border-violet-950:focus" | 
   "focus:border-warning:focus" | 
+  "focus:border-white:focus" | 
   "focus:border-yellow-100:focus" | 
   "focus:border-yellow-200:focus" | 
   "focus:border-yellow-300:focus" | 
@@ -6848,6 +7359,268 @@ export type SayClass =
   "focus:opacity-80:focus" | 
   "focus:opacity-90:focus" | 
   "focus:opacity-95:focus" | 
+  "focus:ring-0:focus" | 
+  "focus:ring-1:focus" | 
+  "focus:ring-2:focus" | 
+  "focus:ring-4:focus" | 
+  "focus:ring-8:focus" | 
+  "focus:ring-amber-100:focus" | 
+  "focus:ring-amber-200:focus" | 
+  "focus:ring-amber-300:focus" | 
+  "focus:ring-amber-400:focus" | 
+  "focus:ring-amber-500:focus" | 
+  "focus:ring-amber-50:focus" | 
+  "focus:ring-amber-600:focus" | 
+  "focus:ring-amber-700:focus" | 
+  "focus:ring-amber-800:focus" | 
+  "focus:ring-amber-900:focus" | 
+  "focus:ring-amber-950:focus" | 
+  "focus:ring-black:focus" | 
+  "focus:ring-blue-100:focus" | 
+  "focus:ring-blue-200:focus" | 
+  "focus:ring-blue-300:focus" | 
+  "focus:ring-blue-400:focus" | 
+  "focus:ring-blue-500:focus" | 
+  "focus:ring-blue-50:focus" | 
+  "focus:ring-blue-600:focus" | 
+  "focus:ring-blue-700:focus" | 
+  "focus:ring-blue-800:focus" | 
+  "focus:ring-blue-900:focus" | 
+  "focus:ring-blue-950:focus" | 
+  "focus:ring-cyan-100:focus" | 
+  "focus:ring-cyan-200:focus" | 
+  "focus:ring-cyan-300:focus" | 
+  "focus:ring-cyan-400:focus" | 
+  "focus:ring-cyan-500:focus" | 
+  "focus:ring-cyan-50:focus" | 
+  "focus:ring-cyan-600:focus" | 
+  "focus:ring-cyan-700:focus" | 
+  "focus:ring-cyan-800:focus" | 
+  "focus:ring-cyan-900:focus" | 
+  "focus:ring-cyan-950:focus" | 
+  "focus:ring-emerald-100:focus" | 
+  "focus:ring-emerald-200:focus" | 
+  "focus:ring-emerald-300:focus" | 
+  "focus:ring-emerald-400:focus" | 
+  "focus:ring-emerald-500:focus" | 
+  "focus:ring-emerald-50:focus" | 
+  "focus:ring-emerald-600:focus" | 
+  "focus:ring-emerald-700:focus" | 
+  "focus:ring-emerald-800:focus" | 
+  "focus:ring-emerald-900:focus" | 
+  "focus:ring-emerald-950:focus" | 
+  "focus:ring-fuchsia-100:focus" | 
+  "focus:ring-fuchsia-200:focus" | 
+  "focus:ring-fuchsia-300:focus" | 
+  "focus:ring-fuchsia-400:focus" | 
+  "focus:ring-fuchsia-500:focus" | 
+  "focus:ring-fuchsia-50:focus" | 
+  "focus:ring-fuchsia-600:focus" | 
+  "focus:ring-fuchsia-700:focus" | 
+  "focus:ring-fuchsia-800:focus" | 
+  "focus:ring-fuchsia-900:focus" | 
+  "focus:ring-fuchsia-950:focus" | 
+  "focus:ring-gray-100:focus" | 
+  "focus:ring-gray-200:focus" | 
+  "focus:ring-gray-300:focus" | 
+  "focus:ring-gray-400:focus" | 
+  "focus:ring-gray-500:focus" | 
+  "focus:ring-gray-50:focus" | 
+  "focus:ring-gray-600:focus" | 
+  "focus:ring-gray-700:focus" | 
+  "focus:ring-gray-800:focus" | 
+  "focus:ring-gray-900:focus" | 
+  "focus:ring-gray-950:focus" | 
+  "focus:ring-green-100:focus" | 
+  "focus:ring-green-200:focus" | 
+  "focus:ring-green-300:focus" | 
+  "focus:ring-green-400:focus" | 
+  "focus:ring-green-500:focus" | 
+  "focus:ring-green-50:focus" | 
+  "focus:ring-green-600:focus" | 
+  "focus:ring-green-700:focus" | 
+  "focus:ring-green-800:focus" | 
+  "focus:ring-green-900:focus" | 
+  "focus:ring-green-950:focus" | 
+  "focus:ring-indigo-100:focus" | 
+  "focus:ring-indigo-200:focus" | 
+  "focus:ring-indigo-300:focus" | 
+  "focus:ring-indigo-400:focus" | 
+  "focus:ring-indigo-500:focus" | 
+  "focus:ring-indigo-50:focus" | 
+  "focus:ring-indigo-600:focus" | 
+  "focus:ring-indigo-700:focus" | 
+  "focus:ring-indigo-800:focus" | 
+  "focus:ring-indigo-900:focus" | 
+  "focus:ring-indigo-950:focus" | 
+  "focus:ring-inset:focus" | 
+  "focus:ring-lime-100:focus" | 
+  "focus:ring-lime-200:focus" | 
+  "focus:ring-lime-300:focus" | 
+  "focus:ring-lime-400:focus" | 
+  "focus:ring-lime-500:focus" | 
+  "focus:ring-lime-50:focus" | 
+  "focus:ring-lime-600:focus" | 
+  "focus:ring-lime-700:focus" | 
+  "focus:ring-lime-800:focus" | 
+  "focus:ring-lime-900:focus" | 
+  "focus:ring-lime-950:focus" | 
+  "focus:ring-neutral-100:focus" | 
+  "focus:ring-neutral-200:focus" | 
+  "focus:ring-neutral-300:focus" | 
+  "focus:ring-neutral-400:focus" | 
+  "focus:ring-neutral-500:focus" | 
+  "focus:ring-neutral-50:focus" | 
+  "focus:ring-neutral-600:focus" | 
+  "focus:ring-neutral-700:focus" | 
+  "focus:ring-neutral-800:focus" | 
+  "focus:ring-neutral-900:focus" | 
+  "focus:ring-neutral-950:focus" | 
+  "focus:ring-orange-100:focus" | 
+  "focus:ring-orange-200:focus" | 
+  "focus:ring-orange-300:focus" | 
+  "focus:ring-orange-400:focus" | 
+  "focus:ring-orange-500:focus" | 
+  "focus:ring-orange-50:focus" | 
+  "focus:ring-orange-600:focus" | 
+  "focus:ring-orange-700:focus" | 
+  "focus:ring-orange-800:focus" | 
+  "focus:ring-orange-900:focus" | 
+  "focus:ring-orange-950:focus" | 
+  "focus:ring-pink-100:focus" | 
+  "focus:ring-pink-200:focus" | 
+  "focus:ring-pink-300:focus" | 
+  "focus:ring-pink-400:focus" | 
+  "focus:ring-pink-500:focus" | 
+  "focus:ring-pink-50:focus" | 
+  "focus:ring-pink-600:focus" | 
+  "focus:ring-pink-700:focus" | 
+  "focus:ring-pink-800:focus" | 
+  "focus:ring-pink-900:focus" | 
+  "focus:ring-pink-950:focus" | 
+  "focus:ring-primary-100:focus" | 
+  "focus:ring-primary-200:focus" | 
+  "focus:ring-primary-300:focus" | 
+  "focus:ring-primary-400:focus" | 
+  "focus:ring-primary-500:focus" | 
+  "focus:ring-primary-50:focus" | 
+  "focus:ring-primary-600:focus" | 
+  "focus:ring-primary-700:focus" | 
+  "focus:ring-primary-800:focus" | 
+  "focus:ring-primary-900:focus" | 
+  "focus:ring-primary-950:focus" | 
+  "focus:ring-purple-100:focus" | 
+  "focus:ring-purple-200:focus" | 
+  "focus:ring-purple-300:focus" | 
+  "focus:ring-purple-400:focus" | 
+  "focus:ring-purple-500:focus" | 
+  "focus:ring-purple-50:focus" | 
+  "focus:ring-purple-600:focus" | 
+  "focus:ring-purple-700:focus" | 
+  "focus:ring-purple-800:focus" | 
+  "focus:ring-purple-900:focus" | 
+  "focus:ring-purple-950:focus" | 
+  "focus:ring-red-100:focus" | 
+  "focus:ring-red-200:focus" | 
+  "focus:ring-red-300:focus" | 
+  "focus:ring-red-400:focus" | 
+  "focus:ring-red-500:focus" | 
+  "focus:ring-red-50:focus" | 
+  "focus:ring-red-600:focus" | 
+  "focus:ring-red-700:focus" | 
+  "focus:ring-red-800:focus" | 
+  "focus:ring-red-900:focus" | 
+  "focus:ring-red-950:focus" | 
+  "focus:ring-rose-100:focus" | 
+  "focus:ring-rose-200:focus" | 
+  "focus:ring-rose-300:focus" | 
+  "focus:ring-rose-400:focus" | 
+  "focus:ring-rose-500:focus" | 
+  "focus:ring-rose-50:focus" | 
+  "focus:ring-rose-600:focus" | 
+  "focus:ring-rose-700:focus" | 
+  "focus:ring-rose-800:focus" | 
+  "focus:ring-rose-900:focus" | 
+  "focus:ring-rose-950:focus" | 
+  "focus:ring-sky-100:focus" | 
+  "focus:ring-sky-200:focus" | 
+  "focus:ring-sky-300:focus" | 
+  "focus:ring-sky-400:focus" | 
+  "focus:ring-sky-500:focus" | 
+  "focus:ring-sky-50:focus" | 
+  "focus:ring-sky-600:focus" | 
+  "focus:ring-sky-700:focus" | 
+  "focus:ring-sky-800:focus" | 
+  "focus:ring-sky-900:focus" | 
+  "focus:ring-sky-950:focus" | 
+  "focus:ring-slate-100:focus" | 
+  "focus:ring-slate-200:focus" | 
+  "focus:ring-slate-300:focus" | 
+  "focus:ring-slate-400:focus" | 
+  "focus:ring-slate-500:focus" | 
+  "focus:ring-slate-50:focus" | 
+  "focus:ring-slate-600:focus" | 
+  "focus:ring-slate-700:focus" | 
+  "focus:ring-slate-800:focus" | 
+  "focus:ring-slate-900:focus" | 
+  "focus:ring-slate-950:focus" | 
+  "focus:ring-stone-100:focus" | 
+  "focus:ring-stone-200:focus" | 
+  "focus:ring-stone-300:focus" | 
+  "focus:ring-stone-400:focus" | 
+  "focus:ring-stone-500:focus" | 
+  "focus:ring-stone-50:focus" | 
+  "focus:ring-stone-600:focus" | 
+  "focus:ring-stone-700:focus" | 
+  "focus:ring-stone-800:focus" | 
+  "focus:ring-stone-900:focus" | 
+  "focus:ring-stone-950:focus" | 
+  "focus:ring-teal-100:focus" | 
+  "focus:ring-teal-200:focus" | 
+  "focus:ring-teal-300:focus" | 
+  "focus:ring-teal-400:focus" | 
+  "focus:ring-teal-500:focus" | 
+  "focus:ring-teal-50:focus" | 
+  "focus:ring-teal-600:focus" | 
+  "focus:ring-teal-700:focus" | 
+  "focus:ring-teal-800:focus" | 
+  "focus:ring-teal-900:focus" | 
+  "focus:ring-teal-950:focus" | 
+  "focus:ring-violet-100:focus" | 
+  "focus:ring-violet-200:focus" | 
+  "focus:ring-violet-300:focus" | 
+  "focus:ring-violet-400:focus" | 
+  "focus:ring-violet-500:focus" | 
+  "focus:ring-violet-50:focus" | 
+  "focus:ring-violet-600:focus" | 
+  "focus:ring-violet-700:focus" | 
+  "focus:ring-violet-800:focus" | 
+  "focus:ring-violet-900:focus" | 
+  "focus:ring-violet-950:focus" | 
+  "focus:ring-white:focus" | 
+  "focus:ring-yellow-100:focus" | 
+  "focus:ring-yellow-200:focus" | 
+  "focus:ring-yellow-300:focus" | 
+  "focus:ring-yellow-400:focus" | 
+  "focus:ring-yellow-500:focus" | 
+  "focus:ring-yellow-50:focus" | 
+  "focus:ring-yellow-600:focus" | 
+  "focus:ring-yellow-700:focus" | 
+  "focus:ring-yellow-800:focus" | 
+  "focus:ring-yellow-900:focus" | 
+  "focus:ring-yellow-950:focus" | 
+  "focus:ring-zinc-100:focus" | 
+  "focus:ring-zinc-200:focus" | 
+  "focus:ring-zinc-300:focus" | 
+  "focus:ring-zinc-400:focus" | 
+  "focus:ring-zinc-500:focus" | 
+  "focus:ring-zinc-50:focus" | 
+  "focus:ring-zinc-600:focus" | 
+  "focus:ring-zinc-700:focus" | 
+  "focus:ring-zinc-800:focus" | 
+  "focus:ring-zinc-900:focus" | 
+  "focus:ring-zinc-950:focus" | 
+  "focus:ring:focus" | 
   "focus:text-amber-100:focus" | 
   "focus:text-amber-200:focus" | 
   "focus:text-amber-300:focus" | 
@@ -6859,6 +7632,7 @@ export type SayClass =
   "focus:text-amber-800:focus" | 
   "focus:text-amber-900:focus" | 
   "focus:text-amber-950:focus" | 
+  "focus:text-black:focus" | 
   "focus:text-blue-100:focus" | 
   "focus:text-blue-200:focus" | 
   "focus:text-blue-300:focus" | 
@@ -6982,6 +7756,17 @@ export type SayClass =
   "focus:text-pink-800:focus" | 
   "focus:text-pink-900:focus" | 
   "focus:text-pink-950:focus" | 
+  "focus:text-primary-100:focus" | 
+  "focus:text-primary-200:focus" | 
+  "focus:text-primary-300:focus" | 
+  "focus:text-primary-400:focus" | 
+  "focus:text-primary-500:focus" | 
+  "focus:text-primary-50:focus" | 
+  "focus:text-primary-600:focus" | 
+  "focus:text-primary-700:focus" | 
+  "focus:text-primary-800:focus" | 
+  "focus:text-primary-900:focus" | 
+  "focus:text-primary-950:focus" | 
   "focus:text-purple-100:focus" | 
   "focus:text-purple-200:focus" | 
   "focus:text-purple-300:focus" | 
@@ -7072,6 +7857,7 @@ export type SayClass =
   "focus:text-violet-900:focus" | 
   "focus:text-violet-950:focus" | 
   "focus:text-warning:focus" | 
+  "focus:text-white:focus" | 
   "focus:text-yellow-100:focus" | 
   "focus:text-yellow-200:focus" | 
   "focus:text-yellow-300:focus" | 
@@ -7117,6 +7903,7 @@ export type SayClass =
   "from-amber-800" | 
   "from-amber-900" | 
   "from-amber-950" | 
+  "from-black" | 
   "from-blue-100" | 
   "from-blue-200" | 
   "from-blue-300" | 
@@ -7241,6 +8028,17 @@ export type SayClass =
   "from-pink-900" | 
   "from-pink-950" | 
   "from-primary" | 
+  "from-primary-100" | 
+  "from-primary-200" | 
+  "from-primary-300" | 
+  "from-primary-400" | 
+  "from-primary-50" | 
+  "from-primary-500" | 
+  "from-primary-600" | 
+  "from-primary-700" | 
+  "from-primary-800" | 
+  "from-primary-900" | 
+  "from-primary-950" | 
   "from-purple-100" | 
   "from-purple-200" | 
   "from-purple-300" | 
@@ -7331,6 +8129,7 @@ export type SayClass =
   "from-violet-900" | 
   "from-violet-950" | 
   "from-warning" | 
+  "from-white" | 
   "from-yellow-100" | 
   "from-yellow-200" | 
   "from-yellow-300" | 
@@ -7460,6 +8259,9 @@ export type SayClass =
   "gap-y-px" | 
   "glass" | 
   "glass," | 
+  "glow-text" | 
+  "gradient-border" | 
+  "gradient-border::before" | 
   "grid" | 
   "grid-cols-1" | 
   "grid-cols-10" | 
@@ -7542,6 +8344,7 @@ export type SayClass =
   "hover:bg-amber-800:hover" | 
   "hover:bg-amber-900:hover" | 
   "hover:bg-amber-950:hover" | 
+  "hover:bg-black:hover" | 
   "hover:bg-blue-100:hover" | 
   "hover:bg-blue-200:hover" | 
   "hover:bg-blue-300:hover" | 
@@ -7665,6 +8468,17 @@ export type SayClass =
   "hover:bg-pink-800:hover" | 
   "hover:bg-pink-900:hover" | 
   "hover:bg-pink-950:hover" | 
+  "hover:bg-primary-100:hover" | 
+  "hover:bg-primary-200:hover" | 
+  "hover:bg-primary-300:hover" | 
+  "hover:bg-primary-400:hover" | 
+  "hover:bg-primary-500:hover" | 
+  "hover:bg-primary-50:hover" | 
+  "hover:bg-primary-600:hover" | 
+  "hover:bg-primary-700:hover" | 
+  "hover:bg-primary-800:hover" | 
+  "hover:bg-primary-900:hover" | 
+  "hover:bg-primary-950:hover" | 
   "hover:bg-purple-100:hover" | 
   "hover:bg-purple-200:hover" | 
   "hover:bg-purple-300:hover" | 
@@ -7755,6 +8569,7 @@ export type SayClass =
   "hover:bg-violet-900:hover" | 
   "hover:bg-violet-950:hover" | 
   "hover:bg-warning:hover" | 
+  "hover:bg-white:hover" | 
   "hover:bg-yellow-100:hover" | 
   "hover:bg-yellow-200:hover" | 
   "hover:bg-yellow-300:hover" | 
@@ -7788,6 +8603,7 @@ export type SayClass =
   "hover:border-amber-800:hover" | 
   "hover:border-amber-900:hover" | 
   "hover:border-amber-950:hover" | 
+  "hover:border-black:hover" | 
   "hover:border-blue-100:hover" | 
   "hover:border-blue-200:hover" | 
   "hover:border-blue-300:hover" | 
@@ -7911,6 +8727,17 @@ export type SayClass =
   "hover:border-pink-800:hover" | 
   "hover:border-pink-900:hover" | 
   "hover:border-pink-950:hover" | 
+  "hover:border-primary-100:hover" | 
+  "hover:border-primary-200:hover" | 
+  "hover:border-primary-300:hover" | 
+  "hover:border-primary-400:hover" | 
+  "hover:border-primary-500:hover" | 
+  "hover:border-primary-50:hover" | 
+  "hover:border-primary-600:hover" | 
+  "hover:border-primary-700:hover" | 
+  "hover:border-primary-800:hover" | 
+  "hover:border-primary-900:hover" | 
+  "hover:border-primary-950:hover" | 
   "hover:border-purple-100:hover" | 
   "hover:border-purple-200:hover" | 
   "hover:border-purple-300:hover" | 
@@ -8001,6 +8828,7 @@ export type SayClass =
   "hover:border-violet-900:hover" | 
   "hover:border-violet-950:hover" | 
   "hover:border-warning:hover" | 
+  "hover:border-white:hover" | 
   "hover:border-yellow-100:hover" | 
   "hover:border-yellow-200:hover" | 
   "hover:border-yellow-300:hover" | 
@@ -8038,6 +8866,278 @@ export type SayClass =
   "hover:opacity-80:hover" | 
   "hover:opacity-90:hover" | 
   "hover:opacity-95:hover" | 
+  "hover:ring-0:hover" | 
+  "hover:ring-1:hover" | 
+  "hover:ring-2:hover" | 
+  "hover:ring-4:hover" | 
+  "hover:ring-8:hover" | 
+  "hover:ring-amber-100:hover" | 
+  "hover:ring-amber-200:hover" | 
+  "hover:ring-amber-300:hover" | 
+  "hover:ring-amber-400:hover" | 
+  "hover:ring-amber-500:hover" | 
+  "hover:ring-amber-50:hover" | 
+  "hover:ring-amber-600:hover" | 
+  "hover:ring-amber-700:hover" | 
+  "hover:ring-amber-800:hover" | 
+  "hover:ring-amber-900:hover" | 
+  "hover:ring-amber-950:hover" | 
+  "hover:ring-black:hover" | 
+  "hover:ring-blue-100:hover" | 
+  "hover:ring-blue-200:hover" | 
+  "hover:ring-blue-300:hover" | 
+  "hover:ring-blue-400:hover" | 
+  "hover:ring-blue-500:hover" | 
+  "hover:ring-blue-50:hover" | 
+  "hover:ring-blue-600:hover" | 
+  "hover:ring-blue-700:hover" | 
+  "hover:ring-blue-800:hover" | 
+  "hover:ring-blue-900:hover" | 
+  "hover:ring-blue-950:hover" | 
+  "hover:ring-cyan-100:hover" | 
+  "hover:ring-cyan-200:hover" | 
+  "hover:ring-cyan-300:hover" | 
+  "hover:ring-cyan-400:hover" | 
+  "hover:ring-cyan-500:hover" | 
+  "hover:ring-cyan-50:hover" | 
+  "hover:ring-cyan-600:hover" | 
+  "hover:ring-cyan-700:hover" | 
+  "hover:ring-cyan-800:hover" | 
+  "hover:ring-cyan-900:hover" | 
+  "hover:ring-cyan-950:hover" | 
+  "hover:ring-emerald-100:hover" | 
+  "hover:ring-emerald-200:hover" | 
+  "hover:ring-emerald-300:hover" | 
+  "hover:ring-emerald-400:hover" | 
+  "hover:ring-emerald-500:hover" | 
+  "hover:ring-emerald-50:hover" | 
+  "hover:ring-emerald-600:hover" | 
+  "hover:ring-emerald-700:hover" | 
+  "hover:ring-emerald-800:hover" | 
+  "hover:ring-emerald-900:hover" | 
+  "hover:ring-emerald-950:hover" | 
+  "hover:ring-fuchsia-100:hover" | 
+  "hover:ring-fuchsia-200:hover" | 
+  "hover:ring-fuchsia-300:hover" | 
+  "hover:ring-fuchsia-400:hover" | 
+  "hover:ring-fuchsia-500:hover" | 
+  "hover:ring-fuchsia-50:hover" | 
+  "hover:ring-fuchsia-600:hover" | 
+  "hover:ring-fuchsia-700:hover" | 
+  "hover:ring-fuchsia-800:hover" | 
+  "hover:ring-fuchsia-900:hover" | 
+  "hover:ring-fuchsia-950:hover" | 
+  "hover:ring-gray-100:hover" | 
+  "hover:ring-gray-200:hover" | 
+  "hover:ring-gray-300:hover" | 
+  "hover:ring-gray-400:hover" | 
+  "hover:ring-gray-500:hover" | 
+  "hover:ring-gray-50:hover" | 
+  "hover:ring-gray-600:hover" | 
+  "hover:ring-gray-700:hover" | 
+  "hover:ring-gray-800:hover" | 
+  "hover:ring-gray-900:hover" | 
+  "hover:ring-gray-950:hover" | 
+  "hover:ring-green-100:hover" | 
+  "hover:ring-green-200:hover" | 
+  "hover:ring-green-300:hover" | 
+  "hover:ring-green-400:hover" | 
+  "hover:ring-green-500:hover" | 
+  "hover:ring-green-50:hover" | 
+  "hover:ring-green-600:hover" | 
+  "hover:ring-green-700:hover" | 
+  "hover:ring-green-800:hover" | 
+  "hover:ring-green-900:hover" | 
+  "hover:ring-green-950:hover" | 
+  "hover:ring-indigo-100:hover" | 
+  "hover:ring-indigo-200:hover" | 
+  "hover:ring-indigo-300:hover" | 
+  "hover:ring-indigo-400:hover" | 
+  "hover:ring-indigo-500:hover" | 
+  "hover:ring-indigo-50:hover" | 
+  "hover:ring-indigo-600:hover" | 
+  "hover:ring-indigo-700:hover" | 
+  "hover:ring-indigo-800:hover" | 
+  "hover:ring-indigo-900:hover" | 
+  "hover:ring-indigo-950:hover" | 
+  "hover:ring-inset:hover" | 
+  "hover:ring-lime-100:hover" | 
+  "hover:ring-lime-200:hover" | 
+  "hover:ring-lime-300:hover" | 
+  "hover:ring-lime-400:hover" | 
+  "hover:ring-lime-500:hover" | 
+  "hover:ring-lime-50:hover" | 
+  "hover:ring-lime-600:hover" | 
+  "hover:ring-lime-700:hover" | 
+  "hover:ring-lime-800:hover" | 
+  "hover:ring-lime-900:hover" | 
+  "hover:ring-lime-950:hover" | 
+  "hover:ring-neutral-100:hover" | 
+  "hover:ring-neutral-200:hover" | 
+  "hover:ring-neutral-300:hover" | 
+  "hover:ring-neutral-400:hover" | 
+  "hover:ring-neutral-500:hover" | 
+  "hover:ring-neutral-50:hover" | 
+  "hover:ring-neutral-600:hover" | 
+  "hover:ring-neutral-700:hover" | 
+  "hover:ring-neutral-800:hover" | 
+  "hover:ring-neutral-900:hover" | 
+  "hover:ring-neutral-950:hover" | 
+  "hover:ring-orange-100:hover" | 
+  "hover:ring-orange-200:hover" | 
+  "hover:ring-orange-300:hover" | 
+  "hover:ring-orange-400:hover" | 
+  "hover:ring-orange-500:hover" | 
+  "hover:ring-orange-50:hover" | 
+  "hover:ring-orange-600:hover" | 
+  "hover:ring-orange-700:hover" | 
+  "hover:ring-orange-800:hover" | 
+  "hover:ring-orange-900:hover" | 
+  "hover:ring-orange-950:hover" | 
+  "hover:ring-pink-100:hover" | 
+  "hover:ring-pink-200:hover" | 
+  "hover:ring-pink-300:hover" | 
+  "hover:ring-pink-400:hover" | 
+  "hover:ring-pink-500:hover" | 
+  "hover:ring-pink-50:hover" | 
+  "hover:ring-pink-600:hover" | 
+  "hover:ring-pink-700:hover" | 
+  "hover:ring-pink-800:hover" | 
+  "hover:ring-pink-900:hover" | 
+  "hover:ring-pink-950:hover" | 
+  "hover:ring-primary-100:hover" | 
+  "hover:ring-primary-200:hover" | 
+  "hover:ring-primary-300:hover" | 
+  "hover:ring-primary-400:hover" | 
+  "hover:ring-primary-500:hover" | 
+  "hover:ring-primary-50:hover" | 
+  "hover:ring-primary-600:hover" | 
+  "hover:ring-primary-700:hover" | 
+  "hover:ring-primary-800:hover" | 
+  "hover:ring-primary-900:hover" | 
+  "hover:ring-primary-950:hover" | 
+  "hover:ring-purple-100:hover" | 
+  "hover:ring-purple-200:hover" | 
+  "hover:ring-purple-300:hover" | 
+  "hover:ring-purple-400:hover" | 
+  "hover:ring-purple-500:hover" | 
+  "hover:ring-purple-50:hover" | 
+  "hover:ring-purple-600:hover" | 
+  "hover:ring-purple-700:hover" | 
+  "hover:ring-purple-800:hover" | 
+  "hover:ring-purple-900:hover" | 
+  "hover:ring-purple-950:hover" | 
+  "hover:ring-red-100:hover" | 
+  "hover:ring-red-200:hover" | 
+  "hover:ring-red-300:hover" | 
+  "hover:ring-red-400:hover" | 
+  "hover:ring-red-500:hover" | 
+  "hover:ring-red-50:hover" | 
+  "hover:ring-red-600:hover" | 
+  "hover:ring-red-700:hover" | 
+  "hover:ring-red-800:hover" | 
+  "hover:ring-red-900:hover" | 
+  "hover:ring-red-950:hover" | 
+  "hover:ring-rose-100:hover" | 
+  "hover:ring-rose-200:hover" | 
+  "hover:ring-rose-300:hover" | 
+  "hover:ring-rose-400:hover" | 
+  "hover:ring-rose-500:hover" | 
+  "hover:ring-rose-50:hover" | 
+  "hover:ring-rose-600:hover" | 
+  "hover:ring-rose-700:hover" | 
+  "hover:ring-rose-800:hover" | 
+  "hover:ring-rose-900:hover" | 
+  "hover:ring-rose-950:hover" | 
+  "hover:ring-sky-100:hover" | 
+  "hover:ring-sky-200:hover" | 
+  "hover:ring-sky-300:hover" | 
+  "hover:ring-sky-400:hover" | 
+  "hover:ring-sky-500:hover" | 
+  "hover:ring-sky-50:hover" | 
+  "hover:ring-sky-600:hover" | 
+  "hover:ring-sky-700:hover" | 
+  "hover:ring-sky-800:hover" | 
+  "hover:ring-sky-900:hover" | 
+  "hover:ring-sky-950:hover" | 
+  "hover:ring-slate-100:hover" | 
+  "hover:ring-slate-200:hover" | 
+  "hover:ring-slate-300:hover" | 
+  "hover:ring-slate-400:hover" | 
+  "hover:ring-slate-500:hover" | 
+  "hover:ring-slate-50:hover" | 
+  "hover:ring-slate-600:hover" | 
+  "hover:ring-slate-700:hover" | 
+  "hover:ring-slate-800:hover" | 
+  "hover:ring-slate-900:hover" | 
+  "hover:ring-slate-950:hover" | 
+  "hover:ring-stone-100:hover" | 
+  "hover:ring-stone-200:hover" | 
+  "hover:ring-stone-300:hover" | 
+  "hover:ring-stone-400:hover" | 
+  "hover:ring-stone-500:hover" | 
+  "hover:ring-stone-50:hover" | 
+  "hover:ring-stone-600:hover" | 
+  "hover:ring-stone-700:hover" | 
+  "hover:ring-stone-800:hover" | 
+  "hover:ring-stone-900:hover" | 
+  "hover:ring-stone-950:hover" | 
+  "hover:ring-teal-100:hover" | 
+  "hover:ring-teal-200:hover" | 
+  "hover:ring-teal-300:hover" | 
+  "hover:ring-teal-400:hover" | 
+  "hover:ring-teal-500:hover" | 
+  "hover:ring-teal-50:hover" | 
+  "hover:ring-teal-600:hover" | 
+  "hover:ring-teal-700:hover" | 
+  "hover:ring-teal-800:hover" | 
+  "hover:ring-teal-900:hover" | 
+  "hover:ring-teal-950:hover" | 
+  "hover:ring-violet-100:hover" | 
+  "hover:ring-violet-200:hover" | 
+  "hover:ring-violet-300:hover" | 
+  "hover:ring-violet-400:hover" | 
+  "hover:ring-violet-500:hover" | 
+  "hover:ring-violet-50:hover" | 
+  "hover:ring-violet-600:hover" | 
+  "hover:ring-violet-700:hover" | 
+  "hover:ring-violet-800:hover" | 
+  "hover:ring-violet-900:hover" | 
+  "hover:ring-violet-950:hover" | 
+  "hover:ring-white:hover" | 
+  "hover:ring-yellow-100:hover" | 
+  "hover:ring-yellow-200:hover" | 
+  "hover:ring-yellow-300:hover" | 
+  "hover:ring-yellow-400:hover" | 
+  "hover:ring-yellow-500:hover" | 
+  "hover:ring-yellow-50:hover" | 
+  "hover:ring-yellow-600:hover" | 
+  "hover:ring-yellow-700:hover" | 
+  "hover:ring-yellow-800:hover" | 
+  "hover:ring-yellow-900:hover" | 
+  "hover:ring-yellow-950:hover" | 
+  "hover:ring-zinc-100:hover" | 
+  "hover:ring-zinc-200:hover" | 
+  "hover:ring-zinc-300:hover" | 
+  "hover:ring-zinc-400:hover" | 
+  "hover:ring-zinc-500:hover" | 
+  "hover:ring-zinc-50:hover" | 
+  "hover:ring-zinc-600:hover" | 
+  "hover:ring-zinc-700:hover" | 
+  "hover:ring-zinc-800:hover" | 
+  "hover:ring-zinc-900:hover" | 
+  "hover:ring-zinc-950:hover" | 
+  "hover:ring:hover" | 
+  "hover:scale-0:hover" | 
+  "hover:scale-100:hover" | 
+  "hover:scale-105:hover" | 
+  "hover:scale-110:hover" | 
+  "hover:scale-125:hover" | 
+  "hover:scale-150:hover" | 
+  "hover:scale-50:hover" | 
+  "hover:scale-75:hover" | 
+  "hover:scale-90:hover" | 
+  "hover:scale-95:hover" | 
   "hover:text-amber-100:hover" | 
   "hover:text-amber-200:hover" | 
   "hover:text-amber-300:hover" | 
@@ -8049,6 +9149,7 @@ export type SayClass =
   "hover:text-amber-800:hover" | 
   "hover:text-amber-900:hover" | 
   "hover:text-amber-950:hover" | 
+  "hover:text-black:hover" | 
   "hover:text-blue-100:hover" | 
   "hover:text-blue-200:hover" | 
   "hover:text-blue-300:hover" | 
@@ -8172,6 +9273,17 @@ export type SayClass =
   "hover:text-pink-800:hover" | 
   "hover:text-pink-900:hover" | 
   "hover:text-pink-950:hover" | 
+  "hover:text-primary-100:hover" | 
+  "hover:text-primary-200:hover" | 
+  "hover:text-primary-300:hover" | 
+  "hover:text-primary-400:hover" | 
+  "hover:text-primary-500:hover" | 
+  "hover:text-primary-50:hover" | 
+  "hover:text-primary-600:hover" | 
+  "hover:text-primary-700:hover" | 
+  "hover:text-primary-800:hover" | 
+  "hover:text-primary-900:hover" | 
+  "hover:text-primary-950:hover" | 
   "hover:text-purple-100:hover" | 
   "hover:text-purple-200:hover" | 
   "hover:text-purple-300:hover" | 
@@ -8262,6 +9374,7 @@ export type SayClass =
   "hover:text-violet-900:hover" | 
   "hover:text-violet-950:hover" | 
   "hover:text-warning:hover" | 
+  "hover:text-white:hover" | 
   "hover:text-yellow-100:hover" | 
   "hover:text-yellow-200:hover" | 
   "hover:text-yellow-300:hover" | 
@@ -8291,9 +9404,11 @@ export type SayClass =
   "input," | 
   "input-error," | 
   "input::placeholder," | 
+  "input:autofill" | 
   "input:disabled," | 
   "input:focus," | 
   "input:hover," | 
+  "input:user-invalid" | 
   "input[aria-invalid=\"true\"]" | 
   "inset-0" | 
   "inset-x-0" | 
@@ -8699,6 +9814,72 @@ export type SayClass =
   "lg:-right-80" | 
   "lg:-right-9" | 
   "lg:-right-96" | 
+  "lg:-space-x-0.5" | 
+  "lg:-space-x-1" | 
+  "lg:-space-x-1.5" | 
+  "lg:-space-x-10" | 
+  "lg:-space-x-11" | 
+  "lg:-space-x-12" | 
+  "lg:-space-x-14" | 
+  "lg:-space-x-16" | 
+  "lg:-space-x-2" | 
+  "lg:-space-x-2.5" | 
+  "lg:-space-x-20" | 
+  "lg:-space-x-24" | 
+  "lg:-space-x-28" | 
+  "lg:-space-x-3" | 
+  "lg:-space-x-3.5" | 
+  "lg:-space-x-32" | 
+  "lg:-space-x-36" | 
+  "lg:-space-x-4" | 
+  "lg:-space-x-40" | 
+  "lg:-space-x-44" | 
+  "lg:-space-x-48" | 
+  "lg:-space-x-5" | 
+  "lg:-space-x-52" | 
+  "lg:-space-x-56" | 
+  "lg:-space-x-6" | 
+  "lg:-space-x-60" | 
+  "lg:-space-x-64" | 
+  "lg:-space-x-7" | 
+  "lg:-space-x-72" | 
+  "lg:-space-x-8" | 
+  "lg:-space-x-80" | 
+  "lg:-space-x-9" | 
+  "lg:-space-x-96" | 
+  "lg:-space-y-0.5" | 
+  "lg:-space-y-1" | 
+  "lg:-space-y-1.5" | 
+  "lg:-space-y-10" | 
+  "lg:-space-y-11" | 
+  "lg:-space-y-12" | 
+  "lg:-space-y-14" | 
+  "lg:-space-y-16" | 
+  "lg:-space-y-2" | 
+  "lg:-space-y-2.5" | 
+  "lg:-space-y-20" | 
+  "lg:-space-y-24" | 
+  "lg:-space-y-28" | 
+  "lg:-space-y-3" | 
+  "lg:-space-y-3.5" | 
+  "lg:-space-y-32" | 
+  "lg:-space-y-36" | 
+  "lg:-space-y-4" | 
+  "lg:-space-y-40" | 
+  "lg:-space-y-44" | 
+  "lg:-space-y-48" | 
+  "lg:-space-y-5" | 
+  "lg:-space-y-52" | 
+  "lg:-space-y-56" | 
+  "lg:-space-y-6" | 
+  "lg:-space-y-60" | 
+  "lg:-space-y-64" | 
+  "lg:-space-y-7" | 
+  "lg:-space-y-72" | 
+  "lg:-space-y-8" | 
+  "lg:-space-y-80" | 
+  "lg:-space-y-9" | 
+  "lg:-space-y-96" | 
   "lg:-top-0.5" | 
   "lg:-top-1" | 
   "lg:-top-1.5" | 
@@ -8865,6 +10046,7 @@ export type SayClass =
   "lg:bg-amber-800" | 
   "lg:bg-amber-900" | 
   "lg:bg-amber-950" | 
+  "lg:bg-black" | 
   "lg:bg-blue-100" | 
   "lg:bg-blue-200" | 
   "lg:bg-blue-300" | 
@@ -8999,6 +10181,17 @@ export type SayClass =
   "lg:bg-pink-800" | 
   "lg:bg-pink-900" | 
   "lg:bg-pink-950" | 
+  "lg:bg-primary-100" | 
+  "lg:bg-primary-200" | 
+  "lg:bg-primary-300" | 
+  "lg:bg-primary-400" | 
+  "lg:bg-primary-50" | 
+  "lg:bg-primary-500" | 
+  "lg:bg-primary-600" | 
+  "lg:bg-primary-700" | 
+  "lg:bg-primary-800" | 
+  "lg:bg-primary-900" | 
+  "lg:bg-primary-950" | 
   "lg:bg-purple-100" | 
   "lg:bg-purple-200" | 
   "lg:bg-purple-300" | 
@@ -9090,6 +10283,7 @@ export type SayClass =
   "lg:bg-violet-900" | 
   "lg:bg-violet-950" | 
   "lg:bg-warning" | 
+  "lg:bg-white" | 
   "lg:bg-yellow-100" | 
   "lg:bg-yellow-200" | 
   "lg:bg-yellow-300" | 
@@ -9139,6 +10333,7 @@ export type SayClass =
   "lg:border-amber-950" | 
   "lg:border-b" | 
   "lg:border-b-0" | 
+  "lg:border-black" | 
   "lg:border-blue-100" | 
   "lg:border-blue-200" | 
   "lg:border-blue-300" | 
@@ -9271,6 +10466,17 @@ export type SayClass =
   "lg:border-pink-800" | 
   "lg:border-pink-900" | 
   "lg:border-pink-950" | 
+  "lg:border-primary-100" | 
+  "lg:border-primary-200" | 
+  "lg:border-primary-300" | 
+  "lg:border-primary-400" | 
+  "lg:border-primary-50" | 
+  "lg:border-primary-500" | 
+  "lg:border-primary-600" | 
+  "lg:border-primary-700" | 
+  "lg:border-primary-800" | 
+  "lg:border-primary-900" | 
+  "lg:border-primary-950" | 
   "lg:border-purple-100" | 
   "lg:border-purple-200" | 
   "lg:border-purple-300" | 
@@ -9368,6 +10574,7 @@ export type SayClass =
   "lg:border-violet-900" | 
   "lg:border-violet-950" | 
   "lg:border-warning" | 
+  "lg:border-white" | 
   "lg:border-yellow-100" | 
   "lg:border-yellow-200" | 
   "lg:border-yellow-300" | 
@@ -9568,6 +10775,7 @@ export type SayClass =
   "lg:from-amber-800" | 
   "lg:from-amber-900" | 
   "lg:from-amber-950" | 
+  "lg:from-black" | 
   "lg:from-blue-100" | 
   "lg:from-blue-200" | 
   "lg:from-blue-300" | 
@@ -9692,6 +10900,17 @@ export type SayClass =
   "lg:from-pink-900" | 
   "lg:from-pink-950" | 
   "lg:from-primary" | 
+  "lg:from-primary-100" | 
+  "lg:from-primary-200" | 
+  "lg:from-primary-300" | 
+  "lg:from-primary-400" | 
+  "lg:from-primary-50" | 
+  "lg:from-primary-500" | 
+  "lg:from-primary-600" | 
+  "lg:from-primary-700" | 
+  "lg:from-primary-800" | 
+  "lg:from-primary-900" | 
+  "lg:from-primary-950" | 
   "lg:from-purple-100" | 
   "lg:from-purple-200" | 
   "lg:from-purple-300" | 
@@ -9782,6 +11001,7 @@ export type SayClass =
   "lg:from-violet-900" | 
   "lg:from-violet-950" | 
   "lg:from-warning" | 
+  "lg:from-white" | 
   "lg:from-yellow-100" | 
   "lg:from-yellow-200" | 
   "lg:from-yellow-300" | 
@@ -10097,11 +11317,30 @@ export type SayClass =
   "lg:max-h-full" | 
   "lg:max-h-max" | 
   "lg:max-h-min" | 
+  "lg:max-h-screen" | 
   "lg:max-w-0" | 
+  "lg:max-w-2xl" | 
+  "lg:max-w-3xl" | 
+  "lg:max-w-4xl" | 
+  "lg:max-w-5xl" | 
+  "lg:max-w-6xl" | 
+  "lg:max-w-7xl" | 
   "lg:max-w-fit" | 
   "lg:max-w-full" | 
+  "lg:max-w-lg" | 
   "lg:max-w-max" | 
+  "lg:max-w-md" | 
   "lg:max-w-min" | 
+  "lg:max-w-none" | 
+  "lg:max-w-prose" | 
+  "lg:max-w-screen-2xl" | 
+  "lg:max-w-screen-lg" | 
+  "lg:max-w-screen-md" | 
+  "lg:max-w-screen-sm" | 
+  "lg:max-w-screen-xl" | 
+  "lg:max-w-sm" | 
+  "lg:max-w-xl" | 
+  "lg:max-w-xs" | 
   "lg:mb-0" | 
   "lg:mb-0.5" | 
   "lg:mb-1" | 
@@ -10143,6 +11382,7 @@ export type SayClass =
   "lg:min-h-full" | 
   "lg:min-h-max" | 
   "lg:min-h-min" | 
+  "lg:min-h-screen" | 
   "lg:min-w-0" | 
   "lg:min-w-fit" | 
   "lg:min-w-full" | 
@@ -10693,6 +11933,7 @@ export type SayClass =
   "lg:right-9" | 
   "lg:right-96" | 
   "lg:right-px" | 
+  "lg:ring" | 
   "lg:ring-0" | 
   "lg:ring-1" | 
   "lg:ring-2" | 
@@ -10709,6 +11950,7 @@ export type SayClass =
   "lg:ring-amber-800" | 
   "lg:ring-amber-900" | 
   "lg:ring-amber-950" | 
+  "lg:ring-black" | 
   "lg:ring-blue-100" | 
   "lg:ring-blue-200" | 
   "lg:ring-blue-300" | 
@@ -10836,6 +12078,17 @@ export type SayClass =
   "lg:ring-pink-800" | 
   "lg:ring-pink-900" | 
   "lg:ring-pink-950" | 
+  "lg:ring-primary-100" | 
+  "lg:ring-primary-200" | 
+  "lg:ring-primary-300" | 
+  "lg:ring-primary-400" | 
+  "lg:ring-primary-50" | 
+  "lg:ring-primary-500" | 
+  "lg:ring-primary-600" | 
+  "lg:ring-primary-700" | 
+  "lg:ring-primary-800" | 
+  "lg:ring-primary-900" | 
+  "lg:ring-primary-950" | 
   "lg:ring-purple-100" | 
   "lg:ring-purple-200" | 
   "lg:ring-purple-300" | 
@@ -10924,6 +12177,7 @@ export type SayClass =
   "lg:ring-violet-800" | 
   "lg:ring-violet-900" | 
   "lg:ring-violet-950" | 
+  "lg:ring-white" | 
   "lg:ring-yellow-100" | 
   "lg:ring-yellow-200" | 
   "lg:ring-yellow-300" | 
@@ -11105,6 +12359,76 @@ export type SayClass =
   "lg:snap-start" | 
   "lg:snap-x" | 
   "lg:snap-y" | 
+  "lg:space-x-0" | 
+  "lg:space-x-0.5" | 
+  "lg:space-x-1" | 
+  "lg:space-x-1.5" | 
+  "lg:space-x-10" | 
+  "lg:space-x-11" | 
+  "lg:space-x-12" | 
+  "lg:space-x-14" | 
+  "lg:space-x-16" | 
+  "lg:space-x-2" | 
+  "lg:space-x-2.5" | 
+  "lg:space-x-20" | 
+  "lg:space-x-24" | 
+  "lg:space-x-28" | 
+  "lg:space-x-3" | 
+  "lg:space-x-3.5" | 
+  "lg:space-x-32" | 
+  "lg:space-x-36" | 
+  "lg:space-x-4" | 
+  "lg:space-x-40" | 
+  "lg:space-x-44" | 
+  "lg:space-x-48" | 
+  "lg:space-x-5" | 
+  "lg:space-x-52" | 
+  "lg:space-x-56" | 
+  "lg:space-x-6" | 
+  "lg:space-x-60" | 
+  "lg:space-x-64" | 
+  "lg:space-x-7" | 
+  "lg:space-x-72" | 
+  "lg:space-x-8" | 
+  "lg:space-x-80" | 
+  "lg:space-x-9" | 
+  "lg:space-x-96" | 
+  "lg:space-x-px" | 
+  "lg:space-y-0" | 
+  "lg:space-y-0.5" | 
+  "lg:space-y-1" | 
+  "lg:space-y-1.5" | 
+  "lg:space-y-10" | 
+  "lg:space-y-11" | 
+  "lg:space-y-12" | 
+  "lg:space-y-14" | 
+  "lg:space-y-16" | 
+  "lg:space-y-2" | 
+  "lg:space-y-2.5" | 
+  "lg:space-y-20" | 
+  "lg:space-y-24" | 
+  "lg:space-y-28" | 
+  "lg:space-y-3" | 
+  "lg:space-y-3.5" | 
+  "lg:space-y-32" | 
+  "lg:space-y-36" | 
+  "lg:space-y-4" | 
+  "lg:space-y-40" | 
+  "lg:space-y-44" | 
+  "lg:space-y-48" | 
+  "lg:space-y-5" | 
+  "lg:space-y-52" | 
+  "lg:space-y-56" | 
+  "lg:space-y-6" | 
+  "lg:space-y-60" | 
+  "lg:space-y-64" | 
+  "lg:space-y-7" | 
+  "lg:space-y-72" | 
+  "lg:space-y-8" | 
+  "lg:space-y-80" | 
+  "lg:space-y-9" | 
+  "lg:space-y-96" | 
+  "lg:space-y-px" | 
   "lg:static" | 
   "lg:sticky" | 
   "lg:table" | 
@@ -11132,6 +12456,7 @@ export type SayClass =
   "lg:text-amber-900" | 
   "lg:text-amber-950" | 
   "lg:text-base" | 
+  "lg:text-black" | 
   "lg:text-blue-100" | 
   "lg:text-blue-200" | 
   "lg:text-blue-300" | 
@@ -11264,6 +12589,17 @@ export type SayClass =
   "lg:text-pink-800" | 
   "lg:text-pink-900" | 
   "lg:text-pink-950" | 
+  "lg:text-primary-100" | 
+  "lg:text-primary-200" | 
+  "lg:text-primary-300" | 
+  "lg:text-primary-400" | 
+  "lg:text-primary-50" | 
+  "lg:text-primary-500" | 
+  "lg:text-primary-600" | 
+  "lg:text-primary-700" | 
+  "lg:text-primary-800" | 
+  "lg:text-primary-900" | 
+  "lg:text-primary-950" | 
   "lg:text-purple-100" | 
   "lg:text-purple-200" | 
   "lg:text-purple-300" | 
@@ -11358,6 +12694,7 @@ export type SayClass =
   "lg:text-violet-900" | 
   "lg:text-violet-950" | 
   "lg:text-warning" | 
+  "lg:text-white" | 
   "lg:text-xl" | 
   "lg:text-xs" | 
   "lg:text-yellow-100" | 
@@ -11393,6 +12730,7 @@ export type SayClass =
   "lg:to-amber-800" | 
   "lg:to-amber-900" | 
   "lg:to-amber-950" | 
+  "lg:to-black" | 
   "lg:to-blue-100" | 
   "lg:to-blue-200" | 
   "lg:to-blue-300" | 
@@ -11517,6 +12855,17 @@ export type SayClass =
   "lg:to-pink-900" | 
   "lg:to-pink-950" | 
   "lg:to-primary" | 
+  "lg:to-primary-100" | 
+  "lg:to-primary-200" | 
+  "lg:to-primary-300" | 
+  "lg:to-primary-400" | 
+  "lg:to-primary-50" | 
+  "lg:to-primary-500" | 
+  "lg:to-primary-600" | 
+  "lg:to-primary-700" | 
+  "lg:to-primary-800" | 
+  "lg:to-primary-900" | 
+  "lg:to-primary-950" | 
   "lg:to-purple-100" | 
   "lg:to-purple-200" | 
   "lg:to-purple-300" | 
@@ -11607,6 +12956,7 @@ export type SayClass =
   "lg:to-violet-900" | 
   "lg:to-violet-950" | 
   "lg:to-warning" | 
+  "lg:to-white" | 
   "lg:to-yellow-100" | 
   "lg:to-yellow-200" | 
   "lg:to-yellow-300" | 
@@ -11883,16 +13233,37 @@ export type SayClass =
   "m-96" | 
   "m-auto" | 
   "m-px" | 
+  "marquee" | 
+  "marquee-track" | 
   "max-h-0" | 
   "max-h-fit" | 
   "max-h-full" | 
   "max-h-max" | 
   "max-h-min" | 
+  "max-h-screen" | 
   "max-w-0" | 
+  "max-w-2xl" | 
+  "max-w-3xl" | 
+  "max-w-4xl" | 
+  "max-w-5xl" | 
+  "max-w-6xl" | 
+  "max-w-7xl" | 
   "max-w-fit" | 
   "max-w-full" | 
+  "max-w-lg" | 
   "max-w-max" | 
+  "max-w-md" | 
   "max-w-min" | 
+  "max-w-none" | 
+  "max-w-prose" | 
+  "max-w-screen-2xl" | 
+  "max-w-screen-lg" | 
+  "max-w-screen-md" | 
+  "max-w-screen-sm" | 
+  "max-w-screen-xl" | 
+  "max-w-sm" | 
+  "max-w-xl" | 
+  "max-w-xs" | 
   "mb-0" | 
   "mb-0.5" | 
   "mb-1" | 
@@ -12266,6 +13637,72 @@ export type SayClass =
   "md:-right-80" | 
   "md:-right-9" | 
   "md:-right-96" | 
+  "md:-space-x-0.5" | 
+  "md:-space-x-1" | 
+  "md:-space-x-1.5" | 
+  "md:-space-x-10" | 
+  "md:-space-x-11" | 
+  "md:-space-x-12" | 
+  "md:-space-x-14" | 
+  "md:-space-x-16" | 
+  "md:-space-x-2" | 
+  "md:-space-x-2.5" | 
+  "md:-space-x-20" | 
+  "md:-space-x-24" | 
+  "md:-space-x-28" | 
+  "md:-space-x-3" | 
+  "md:-space-x-3.5" | 
+  "md:-space-x-32" | 
+  "md:-space-x-36" | 
+  "md:-space-x-4" | 
+  "md:-space-x-40" | 
+  "md:-space-x-44" | 
+  "md:-space-x-48" | 
+  "md:-space-x-5" | 
+  "md:-space-x-52" | 
+  "md:-space-x-56" | 
+  "md:-space-x-6" | 
+  "md:-space-x-60" | 
+  "md:-space-x-64" | 
+  "md:-space-x-7" | 
+  "md:-space-x-72" | 
+  "md:-space-x-8" | 
+  "md:-space-x-80" | 
+  "md:-space-x-9" | 
+  "md:-space-x-96" | 
+  "md:-space-y-0.5" | 
+  "md:-space-y-1" | 
+  "md:-space-y-1.5" | 
+  "md:-space-y-10" | 
+  "md:-space-y-11" | 
+  "md:-space-y-12" | 
+  "md:-space-y-14" | 
+  "md:-space-y-16" | 
+  "md:-space-y-2" | 
+  "md:-space-y-2.5" | 
+  "md:-space-y-20" | 
+  "md:-space-y-24" | 
+  "md:-space-y-28" | 
+  "md:-space-y-3" | 
+  "md:-space-y-3.5" | 
+  "md:-space-y-32" | 
+  "md:-space-y-36" | 
+  "md:-space-y-4" | 
+  "md:-space-y-40" | 
+  "md:-space-y-44" | 
+  "md:-space-y-48" | 
+  "md:-space-y-5" | 
+  "md:-space-y-52" | 
+  "md:-space-y-56" | 
+  "md:-space-y-6" | 
+  "md:-space-y-60" | 
+  "md:-space-y-64" | 
+  "md:-space-y-7" | 
+  "md:-space-y-72" | 
+  "md:-space-y-8" | 
+  "md:-space-y-80" | 
+  "md:-space-y-9" | 
+  "md:-space-y-96" | 
   "md:-top-0.5" | 
   "md:-top-1" | 
   "md:-top-1.5" | 
@@ -12432,6 +13869,7 @@ export type SayClass =
   "md:bg-amber-800" | 
   "md:bg-amber-900" | 
   "md:bg-amber-950" | 
+  "md:bg-black" | 
   "md:bg-blue-100" | 
   "md:bg-blue-200" | 
   "md:bg-blue-300" | 
@@ -12566,6 +14004,17 @@ export type SayClass =
   "md:bg-pink-800" | 
   "md:bg-pink-900" | 
   "md:bg-pink-950" | 
+  "md:bg-primary-100" | 
+  "md:bg-primary-200" | 
+  "md:bg-primary-300" | 
+  "md:bg-primary-400" | 
+  "md:bg-primary-50" | 
+  "md:bg-primary-500" | 
+  "md:bg-primary-600" | 
+  "md:bg-primary-700" | 
+  "md:bg-primary-800" | 
+  "md:bg-primary-900" | 
+  "md:bg-primary-950" | 
   "md:bg-purple-100" | 
   "md:bg-purple-200" | 
   "md:bg-purple-300" | 
@@ -12657,6 +14106,7 @@ export type SayClass =
   "md:bg-violet-900" | 
   "md:bg-violet-950" | 
   "md:bg-warning" | 
+  "md:bg-white" | 
   "md:bg-yellow-100" | 
   "md:bg-yellow-200" | 
   "md:bg-yellow-300" | 
@@ -12706,6 +14156,7 @@ export type SayClass =
   "md:border-amber-950" | 
   "md:border-b" | 
   "md:border-b-0" | 
+  "md:border-black" | 
   "md:border-blue-100" | 
   "md:border-blue-200" | 
   "md:border-blue-300" | 
@@ -12838,6 +14289,17 @@ export type SayClass =
   "md:border-pink-800" | 
   "md:border-pink-900" | 
   "md:border-pink-950" | 
+  "md:border-primary-100" | 
+  "md:border-primary-200" | 
+  "md:border-primary-300" | 
+  "md:border-primary-400" | 
+  "md:border-primary-50" | 
+  "md:border-primary-500" | 
+  "md:border-primary-600" | 
+  "md:border-primary-700" | 
+  "md:border-primary-800" | 
+  "md:border-primary-900" | 
+  "md:border-primary-950" | 
   "md:border-purple-100" | 
   "md:border-purple-200" | 
   "md:border-purple-300" | 
@@ -12935,6 +14397,7 @@ export type SayClass =
   "md:border-violet-900" | 
   "md:border-violet-950" | 
   "md:border-warning" | 
+  "md:border-white" | 
   "md:border-yellow-100" | 
   "md:border-yellow-200" | 
   "md:border-yellow-300" | 
@@ -13135,6 +14598,7 @@ export type SayClass =
   "md:from-amber-800" | 
   "md:from-amber-900" | 
   "md:from-amber-950" | 
+  "md:from-black" | 
   "md:from-blue-100" | 
   "md:from-blue-200" | 
   "md:from-blue-300" | 
@@ -13259,6 +14723,17 @@ export type SayClass =
   "md:from-pink-900" | 
   "md:from-pink-950" | 
   "md:from-primary" | 
+  "md:from-primary-100" | 
+  "md:from-primary-200" | 
+  "md:from-primary-300" | 
+  "md:from-primary-400" | 
+  "md:from-primary-50" | 
+  "md:from-primary-500" | 
+  "md:from-primary-600" | 
+  "md:from-primary-700" | 
+  "md:from-primary-800" | 
+  "md:from-primary-900" | 
+  "md:from-primary-950" | 
   "md:from-purple-100" | 
   "md:from-purple-200" | 
   "md:from-purple-300" | 
@@ -13349,6 +14824,7 @@ export type SayClass =
   "md:from-violet-900" | 
   "md:from-violet-950" | 
   "md:from-warning" | 
+  "md:from-white" | 
   "md:from-yellow-100" | 
   "md:from-yellow-200" | 
   "md:from-yellow-300" | 
@@ -13664,11 +15140,30 @@ export type SayClass =
   "md:max-h-full" | 
   "md:max-h-max" | 
   "md:max-h-min" | 
+  "md:max-h-screen" | 
   "md:max-w-0" | 
+  "md:max-w-2xl" | 
+  "md:max-w-3xl" | 
+  "md:max-w-4xl" | 
+  "md:max-w-5xl" | 
+  "md:max-w-6xl" | 
+  "md:max-w-7xl" | 
   "md:max-w-fit" | 
   "md:max-w-full" | 
+  "md:max-w-lg" | 
   "md:max-w-max" | 
+  "md:max-w-md" | 
   "md:max-w-min" | 
+  "md:max-w-none" | 
+  "md:max-w-prose" | 
+  "md:max-w-screen-2xl" | 
+  "md:max-w-screen-lg" | 
+  "md:max-w-screen-md" | 
+  "md:max-w-screen-sm" | 
+  "md:max-w-screen-xl" | 
+  "md:max-w-sm" | 
+  "md:max-w-xl" | 
+  "md:max-w-xs" | 
   "md:mb-0" | 
   "md:mb-0.5" | 
   "md:mb-1" | 
@@ -13710,6 +15205,7 @@ export type SayClass =
   "md:min-h-full" | 
   "md:min-h-max" | 
   "md:min-h-min" | 
+  "md:min-h-screen" | 
   "md:min-w-0" | 
   "md:min-w-fit" | 
   "md:min-w-full" | 
@@ -14260,6 +15756,7 @@ export type SayClass =
   "md:right-9" | 
   "md:right-96" | 
   "md:right-px" | 
+  "md:ring" | 
   "md:ring-0" | 
   "md:ring-1" | 
   "md:ring-2" | 
@@ -14276,6 +15773,7 @@ export type SayClass =
   "md:ring-amber-800" | 
   "md:ring-amber-900" | 
   "md:ring-amber-950" | 
+  "md:ring-black" | 
   "md:ring-blue-100" | 
   "md:ring-blue-200" | 
   "md:ring-blue-300" | 
@@ -14403,6 +15901,17 @@ export type SayClass =
   "md:ring-pink-800" | 
   "md:ring-pink-900" | 
   "md:ring-pink-950" | 
+  "md:ring-primary-100" | 
+  "md:ring-primary-200" | 
+  "md:ring-primary-300" | 
+  "md:ring-primary-400" | 
+  "md:ring-primary-50" | 
+  "md:ring-primary-500" | 
+  "md:ring-primary-600" | 
+  "md:ring-primary-700" | 
+  "md:ring-primary-800" | 
+  "md:ring-primary-900" | 
+  "md:ring-primary-950" | 
   "md:ring-purple-100" | 
   "md:ring-purple-200" | 
   "md:ring-purple-300" | 
@@ -14491,6 +16000,7 @@ export type SayClass =
   "md:ring-violet-800" | 
   "md:ring-violet-900" | 
   "md:ring-violet-950" | 
+  "md:ring-white" | 
   "md:ring-yellow-100" | 
   "md:ring-yellow-200" | 
   "md:ring-yellow-300" | 
@@ -14672,6 +16182,76 @@ export type SayClass =
   "md:snap-start" | 
   "md:snap-x" | 
   "md:snap-y" | 
+  "md:space-x-0" | 
+  "md:space-x-0.5" | 
+  "md:space-x-1" | 
+  "md:space-x-1.5" | 
+  "md:space-x-10" | 
+  "md:space-x-11" | 
+  "md:space-x-12" | 
+  "md:space-x-14" | 
+  "md:space-x-16" | 
+  "md:space-x-2" | 
+  "md:space-x-2.5" | 
+  "md:space-x-20" | 
+  "md:space-x-24" | 
+  "md:space-x-28" | 
+  "md:space-x-3" | 
+  "md:space-x-3.5" | 
+  "md:space-x-32" | 
+  "md:space-x-36" | 
+  "md:space-x-4" | 
+  "md:space-x-40" | 
+  "md:space-x-44" | 
+  "md:space-x-48" | 
+  "md:space-x-5" | 
+  "md:space-x-52" | 
+  "md:space-x-56" | 
+  "md:space-x-6" | 
+  "md:space-x-60" | 
+  "md:space-x-64" | 
+  "md:space-x-7" | 
+  "md:space-x-72" | 
+  "md:space-x-8" | 
+  "md:space-x-80" | 
+  "md:space-x-9" | 
+  "md:space-x-96" | 
+  "md:space-x-px" | 
+  "md:space-y-0" | 
+  "md:space-y-0.5" | 
+  "md:space-y-1" | 
+  "md:space-y-1.5" | 
+  "md:space-y-10" | 
+  "md:space-y-11" | 
+  "md:space-y-12" | 
+  "md:space-y-14" | 
+  "md:space-y-16" | 
+  "md:space-y-2" | 
+  "md:space-y-2.5" | 
+  "md:space-y-20" | 
+  "md:space-y-24" | 
+  "md:space-y-28" | 
+  "md:space-y-3" | 
+  "md:space-y-3.5" | 
+  "md:space-y-32" | 
+  "md:space-y-36" | 
+  "md:space-y-4" | 
+  "md:space-y-40" | 
+  "md:space-y-44" | 
+  "md:space-y-48" | 
+  "md:space-y-5" | 
+  "md:space-y-52" | 
+  "md:space-y-56" | 
+  "md:space-y-6" | 
+  "md:space-y-60" | 
+  "md:space-y-64" | 
+  "md:space-y-7" | 
+  "md:space-y-72" | 
+  "md:space-y-8" | 
+  "md:space-y-80" | 
+  "md:space-y-9" | 
+  "md:space-y-96" | 
+  "md:space-y-px" | 
   "md:static" | 
   "md:sticky" | 
   "md:table" | 
@@ -14699,6 +16279,7 @@ export type SayClass =
   "md:text-amber-900" | 
   "md:text-amber-950" | 
   "md:text-base" | 
+  "md:text-black" | 
   "md:text-blue-100" | 
   "md:text-blue-200" | 
   "md:text-blue-300" | 
@@ -14831,6 +16412,17 @@ export type SayClass =
   "md:text-pink-800" | 
   "md:text-pink-900" | 
   "md:text-pink-950" | 
+  "md:text-primary-100" | 
+  "md:text-primary-200" | 
+  "md:text-primary-300" | 
+  "md:text-primary-400" | 
+  "md:text-primary-50" | 
+  "md:text-primary-500" | 
+  "md:text-primary-600" | 
+  "md:text-primary-700" | 
+  "md:text-primary-800" | 
+  "md:text-primary-900" | 
+  "md:text-primary-950" | 
   "md:text-purple-100" | 
   "md:text-purple-200" | 
   "md:text-purple-300" | 
@@ -14925,6 +16517,7 @@ export type SayClass =
   "md:text-violet-900" | 
   "md:text-violet-950" | 
   "md:text-warning" | 
+  "md:text-white" | 
   "md:text-xl" | 
   "md:text-xs" | 
   "md:text-yellow-100" | 
@@ -14960,6 +16553,7 @@ export type SayClass =
   "md:to-amber-800" | 
   "md:to-amber-900" | 
   "md:to-amber-950" | 
+  "md:to-black" | 
   "md:to-blue-100" | 
   "md:to-blue-200" | 
   "md:to-blue-300" | 
@@ -15084,6 +16678,17 @@ export type SayClass =
   "md:to-pink-900" | 
   "md:to-pink-950" | 
   "md:to-primary" | 
+  "md:to-primary-100" | 
+  "md:to-primary-200" | 
+  "md:to-primary-300" | 
+  "md:to-primary-400" | 
+  "md:to-primary-50" | 
+  "md:to-primary-500" | 
+  "md:to-primary-600" | 
+  "md:to-primary-700" | 
+  "md:to-primary-800" | 
+  "md:to-primary-900" | 
+  "md:to-primary-950" | 
   "md:to-purple-100" | 
   "md:to-purple-200" | 
   "md:to-purple-300" | 
@@ -15174,6 +16779,7 @@ export type SayClass =
   "md:to-violet-900" | 
   "md:to-violet-950" | 
   "md:to-warning" | 
+  "md:to-white" | 
   "md:to-yellow-100" | 
   "md:to-yellow-200" | 
   "md:to-yellow-300" | 
@@ -15407,11 +17013,14 @@ export type SayClass =
   "md:z-40" | 
   "md:z-50" | 
   "md:z-auto" | 
+  "me-auto" | 
+  "mesh-bg" | 
   "min-h-0" | 
   "min-h-fit" | 
   "min-h-full" | 
   "min-h-max" | 
   "min-h-min" | 
+  "min-h-screen" | 
   "min-w-0" | 
   "min-w-fit" | 
   "min-w-full" | 
@@ -15511,6 +17120,7 @@ export type SayClass =
   "mr-96" | 
   "mr-auto" | 
   "mr-px" | 
+  "ms-auto" | 
   "mt-0" | 
   "mt-0.5" | 
   "mt-1" | 
@@ -15620,11 +17230,13 @@ export type SayClass =
   "my-auto" | 
   "my-px" | 
   "navbar" | 
+  "navbar," | 
   "navbar-brand" | 
   "navbar-link" | 
   "navbar-link:hover" | 
   "navbar-links" | 
   "no-underline" | 
+  "noise-overlay::after" | 
   "normal-case" | 
   "not-italic" | 
   "object-bottom" | 
@@ -15722,6 +17334,7 @@ export type SayClass =
   "p-9" | 
   "p-96" | 
   "p-px" | 
+  "parallax-slow" | 
   "pb-0" | 
   "pb-0.5" | 
   "pb-1" | 
@@ -15757,6 +17370,7 @@ export type SayClass =
   "pb-9" | 
   "pb-96" | 
   "pb-px" | 
+  "pe-4" | 
   "pl-0" | 
   "pl-0.5" | 
   "pl-1" | 
@@ -15830,6 +17444,7 @@ export type SayClass =
   "pr-96" | 
   "pr-px" | 
   "prose" | 
+  "ps-4" | 
   "pt-0" | 
   "pt-0.5" | 
   "pt-1" | 
@@ -15865,6 +17480,7 @@ export type SayClass =
   "pt-9" | 
   "pt-96" | 
   "pt-px" | 
+  "pulse-ring::after" | 
   "px-0" | 
   "px-0.5" | 
   "px-1" | 
@@ -15941,6 +17557,7 @@ export type SayClass =
   "resize-none" | 
   "resize-x" | 
   "resize-y" | 
+  "reveal" | 
   "right-0" | 
   "right-0.5" | 
   "right-1" | 
@@ -15976,6 +17593,7 @@ export type SayClass =
   "right-9" | 
   "right-96" | 
   "right-px" | 
+  "ring" | 
   "ring-0" | 
   "ring-1" | 
   "ring-2" | 
@@ -15992,6 +17610,7 @@ export type SayClass =
   "ring-amber-800" | 
   "ring-amber-900" | 
   "ring-amber-950" | 
+  "ring-black" | 
   "ring-blue-100" | 
   "ring-blue-200" | 
   "ring-blue-300" | 
@@ -16119,6 +17738,17 @@ export type SayClass =
   "ring-pink-800" | 
   "ring-pink-900" | 
   "ring-pink-950" | 
+  "ring-primary-100" | 
+  "ring-primary-200" | 
+  "ring-primary-300" | 
+  "ring-primary-400" | 
+  "ring-primary-50" | 
+  "ring-primary-500" | 
+  "ring-primary-600" | 
+  "ring-primary-700" | 
+  "ring-primary-800" | 
+  "ring-primary-900" | 
+  "ring-primary-950" | 
   "ring-purple-100" | 
   "ring-purple-200" | 
   "ring-purple-300" | 
@@ -16207,6 +17837,7 @@ export type SayClass =
   "ring-violet-800" | 
   "ring-violet-900" | 
   "ring-violet-950" | 
+  "ring-white" | 
   "ring-yellow-100" | 
   "ring-yellow-200" | 
   "ring-yellow-300" | 
@@ -16373,6 +18004,9 @@ export type SayClass =
   "shadow-xl" | 
   "shrink" | 
   "shrink-0" | 
+  "sidebar" | 
+  "sidebar-link" | 
+  "sidebar-link:hover," | 
   "skeleton" | 
   "skew-x-0" | 
   "skew-x-1" | 
@@ -16723,6 +18357,72 @@ export type SayClass =
   "sm:-right-80" | 
   "sm:-right-9" | 
   "sm:-right-96" | 
+  "sm:-space-x-0.5" | 
+  "sm:-space-x-1" | 
+  "sm:-space-x-1.5" | 
+  "sm:-space-x-10" | 
+  "sm:-space-x-11" | 
+  "sm:-space-x-12" | 
+  "sm:-space-x-14" | 
+  "sm:-space-x-16" | 
+  "sm:-space-x-2" | 
+  "sm:-space-x-2.5" | 
+  "sm:-space-x-20" | 
+  "sm:-space-x-24" | 
+  "sm:-space-x-28" | 
+  "sm:-space-x-3" | 
+  "sm:-space-x-3.5" | 
+  "sm:-space-x-32" | 
+  "sm:-space-x-36" | 
+  "sm:-space-x-4" | 
+  "sm:-space-x-40" | 
+  "sm:-space-x-44" | 
+  "sm:-space-x-48" | 
+  "sm:-space-x-5" | 
+  "sm:-space-x-52" | 
+  "sm:-space-x-56" | 
+  "sm:-space-x-6" | 
+  "sm:-space-x-60" | 
+  "sm:-space-x-64" | 
+  "sm:-space-x-7" | 
+  "sm:-space-x-72" | 
+  "sm:-space-x-8" | 
+  "sm:-space-x-80" | 
+  "sm:-space-x-9" | 
+  "sm:-space-x-96" | 
+  "sm:-space-y-0.5" | 
+  "sm:-space-y-1" | 
+  "sm:-space-y-1.5" | 
+  "sm:-space-y-10" | 
+  "sm:-space-y-11" | 
+  "sm:-space-y-12" | 
+  "sm:-space-y-14" | 
+  "sm:-space-y-16" | 
+  "sm:-space-y-2" | 
+  "sm:-space-y-2.5" | 
+  "sm:-space-y-20" | 
+  "sm:-space-y-24" | 
+  "sm:-space-y-28" | 
+  "sm:-space-y-3" | 
+  "sm:-space-y-3.5" | 
+  "sm:-space-y-32" | 
+  "sm:-space-y-36" | 
+  "sm:-space-y-4" | 
+  "sm:-space-y-40" | 
+  "sm:-space-y-44" | 
+  "sm:-space-y-48" | 
+  "sm:-space-y-5" | 
+  "sm:-space-y-52" | 
+  "sm:-space-y-56" | 
+  "sm:-space-y-6" | 
+  "sm:-space-y-60" | 
+  "sm:-space-y-64" | 
+  "sm:-space-y-7" | 
+  "sm:-space-y-72" | 
+  "sm:-space-y-8" | 
+  "sm:-space-y-80" | 
+  "sm:-space-y-9" | 
+  "sm:-space-y-96" | 
   "sm:-top-0.5" | 
   "sm:-top-1" | 
   "sm:-top-1.5" | 
@@ -16889,6 +18589,7 @@ export type SayClass =
   "sm:bg-amber-800" | 
   "sm:bg-amber-900" | 
   "sm:bg-amber-950" | 
+  "sm:bg-black" | 
   "sm:bg-blue-100" | 
   "sm:bg-blue-200" | 
   "sm:bg-blue-300" | 
@@ -17023,6 +18724,17 @@ export type SayClass =
   "sm:bg-pink-800" | 
   "sm:bg-pink-900" | 
   "sm:bg-pink-950" | 
+  "sm:bg-primary-100" | 
+  "sm:bg-primary-200" | 
+  "sm:bg-primary-300" | 
+  "sm:bg-primary-400" | 
+  "sm:bg-primary-50" | 
+  "sm:bg-primary-500" | 
+  "sm:bg-primary-600" | 
+  "sm:bg-primary-700" | 
+  "sm:bg-primary-800" | 
+  "sm:bg-primary-900" | 
+  "sm:bg-primary-950" | 
   "sm:bg-purple-100" | 
   "sm:bg-purple-200" | 
   "sm:bg-purple-300" | 
@@ -17114,6 +18826,7 @@ export type SayClass =
   "sm:bg-violet-900" | 
   "sm:bg-violet-950" | 
   "sm:bg-warning" | 
+  "sm:bg-white" | 
   "sm:bg-yellow-100" | 
   "sm:bg-yellow-200" | 
   "sm:bg-yellow-300" | 
@@ -17163,6 +18876,7 @@ export type SayClass =
   "sm:border-amber-950" | 
   "sm:border-b" | 
   "sm:border-b-0" | 
+  "sm:border-black" | 
   "sm:border-blue-100" | 
   "sm:border-blue-200" | 
   "sm:border-blue-300" | 
@@ -17295,6 +19009,17 @@ export type SayClass =
   "sm:border-pink-800" | 
   "sm:border-pink-900" | 
   "sm:border-pink-950" | 
+  "sm:border-primary-100" | 
+  "sm:border-primary-200" | 
+  "sm:border-primary-300" | 
+  "sm:border-primary-400" | 
+  "sm:border-primary-50" | 
+  "sm:border-primary-500" | 
+  "sm:border-primary-600" | 
+  "sm:border-primary-700" | 
+  "sm:border-primary-800" | 
+  "sm:border-primary-900" | 
+  "sm:border-primary-950" | 
   "sm:border-purple-100" | 
   "sm:border-purple-200" | 
   "sm:border-purple-300" | 
@@ -17392,6 +19117,7 @@ export type SayClass =
   "sm:border-violet-900" | 
   "sm:border-violet-950" | 
   "sm:border-warning" | 
+  "sm:border-white" | 
   "sm:border-yellow-100" | 
   "sm:border-yellow-200" | 
   "sm:border-yellow-300" | 
@@ -17592,6 +19318,7 @@ export type SayClass =
   "sm:from-amber-800" | 
   "sm:from-amber-900" | 
   "sm:from-amber-950" | 
+  "sm:from-black" | 
   "sm:from-blue-100" | 
   "sm:from-blue-200" | 
   "sm:from-blue-300" | 
@@ -17716,6 +19443,17 @@ export type SayClass =
   "sm:from-pink-900" | 
   "sm:from-pink-950" | 
   "sm:from-primary" | 
+  "sm:from-primary-100" | 
+  "sm:from-primary-200" | 
+  "sm:from-primary-300" | 
+  "sm:from-primary-400" | 
+  "sm:from-primary-50" | 
+  "sm:from-primary-500" | 
+  "sm:from-primary-600" | 
+  "sm:from-primary-700" | 
+  "sm:from-primary-800" | 
+  "sm:from-primary-900" | 
+  "sm:from-primary-950" | 
   "sm:from-purple-100" | 
   "sm:from-purple-200" | 
   "sm:from-purple-300" | 
@@ -17806,6 +19544,7 @@ export type SayClass =
   "sm:from-violet-900" | 
   "sm:from-violet-950" | 
   "sm:from-warning" | 
+  "sm:from-white" | 
   "sm:from-yellow-100" | 
   "sm:from-yellow-200" | 
   "sm:from-yellow-300" | 
@@ -18121,11 +19860,30 @@ export type SayClass =
   "sm:max-h-full" | 
   "sm:max-h-max" | 
   "sm:max-h-min" | 
+  "sm:max-h-screen" | 
   "sm:max-w-0" | 
+  "sm:max-w-2xl" | 
+  "sm:max-w-3xl" | 
+  "sm:max-w-4xl" | 
+  "sm:max-w-5xl" | 
+  "sm:max-w-6xl" | 
+  "sm:max-w-7xl" | 
   "sm:max-w-fit" | 
   "sm:max-w-full" | 
+  "sm:max-w-lg" | 
   "sm:max-w-max" | 
+  "sm:max-w-md" | 
   "sm:max-w-min" | 
+  "sm:max-w-none" | 
+  "sm:max-w-prose" | 
+  "sm:max-w-screen-2xl" | 
+  "sm:max-w-screen-lg" | 
+  "sm:max-w-screen-md" | 
+  "sm:max-w-screen-sm" | 
+  "sm:max-w-screen-xl" | 
+  "sm:max-w-sm" | 
+  "sm:max-w-xl" | 
+  "sm:max-w-xs" | 
   "sm:mb-0" | 
   "sm:mb-0.5" | 
   "sm:mb-1" | 
@@ -18167,6 +19925,7 @@ export type SayClass =
   "sm:min-h-full" | 
   "sm:min-h-max" | 
   "sm:min-h-min" | 
+  "sm:min-h-screen" | 
   "sm:min-w-0" | 
   "sm:min-w-fit" | 
   "sm:min-w-full" | 
@@ -18717,6 +20476,7 @@ export type SayClass =
   "sm:right-9" | 
   "sm:right-96" | 
   "sm:right-px" | 
+  "sm:ring" | 
   "sm:ring-0" | 
   "sm:ring-1" | 
   "sm:ring-2" | 
@@ -18733,6 +20493,7 @@ export type SayClass =
   "sm:ring-amber-800" | 
   "sm:ring-amber-900" | 
   "sm:ring-amber-950" | 
+  "sm:ring-black" | 
   "sm:ring-blue-100" | 
   "sm:ring-blue-200" | 
   "sm:ring-blue-300" | 
@@ -18860,6 +20621,17 @@ export type SayClass =
   "sm:ring-pink-800" | 
   "sm:ring-pink-900" | 
   "sm:ring-pink-950" | 
+  "sm:ring-primary-100" | 
+  "sm:ring-primary-200" | 
+  "sm:ring-primary-300" | 
+  "sm:ring-primary-400" | 
+  "sm:ring-primary-50" | 
+  "sm:ring-primary-500" | 
+  "sm:ring-primary-600" | 
+  "sm:ring-primary-700" | 
+  "sm:ring-primary-800" | 
+  "sm:ring-primary-900" | 
+  "sm:ring-primary-950" | 
   "sm:ring-purple-100" | 
   "sm:ring-purple-200" | 
   "sm:ring-purple-300" | 
@@ -18948,6 +20720,7 @@ export type SayClass =
   "sm:ring-violet-800" | 
   "sm:ring-violet-900" | 
   "sm:ring-violet-950" | 
+  "sm:ring-white" | 
   "sm:ring-yellow-100" | 
   "sm:ring-yellow-200" | 
   "sm:ring-yellow-300" | 
@@ -19129,6 +20902,76 @@ export type SayClass =
   "sm:snap-start" | 
   "sm:snap-x" | 
   "sm:snap-y" | 
+  "sm:space-x-0" | 
+  "sm:space-x-0.5" | 
+  "sm:space-x-1" | 
+  "sm:space-x-1.5" | 
+  "sm:space-x-10" | 
+  "sm:space-x-11" | 
+  "sm:space-x-12" | 
+  "sm:space-x-14" | 
+  "sm:space-x-16" | 
+  "sm:space-x-2" | 
+  "sm:space-x-2.5" | 
+  "sm:space-x-20" | 
+  "sm:space-x-24" | 
+  "sm:space-x-28" | 
+  "sm:space-x-3" | 
+  "sm:space-x-3.5" | 
+  "sm:space-x-32" | 
+  "sm:space-x-36" | 
+  "sm:space-x-4" | 
+  "sm:space-x-40" | 
+  "sm:space-x-44" | 
+  "sm:space-x-48" | 
+  "sm:space-x-5" | 
+  "sm:space-x-52" | 
+  "sm:space-x-56" | 
+  "sm:space-x-6" | 
+  "sm:space-x-60" | 
+  "sm:space-x-64" | 
+  "sm:space-x-7" | 
+  "sm:space-x-72" | 
+  "sm:space-x-8" | 
+  "sm:space-x-80" | 
+  "sm:space-x-9" | 
+  "sm:space-x-96" | 
+  "sm:space-x-px" | 
+  "sm:space-y-0" | 
+  "sm:space-y-0.5" | 
+  "sm:space-y-1" | 
+  "sm:space-y-1.5" | 
+  "sm:space-y-10" | 
+  "sm:space-y-11" | 
+  "sm:space-y-12" | 
+  "sm:space-y-14" | 
+  "sm:space-y-16" | 
+  "sm:space-y-2" | 
+  "sm:space-y-2.5" | 
+  "sm:space-y-20" | 
+  "sm:space-y-24" | 
+  "sm:space-y-28" | 
+  "sm:space-y-3" | 
+  "sm:space-y-3.5" | 
+  "sm:space-y-32" | 
+  "sm:space-y-36" | 
+  "sm:space-y-4" | 
+  "sm:space-y-40" | 
+  "sm:space-y-44" | 
+  "sm:space-y-48" | 
+  "sm:space-y-5" | 
+  "sm:space-y-52" | 
+  "sm:space-y-56" | 
+  "sm:space-y-6" | 
+  "sm:space-y-60" | 
+  "sm:space-y-64" | 
+  "sm:space-y-7" | 
+  "sm:space-y-72" | 
+  "sm:space-y-8" | 
+  "sm:space-y-80" | 
+  "sm:space-y-9" | 
+  "sm:space-y-96" | 
+  "sm:space-y-px" | 
   "sm:static" | 
   "sm:sticky" | 
   "sm:table" | 
@@ -19156,6 +20999,7 @@ export type SayClass =
   "sm:text-amber-900" | 
   "sm:text-amber-950" | 
   "sm:text-base" | 
+  "sm:text-black" | 
   "sm:text-blue-100" | 
   "sm:text-blue-200" | 
   "sm:text-blue-300" | 
@@ -19288,6 +21132,17 @@ export type SayClass =
   "sm:text-pink-800" | 
   "sm:text-pink-900" | 
   "sm:text-pink-950" | 
+  "sm:text-primary-100" | 
+  "sm:text-primary-200" | 
+  "sm:text-primary-300" | 
+  "sm:text-primary-400" | 
+  "sm:text-primary-50" | 
+  "sm:text-primary-500" | 
+  "sm:text-primary-600" | 
+  "sm:text-primary-700" | 
+  "sm:text-primary-800" | 
+  "sm:text-primary-900" | 
+  "sm:text-primary-950" | 
   "sm:text-purple-100" | 
   "sm:text-purple-200" | 
   "sm:text-purple-300" | 
@@ -19382,6 +21237,7 @@ export type SayClass =
   "sm:text-violet-900" | 
   "sm:text-violet-950" | 
   "sm:text-warning" | 
+  "sm:text-white" | 
   "sm:text-xl" | 
   "sm:text-xs" | 
   "sm:text-yellow-100" | 
@@ -19417,6 +21273,7 @@ export type SayClass =
   "sm:to-amber-800" | 
   "sm:to-amber-900" | 
   "sm:to-amber-950" | 
+  "sm:to-black" | 
   "sm:to-blue-100" | 
   "sm:to-blue-200" | 
   "sm:to-blue-300" | 
@@ -19541,6 +21398,17 @@ export type SayClass =
   "sm:to-pink-900" | 
   "sm:to-pink-950" | 
   "sm:to-primary" | 
+  "sm:to-primary-100" | 
+  "sm:to-primary-200" | 
+  "sm:to-primary-300" | 
+  "sm:to-primary-400" | 
+  "sm:to-primary-50" | 
+  "sm:to-primary-500" | 
+  "sm:to-primary-600" | 
+  "sm:to-primary-700" | 
+  "sm:to-primary-800" | 
+  "sm:to-primary-900" | 
+  "sm:to-primary-950" | 
   "sm:to-purple-100" | 
   "sm:to-purple-200" | 
   "sm:to-purple-300" | 
@@ -19631,6 +21499,7 @@ export type SayClass =
   "sm:to-violet-900" | 
   "sm:to-violet-950" | 
   "sm:to-warning" | 
+  "sm:to-white" | 
   "sm:to-yellow-100" | 
   "sm:to-yellow-200" | 
   "sm:to-yellow-300" | 
@@ -19873,10 +21742,84 @@ export type SayClass =
   "snap-start" | 
   "snap-x" | 
   "snap-y" | 
+  "space-x-0" | 
+  "space-x-0.5" | 
+  "space-x-1" | 
+  "space-x-1.5" | 
+  "space-x-10" | 
+  "space-x-11" | 
+  "space-x-12" | 
+  "space-x-14" | 
+  "space-x-16" | 
+  "space-x-2" | 
+  "space-x-2.5" | 
+  "space-x-20" | 
+  "space-x-24" | 
+  "space-x-28" | 
+  "space-x-3" | 
+  "space-x-3.5" | 
+  "space-x-32" | 
+  "space-x-36" | 
+  "space-x-4" | 
+  "space-x-40" | 
+  "space-x-44" | 
+  "space-x-48" | 
+  "space-x-5" | 
+  "space-x-52" | 
+  "space-x-56" | 
+  "space-x-6" | 
+  "space-x-60" | 
+  "space-x-64" | 
+  "space-x-7" | 
+  "space-x-72" | 
+  "space-x-8" | 
+  "space-x-80" | 
+  "space-x-9" | 
+  "space-x-96" | 
+  "space-x-px" | 
+  "space-y-0" | 
+  "space-y-0.5" | 
+  "space-y-1" | 
+  "space-y-1.5" | 
+  "space-y-10" | 
+  "space-y-11" | 
+  "space-y-12" | 
+  "space-y-14" | 
+  "space-y-16" | 
+  "space-y-2" | 
+  "space-y-2.5" | 
+  "space-y-20" | 
+  "space-y-24" | 
+  "space-y-28" | 
+  "space-y-3" | 
+  "space-y-3.5" | 
+  "space-y-32" | 
+  "space-y-36" | 
+  "space-y-4" | 
+  "space-y-40" | 
+  "space-y-44" | 
+  "space-y-48" | 
+  "space-y-5" | 
+  "space-y-52" | 
+  "space-y-56" | 
+  "space-y-6" | 
+  "space-y-60" | 
+  "space-y-64" | 
+  "space-y-7" | 
+  "space-y-72" | 
+  "space-y-8" | 
+  "space-y-80" | 
+  "space-y-9" | 
+  "space-y-96" | 
+  "space-y-px" | 
   "spinner" | 
   "spinner-lg" | 
   "spinner-sm" | 
+  "spotlight" | 
+  "spotlight::before" | 
+  "spotlight:hover::before" | 
   "stack" | 
+  "stat-card" | 
   "static" | 
   "sticky" | 
   "switch" | 
@@ -19913,6 +21856,7 @@ export type SayClass =
   "text-amber-900" | 
   "text-amber-950" | 
   "text-base" | 
+  "text-black" | 
   "text-blue-100" | 
   "text-blue-200" | 
   "text-blue-300" | 
@@ -20017,6 +21961,7 @@ export type SayClass =
   "text-neutral-200" | 
   "text-neutral-300" | 
   "text-neutral-400" | 
+  "text-neutral-400," | 
   "text-neutral-50" | 
   "text-neutral-500" | 
   "text-neutral-600" | 
@@ -20046,6 +21991,17 @@ export type SayClass =
   "text-pink-800" | 
   "text-pink-900" | 
   "text-pink-950" | 
+  "text-primary-100" | 
+  "text-primary-200" | 
+  "text-primary-300" | 
+  "text-primary-400" | 
+  "text-primary-50" | 
+  "text-primary-500" | 
+  "text-primary-600" | 
+  "text-primary-700" | 
+  "text-primary-800" | 
+  "text-primary-900" | 
+  "text-primary-950" | 
   "text-purple-100" | 
   "text-purple-200" | 
   "text-purple-300" | 
@@ -20140,6 +22096,7 @@ export type SayClass =
   "text-violet-900" | 
   "text-violet-950" | 
   "text-warning" | 
+  "text-white" | 
   "text-xl" | 
   "text-xs" | 
   "text-yellow-100" | 
@@ -20170,6 +22127,9 @@ export type SayClass =
   "textarea:disabled," | 
   "textarea:focus," | 
   "textarea:hover," | 
+  "theme-toggle," | 
+  "tilt" | 
+  "tilt:hover" | 
   "to-amber-100" | 
   "to-amber-200" | 
   "to-amber-300" | 
@@ -20181,6 +22141,7 @@ export type SayClass =
   "to-amber-800" | 
   "to-amber-900" | 
   "to-amber-950" | 
+  "to-black" | 
   "to-blue-100" | 
   "to-blue-200" | 
   "to-blue-300" | 
@@ -20305,6 +22266,17 @@ export type SayClass =
   "to-pink-900" | 
   "to-pink-950" | 
   "to-primary" | 
+  "to-primary-100" | 
+  "to-primary-200" | 
+  "to-primary-300" | 
+  "to-primary-400" | 
+  "to-primary-50" | 
+  "to-primary-500" | 
+  "to-primary-600" | 
+  "to-primary-700" | 
+  "to-primary-800" | 
+  "to-primary-900" | 
+  "to-primary-950" | 
   "to-purple-100" | 
   "to-purple-200" | 
   "to-purple-300" | 
@@ -20395,6 +22367,7 @@ export type SayClass =
   "to-violet-900" | 
   "to-violet-950" | 
   "to-warning" | 
+  "to-white" | 
   "to-yellow-100" | 
   "to-yellow-200" | 
   "to-yellow-300" | 
@@ -20418,6 +22391,7 @@ export type SayClass =
   "to-zinc-900" | 
   "to-zinc-950" | 
   "toast" | 
+  "toast," | 
   "tooltip" | 
   "tooltip::after" | 
   "tooltip::after," | 
@@ -20964,6 +22938,72 @@ export type SayClass =
   "xl:-right-80" | 
   "xl:-right-9" | 
   "xl:-right-96" | 
+  "xl:-space-x-0.5" | 
+  "xl:-space-x-1" | 
+  "xl:-space-x-1.5" | 
+  "xl:-space-x-10" | 
+  "xl:-space-x-11" | 
+  "xl:-space-x-12" | 
+  "xl:-space-x-14" | 
+  "xl:-space-x-16" | 
+  "xl:-space-x-2" | 
+  "xl:-space-x-2.5" | 
+  "xl:-space-x-20" | 
+  "xl:-space-x-24" | 
+  "xl:-space-x-28" | 
+  "xl:-space-x-3" | 
+  "xl:-space-x-3.5" | 
+  "xl:-space-x-32" | 
+  "xl:-space-x-36" | 
+  "xl:-space-x-4" | 
+  "xl:-space-x-40" | 
+  "xl:-space-x-44" | 
+  "xl:-space-x-48" | 
+  "xl:-space-x-5" | 
+  "xl:-space-x-52" | 
+  "xl:-space-x-56" | 
+  "xl:-space-x-6" | 
+  "xl:-space-x-60" | 
+  "xl:-space-x-64" | 
+  "xl:-space-x-7" | 
+  "xl:-space-x-72" | 
+  "xl:-space-x-8" | 
+  "xl:-space-x-80" | 
+  "xl:-space-x-9" | 
+  "xl:-space-x-96" | 
+  "xl:-space-y-0.5" | 
+  "xl:-space-y-1" | 
+  "xl:-space-y-1.5" | 
+  "xl:-space-y-10" | 
+  "xl:-space-y-11" | 
+  "xl:-space-y-12" | 
+  "xl:-space-y-14" | 
+  "xl:-space-y-16" | 
+  "xl:-space-y-2" | 
+  "xl:-space-y-2.5" | 
+  "xl:-space-y-20" | 
+  "xl:-space-y-24" | 
+  "xl:-space-y-28" | 
+  "xl:-space-y-3" | 
+  "xl:-space-y-3.5" | 
+  "xl:-space-y-32" | 
+  "xl:-space-y-36" | 
+  "xl:-space-y-4" | 
+  "xl:-space-y-40" | 
+  "xl:-space-y-44" | 
+  "xl:-space-y-48" | 
+  "xl:-space-y-5" | 
+  "xl:-space-y-52" | 
+  "xl:-space-y-56" | 
+  "xl:-space-y-6" | 
+  "xl:-space-y-60" | 
+  "xl:-space-y-64" | 
+  "xl:-space-y-7" | 
+  "xl:-space-y-72" | 
+  "xl:-space-y-8" | 
+  "xl:-space-y-80" | 
+  "xl:-space-y-9" | 
+  "xl:-space-y-96" | 
   "xl:-top-0.5" | 
   "xl:-top-1" | 
   "xl:-top-1.5" | 
@@ -21130,6 +23170,7 @@ export type SayClass =
   "xl:bg-amber-800" | 
   "xl:bg-amber-900" | 
   "xl:bg-amber-950" | 
+  "xl:bg-black" | 
   "xl:bg-blue-100" | 
   "xl:bg-blue-200" | 
   "xl:bg-blue-300" | 
@@ -21264,6 +23305,17 @@ export type SayClass =
   "xl:bg-pink-800" | 
   "xl:bg-pink-900" | 
   "xl:bg-pink-950" | 
+  "xl:bg-primary-100" | 
+  "xl:bg-primary-200" | 
+  "xl:bg-primary-300" | 
+  "xl:bg-primary-400" | 
+  "xl:bg-primary-50" | 
+  "xl:bg-primary-500" | 
+  "xl:bg-primary-600" | 
+  "xl:bg-primary-700" | 
+  "xl:bg-primary-800" | 
+  "xl:bg-primary-900" | 
+  "xl:bg-primary-950" | 
   "xl:bg-purple-100" | 
   "xl:bg-purple-200" | 
   "xl:bg-purple-300" | 
@@ -21355,6 +23407,7 @@ export type SayClass =
   "xl:bg-violet-900" | 
   "xl:bg-violet-950" | 
   "xl:bg-warning" | 
+  "xl:bg-white" | 
   "xl:bg-yellow-100" | 
   "xl:bg-yellow-200" | 
   "xl:bg-yellow-300" | 
@@ -21404,6 +23457,7 @@ export type SayClass =
   "xl:border-amber-950" | 
   "xl:border-b" | 
   "xl:border-b-0" | 
+  "xl:border-black" | 
   "xl:border-blue-100" | 
   "xl:border-blue-200" | 
   "xl:border-blue-300" | 
@@ -21536,6 +23590,17 @@ export type SayClass =
   "xl:border-pink-800" | 
   "xl:border-pink-900" | 
   "xl:border-pink-950" | 
+  "xl:border-primary-100" | 
+  "xl:border-primary-200" | 
+  "xl:border-primary-300" | 
+  "xl:border-primary-400" | 
+  "xl:border-primary-50" | 
+  "xl:border-primary-500" | 
+  "xl:border-primary-600" | 
+  "xl:border-primary-700" | 
+  "xl:border-primary-800" | 
+  "xl:border-primary-900" | 
+  "xl:border-primary-950" | 
   "xl:border-purple-100" | 
   "xl:border-purple-200" | 
   "xl:border-purple-300" | 
@@ -21633,6 +23698,7 @@ export type SayClass =
   "xl:border-violet-900" | 
   "xl:border-violet-950" | 
   "xl:border-warning" | 
+  "xl:border-white" | 
   "xl:border-yellow-100" | 
   "xl:border-yellow-200" | 
   "xl:border-yellow-300" | 
@@ -21833,6 +23899,7 @@ export type SayClass =
   "xl:from-amber-800" | 
   "xl:from-amber-900" | 
   "xl:from-amber-950" | 
+  "xl:from-black" | 
   "xl:from-blue-100" | 
   "xl:from-blue-200" | 
   "xl:from-blue-300" | 
@@ -21957,6 +24024,17 @@ export type SayClass =
   "xl:from-pink-900" | 
   "xl:from-pink-950" | 
   "xl:from-primary" | 
+  "xl:from-primary-100" | 
+  "xl:from-primary-200" | 
+  "xl:from-primary-300" | 
+  "xl:from-primary-400" | 
+  "xl:from-primary-50" | 
+  "xl:from-primary-500" | 
+  "xl:from-primary-600" | 
+  "xl:from-primary-700" | 
+  "xl:from-primary-800" | 
+  "xl:from-primary-900" | 
+  "xl:from-primary-950" | 
   "xl:from-purple-100" | 
   "xl:from-purple-200" | 
   "xl:from-purple-300" | 
@@ -22047,6 +24125,7 @@ export type SayClass =
   "xl:from-violet-900" | 
   "xl:from-violet-950" | 
   "xl:from-warning" | 
+  "xl:from-white" | 
   "xl:from-yellow-100" | 
   "xl:from-yellow-200" | 
   "xl:from-yellow-300" | 
@@ -22362,11 +24441,30 @@ export type SayClass =
   "xl:max-h-full" | 
   "xl:max-h-max" | 
   "xl:max-h-min" | 
+  "xl:max-h-screen" | 
   "xl:max-w-0" | 
+  "xl:max-w-2xl" | 
+  "xl:max-w-3xl" | 
+  "xl:max-w-4xl" | 
+  "xl:max-w-5xl" | 
+  "xl:max-w-6xl" | 
+  "xl:max-w-7xl" | 
   "xl:max-w-fit" | 
   "xl:max-w-full" | 
+  "xl:max-w-lg" | 
   "xl:max-w-max" | 
+  "xl:max-w-md" | 
   "xl:max-w-min" | 
+  "xl:max-w-none" | 
+  "xl:max-w-prose" | 
+  "xl:max-w-screen-2xl" | 
+  "xl:max-w-screen-lg" | 
+  "xl:max-w-screen-md" | 
+  "xl:max-w-screen-sm" | 
+  "xl:max-w-screen-xl" | 
+  "xl:max-w-sm" | 
+  "xl:max-w-xl" | 
+  "xl:max-w-xs" | 
   "xl:mb-0" | 
   "xl:mb-0.5" | 
   "xl:mb-1" | 
@@ -22408,6 +24506,7 @@ export type SayClass =
   "xl:min-h-full" | 
   "xl:min-h-max" | 
   "xl:min-h-min" | 
+  "xl:min-h-screen" | 
   "xl:min-w-0" | 
   "xl:min-w-fit" | 
   "xl:min-w-full" | 
@@ -22958,6 +25057,7 @@ export type SayClass =
   "xl:right-9" | 
   "xl:right-96" | 
   "xl:right-px" | 
+  "xl:ring" | 
   "xl:ring-0" | 
   "xl:ring-1" | 
   "xl:ring-2" | 
@@ -22974,6 +25074,7 @@ export type SayClass =
   "xl:ring-amber-800" | 
   "xl:ring-amber-900" | 
   "xl:ring-amber-950" | 
+  "xl:ring-black" | 
   "xl:ring-blue-100" | 
   "xl:ring-blue-200" | 
   "xl:ring-blue-300" | 
@@ -23101,6 +25202,17 @@ export type SayClass =
   "xl:ring-pink-800" | 
   "xl:ring-pink-900" | 
   "xl:ring-pink-950" | 
+  "xl:ring-primary-100" | 
+  "xl:ring-primary-200" | 
+  "xl:ring-primary-300" | 
+  "xl:ring-primary-400" | 
+  "xl:ring-primary-50" | 
+  "xl:ring-primary-500" | 
+  "xl:ring-primary-600" | 
+  "xl:ring-primary-700" | 
+  "xl:ring-primary-800" | 
+  "xl:ring-primary-900" | 
+  "xl:ring-primary-950" | 
   "xl:ring-purple-100" | 
   "xl:ring-purple-200" | 
   "xl:ring-purple-300" | 
@@ -23189,6 +25301,7 @@ export type SayClass =
   "xl:ring-violet-800" | 
   "xl:ring-violet-900" | 
   "xl:ring-violet-950" | 
+  "xl:ring-white" | 
   "xl:ring-yellow-100" | 
   "xl:ring-yellow-200" | 
   "xl:ring-yellow-300" | 
@@ -23370,6 +25483,76 @@ export type SayClass =
   "xl:snap-start" | 
   "xl:snap-x" | 
   "xl:snap-y" | 
+  "xl:space-x-0" | 
+  "xl:space-x-0.5" | 
+  "xl:space-x-1" | 
+  "xl:space-x-1.5" | 
+  "xl:space-x-10" | 
+  "xl:space-x-11" | 
+  "xl:space-x-12" | 
+  "xl:space-x-14" | 
+  "xl:space-x-16" | 
+  "xl:space-x-2" | 
+  "xl:space-x-2.5" | 
+  "xl:space-x-20" | 
+  "xl:space-x-24" | 
+  "xl:space-x-28" | 
+  "xl:space-x-3" | 
+  "xl:space-x-3.5" | 
+  "xl:space-x-32" | 
+  "xl:space-x-36" | 
+  "xl:space-x-4" | 
+  "xl:space-x-40" | 
+  "xl:space-x-44" | 
+  "xl:space-x-48" | 
+  "xl:space-x-5" | 
+  "xl:space-x-52" | 
+  "xl:space-x-56" | 
+  "xl:space-x-6" | 
+  "xl:space-x-60" | 
+  "xl:space-x-64" | 
+  "xl:space-x-7" | 
+  "xl:space-x-72" | 
+  "xl:space-x-8" | 
+  "xl:space-x-80" | 
+  "xl:space-x-9" | 
+  "xl:space-x-96" | 
+  "xl:space-x-px" | 
+  "xl:space-y-0" | 
+  "xl:space-y-0.5" | 
+  "xl:space-y-1" | 
+  "xl:space-y-1.5" | 
+  "xl:space-y-10" | 
+  "xl:space-y-11" | 
+  "xl:space-y-12" | 
+  "xl:space-y-14" | 
+  "xl:space-y-16" | 
+  "xl:space-y-2" | 
+  "xl:space-y-2.5" | 
+  "xl:space-y-20" | 
+  "xl:space-y-24" | 
+  "xl:space-y-28" | 
+  "xl:space-y-3" | 
+  "xl:space-y-3.5" | 
+  "xl:space-y-32" | 
+  "xl:space-y-36" | 
+  "xl:space-y-4" | 
+  "xl:space-y-40" | 
+  "xl:space-y-44" | 
+  "xl:space-y-48" | 
+  "xl:space-y-5" | 
+  "xl:space-y-52" | 
+  "xl:space-y-56" | 
+  "xl:space-y-6" | 
+  "xl:space-y-60" | 
+  "xl:space-y-64" | 
+  "xl:space-y-7" | 
+  "xl:space-y-72" | 
+  "xl:space-y-8" | 
+  "xl:space-y-80" | 
+  "xl:space-y-9" | 
+  "xl:space-y-96" | 
+  "xl:space-y-px" | 
   "xl:static" | 
   "xl:sticky" | 
   "xl:table" | 
@@ -23397,6 +25580,7 @@ export type SayClass =
   "xl:text-amber-900" | 
   "xl:text-amber-950" | 
   "xl:text-base" | 
+  "xl:text-black" | 
   "xl:text-blue-100" | 
   "xl:text-blue-200" | 
   "xl:text-blue-300" | 
@@ -23529,6 +25713,17 @@ export type SayClass =
   "xl:text-pink-800" | 
   "xl:text-pink-900" | 
   "xl:text-pink-950" | 
+  "xl:text-primary-100" | 
+  "xl:text-primary-200" | 
+  "xl:text-primary-300" | 
+  "xl:text-primary-400" | 
+  "xl:text-primary-50" | 
+  "xl:text-primary-500" | 
+  "xl:text-primary-600" | 
+  "xl:text-primary-700" | 
+  "xl:text-primary-800" | 
+  "xl:text-primary-900" | 
+  "xl:text-primary-950" | 
   "xl:text-purple-100" | 
   "xl:text-purple-200" | 
   "xl:text-purple-300" | 
@@ -23623,6 +25818,7 @@ export type SayClass =
   "xl:text-violet-900" | 
   "xl:text-violet-950" | 
   "xl:text-warning" | 
+  "xl:text-white" | 
   "xl:text-xl" | 
   "xl:text-xs" | 
   "xl:text-yellow-100" | 
@@ -23658,6 +25854,7 @@ export type SayClass =
   "xl:to-amber-800" | 
   "xl:to-amber-900" | 
   "xl:to-amber-950" | 
+  "xl:to-black" | 
   "xl:to-blue-100" | 
   "xl:to-blue-200" | 
   "xl:to-blue-300" | 
@@ -23782,6 +25979,17 @@ export type SayClass =
   "xl:to-pink-900" | 
   "xl:to-pink-950" | 
   "xl:to-primary" | 
+  "xl:to-primary-100" | 
+  "xl:to-primary-200" | 
+  "xl:to-primary-300" | 
+  "xl:to-primary-400" | 
+  "xl:to-primary-50" | 
+  "xl:to-primary-500" | 
+  "xl:to-primary-600" | 
+  "xl:to-primary-700" | 
+  "xl:to-primary-800" | 
+  "xl:to-primary-900" | 
+  "xl:to-primary-950" | 
   "xl:to-purple-100" | 
   "xl:to-purple-200" | 
   "xl:to-purple-300" | 
@@ -23872,6 +26080,7 @@ export type SayClass =
   "xl:to-violet-900" | 
   "xl:to-violet-950" | 
   "xl:to-warning" | 
+  "xl:to-white" | 
   "xl:to-yellow-100" | 
   "xl:to-yellow-200" | 
   "xl:to-yellow-300" | 

@@ -6599,6 +6599,686 @@
 @container (min-width:640px){ .\@lg\:\-ml-96 { margin-left:-24rem; } }
 @container (min-width:800px){ .\@xl\:\-ml-96 { margin-left:-24rem; } }
 @container (min-width:960px){ .\@2xl\:\-ml-96 { margin-left:-24rem; } }
+@container (min-width:320px){ .\@sm\:space-x-0 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-0); } } }
+@container (min-width:480px){ .\@md\:space-x-0 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-0); } } }
+@container (min-width:640px){ .\@lg\:space-x-0 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-0); } } }
+@container (min-width:800px){ .\@xl\:space-x-0 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-0); } } }
+@container (min-width:960px){ .\@2xl\:space-x-0 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-0); } } }
+@container (min-width:320px){ .\@sm\:space-y-0 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-0); } } }
+@container (min-width:480px){ .\@md\:space-y-0 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-0); } } }
+@container (min-width:640px){ .\@lg\:space-y-0 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-0); } } }
+@container (min-width:800px){ .\@xl\:space-y-0 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-0); } } }
+@container (min-width:960px){ .\@2xl\:space-y-0 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-0); } } }
+@container (min-width:320px){ .\@sm\:space-x-px { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-px); } } }
+@container (min-width:480px){ .\@md\:space-x-px { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-px); } } }
+@container (min-width:640px){ .\@lg\:space-x-px { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-px); } } }
+@container (min-width:800px){ .\@xl\:space-x-px { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-px); } } }
+@container (min-width:960px){ .\@2xl\:space-x-px { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-px); } } }
+@container (min-width:320px){ .\@sm\:space-y-px { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-px); } } }
+@container (min-width:480px){ .\@md\:space-y-px { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-px); } } }
+@container (min-width:640px){ .\@lg\:space-y-px { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-px); } } }
+@container (min-width:800px){ .\@xl\:space-y-px { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-px); } } }
+@container (min-width:960px){ .\@2xl\:space-y-px { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-px); } } }
+@container (min-width:320px){ .\@sm\:space-x-0\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-0-5); } } }
+@container (min-width:480px){ .\@md\:space-x-0\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-0-5); } } }
+@container (min-width:640px){ .\@lg\:space-x-0\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-0-5); } } }
+@container (min-width:800px){ .\@xl\:space-x-0\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-0-5); } } }
+@container (min-width:960px){ .\@2xl\:space-x-0\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-0-5); } } }
+@container (min-width:320px){ .\@sm\:space-y-0\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-0-5); } } }
+@container (min-width:480px){ .\@md\:space-y-0\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-0-5); } } }
+@container (min-width:640px){ .\@lg\:space-y-0\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-0-5); } } }
+@container (min-width:800px){ .\@xl\:space-y-0\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-0-5); } } }
+@container (min-width:960px){ .\@2xl\:space-y-0\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-0-5); } } }
+@container (min-width:320px){ .\@sm\:\-space-x-0\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.125rem; } } }
+@container (min-width:480px){ .\@md\:\-space-x-0\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.125rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-x-0\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.125rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-x-0\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.125rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-x-0\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.125rem; } } }
+@container (min-width:320px){ .\@sm\:\-space-y-0\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.125rem; } } }
+@container (min-width:480px){ .\@md\:\-space-y-0\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.125rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-y-0\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.125rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-y-0\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.125rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-y-0\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.125rem; } } }
+@container (min-width:320px){ .\@sm\:space-x-1 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-1); } } }
+@container (min-width:480px){ .\@md\:space-x-1 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-1); } } }
+@container (min-width:640px){ .\@lg\:space-x-1 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-1); } } }
+@container (min-width:800px){ .\@xl\:space-x-1 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-1); } } }
+@container (min-width:960px){ .\@2xl\:space-x-1 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-1); } } }
+@container (min-width:320px){ .\@sm\:space-y-1 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-1); } } }
+@container (min-width:480px){ .\@md\:space-y-1 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-1); } } }
+@container (min-width:640px){ .\@lg\:space-y-1 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-1); } } }
+@container (min-width:800px){ .\@xl\:space-y-1 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-1); } } }
+@container (min-width:960px){ .\@2xl\:space-y-1 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-1); } } }
+@container (min-width:320px){ .\@sm\:\-space-x-1 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.25rem; } } }
+@container (min-width:480px){ .\@md\:\-space-x-1 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.25rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-x-1 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.25rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-x-1 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.25rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-x-1 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.25rem; } } }
+@container (min-width:320px){ .\@sm\:\-space-y-1 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.25rem; } } }
+@container (min-width:480px){ .\@md\:\-space-y-1 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.25rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-y-1 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.25rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-y-1 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.25rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-y-1 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.25rem; } } }
+@container (min-width:320px){ .\@sm\:space-x-1\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-1-5); } } }
+@container (min-width:480px){ .\@md\:space-x-1\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-1-5); } } }
+@container (min-width:640px){ .\@lg\:space-x-1\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-1-5); } } }
+@container (min-width:800px){ .\@xl\:space-x-1\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-1-5); } } }
+@container (min-width:960px){ .\@2xl\:space-x-1\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-1-5); } } }
+@container (min-width:320px){ .\@sm\:space-y-1\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-1-5); } } }
+@container (min-width:480px){ .\@md\:space-y-1\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-1-5); } } }
+@container (min-width:640px){ .\@lg\:space-y-1\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-1-5); } } }
+@container (min-width:800px){ .\@xl\:space-y-1\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-1-5); } } }
+@container (min-width:960px){ .\@2xl\:space-y-1\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-1-5); } } }
+@container (min-width:320px){ .\@sm\:\-space-x-1\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.375rem; } } }
+@container (min-width:480px){ .\@md\:\-space-x-1\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.375rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-x-1\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.375rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-x-1\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.375rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-x-1\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.375rem; } } }
+@container (min-width:320px){ .\@sm\:\-space-y-1\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.375rem; } } }
+@container (min-width:480px){ .\@md\:\-space-y-1\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.375rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-y-1\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.375rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-y-1\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.375rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-y-1\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.375rem; } } }
+@container (min-width:320px){ .\@sm\:space-x-2 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-2); } } }
+@container (min-width:480px){ .\@md\:space-x-2 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-2); } } }
+@container (min-width:640px){ .\@lg\:space-x-2 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-2); } } }
+@container (min-width:800px){ .\@xl\:space-x-2 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-2); } } }
+@container (min-width:960px){ .\@2xl\:space-x-2 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-2); } } }
+@container (min-width:320px){ .\@sm\:space-y-2 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-2); } } }
+@container (min-width:480px){ .\@md\:space-y-2 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-2); } } }
+@container (min-width:640px){ .\@lg\:space-y-2 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-2); } } }
+@container (min-width:800px){ .\@xl\:space-y-2 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-2); } } }
+@container (min-width:960px){ .\@2xl\:space-y-2 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-2); } } }
+@container (min-width:320px){ .\@sm\:\-space-x-2 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.5rem; } } }
+@container (min-width:480px){ .\@md\:\-space-x-2 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.5rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-x-2 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.5rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-x-2 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.5rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-x-2 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.5rem; } } }
+@container (min-width:320px){ .\@sm\:\-space-y-2 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.5rem; } } }
+@container (min-width:480px){ .\@md\:\-space-y-2 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.5rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-y-2 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.5rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-y-2 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.5rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-y-2 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.5rem; } } }
+@container (min-width:320px){ .\@sm\:space-x-2\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-2-5); } } }
+@container (min-width:480px){ .\@md\:space-x-2\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-2-5); } } }
+@container (min-width:640px){ .\@lg\:space-x-2\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-2-5); } } }
+@container (min-width:800px){ .\@xl\:space-x-2\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-2-5); } } }
+@container (min-width:960px){ .\@2xl\:space-x-2\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-2-5); } } }
+@container (min-width:320px){ .\@sm\:space-y-2\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-2-5); } } }
+@container (min-width:480px){ .\@md\:space-y-2\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-2-5); } } }
+@container (min-width:640px){ .\@lg\:space-y-2\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-2-5); } } }
+@container (min-width:800px){ .\@xl\:space-y-2\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-2-5); } } }
+@container (min-width:960px){ .\@2xl\:space-y-2\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-2-5); } } }
+@container (min-width:320px){ .\@sm\:\-space-x-2\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.625rem; } } }
+@container (min-width:480px){ .\@md\:\-space-x-2\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.625rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-x-2\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.625rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-x-2\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.625rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-x-2\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.625rem; } } }
+@container (min-width:320px){ .\@sm\:\-space-y-2\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.625rem; } } }
+@container (min-width:480px){ .\@md\:\-space-y-2\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.625rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-y-2\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.625rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-y-2\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.625rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-y-2\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.625rem; } } }
+@container (min-width:320px){ .\@sm\:space-x-3 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-3); } } }
+@container (min-width:480px){ .\@md\:space-x-3 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-3); } } }
+@container (min-width:640px){ .\@lg\:space-x-3 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-3); } } }
+@container (min-width:800px){ .\@xl\:space-x-3 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-3); } } }
+@container (min-width:960px){ .\@2xl\:space-x-3 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-3); } } }
+@container (min-width:320px){ .\@sm\:space-y-3 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-3); } } }
+@container (min-width:480px){ .\@md\:space-y-3 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-3); } } }
+@container (min-width:640px){ .\@lg\:space-y-3 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-3); } } }
+@container (min-width:800px){ .\@xl\:space-y-3 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-3); } } }
+@container (min-width:960px){ .\@2xl\:space-y-3 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-3); } } }
+@container (min-width:320px){ .\@sm\:\-space-x-3 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.75rem; } } }
+@container (min-width:480px){ .\@md\:\-space-x-3 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.75rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-x-3 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.75rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-x-3 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.75rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-x-3 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.75rem; } } }
+@container (min-width:320px){ .\@sm\:\-space-y-3 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.75rem; } } }
+@container (min-width:480px){ .\@md\:\-space-y-3 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.75rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-y-3 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.75rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-y-3 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.75rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-y-3 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.75rem; } } }
+@container (min-width:320px){ .\@sm\:space-x-3\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-3-5); } } }
+@container (min-width:480px){ .\@md\:space-x-3\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-3-5); } } }
+@container (min-width:640px){ .\@lg\:space-x-3\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-3-5); } } }
+@container (min-width:800px){ .\@xl\:space-x-3\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-3-5); } } }
+@container (min-width:960px){ .\@2xl\:space-x-3\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-3-5); } } }
+@container (min-width:320px){ .\@sm\:space-y-3\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-3-5); } } }
+@container (min-width:480px){ .\@md\:space-y-3\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-3-5); } } }
+@container (min-width:640px){ .\@lg\:space-y-3\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-3-5); } } }
+@container (min-width:800px){ .\@xl\:space-y-3\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-3-5); } } }
+@container (min-width:960px){ .\@2xl\:space-y-3\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-3-5); } } }
+@container (min-width:320px){ .\@sm\:\-space-x-3\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.875rem; } } }
+@container (min-width:480px){ .\@md\:\-space-x-3\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.875rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-x-3\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.875rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-x-3\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.875rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-x-3\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-0.875rem; } } }
+@container (min-width:320px){ .\@sm\:\-space-y-3\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.875rem; } } }
+@container (min-width:480px){ .\@md\:\-space-y-3\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.875rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-y-3\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.875rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-y-3\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.875rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-y-3\.5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-0.875rem; } } }
+@container (min-width:320px){ .\@sm\:space-x-4 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-4); } } }
+@container (min-width:480px){ .\@md\:space-x-4 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-4); } } }
+@container (min-width:640px){ .\@lg\:space-x-4 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-4); } } }
+@container (min-width:800px){ .\@xl\:space-x-4 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-4); } } }
+@container (min-width:960px){ .\@2xl\:space-x-4 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-4); } } }
+@container (min-width:320px){ .\@sm\:space-y-4 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-4); } } }
+@container (min-width:480px){ .\@md\:space-y-4 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-4); } } }
+@container (min-width:640px){ .\@lg\:space-y-4 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-4); } } }
+@container (min-width:800px){ .\@xl\:space-y-4 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-4); } } }
+@container (min-width:960px){ .\@2xl\:space-y-4 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-4); } } }
+@container (min-width:320px){ .\@sm\:\-space-x-4 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-1rem; } } }
+@container (min-width:480px){ .\@md\:\-space-x-4 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-1rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-x-4 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-1rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-x-4 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-1rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-x-4 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-1rem; } } }
+@container (min-width:320px){ .\@sm\:\-space-y-4 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-1rem; } } }
+@container (min-width:480px){ .\@md\:\-space-y-4 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-1rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-y-4 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-1rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-y-4 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-1rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-y-4 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-1rem; } } }
+@container (min-width:320px){ .\@sm\:space-x-5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-5); } } }
+@container (min-width:480px){ .\@md\:space-x-5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-5); } } }
+@container (min-width:640px){ .\@lg\:space-x-5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-5); } } }
+@container (min-width:800px){ .\@xl\:space-x-5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-5); } } }
+@container (min-width:960px){ .\@2xl\:space-x-5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-5); } } }
+@container (min-width:320px){ .\@sm\:space-y-5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-5); } } }
+@container (min-width:480px){ .\@md\:space-y-5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-5); } } }
+@container (min-width:640px){ .\@lg\:space-y-5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-5); } } }
+@container (min-width:800px){ .\@xl\:space-y-5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-5); } } }
+@container (min-width:960px){ .\@2xl\:space-y-5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-5); } } }
+@container (min-width:320px){ .\@sm\:\-space-x-5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-1.25rem; } } }
+@container (min-width:480px){ .\@md\:\-space-x-5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-1.25rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-x-5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-1.25rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-x-5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-1.25rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-x-5 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-1.25rem; } } }
+@container (min-width:320px){ .\@sm\:\-space-y-5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-1.25rem; } } }
+@container (min-width:480px){ .\@md\:\-space-y-5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-1.25rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-y-5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-1.25rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-y-5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-1.25rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-y-5 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-1.25rem; } } }
+@container (min-width:320px){ .\@sm\:space-x-6 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-6); } } }
+@container (min-width:480px){ .\@md\:space-x-6 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-6); } } }
+@container (min-width:640px){ .\@lg\:space-x-6 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-6); } } }
+@container (min-width:800px){ .\@xl\:space-x-6 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-6); } } }
+@container (min-width:960px){ .\@2xl\:space-x-6 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-6); } } }
+@container (min-width:320px){ .\@sm\:space-y-6 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-6); } } }
+@container (min-width:480px){ .\@md\:space-y-6 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-6); } } }
+@container (min-width:640px){ .\@lg\:space-y-6 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-6); } } }
+@container (min-width:800px){ .\@xl\:space-y-6 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-6); } } }
+@container (min-width:960px){ .\@2xl\:space-y-6 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-6); } } }
+@container (min-width:320px){ .\@sm\:\-space-x-6 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-1.5rem; } } }
+@container (min-width:480px){ .\@md\:\-space-x-6 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-1.5rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-x-6 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-1.5rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-x-6 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-1.5rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-x-6 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-1.5rem; } } }
+@container (min-width:320px){ .\@sm\:\-space-y-6 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-1.5rem; } } }
+@container (min-width:480px){ .\@md\:\-space-y-6 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-1.5rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-y-6 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-1.5rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-y-6 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-1.5rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-y-6 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-1.5rem; } } }
+@container (min-width:320px){ .\@sm\:space-x-7 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-7); } } }
+@container (min-width:480px){ .\@md\:space-x-7 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-7); } } }
+@container (min-width:640px){ .\@lg\:space-x-7 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-7); } } }
+@container (min-width:800px){ .\@xl\:space-x-7 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-7); } } }
+@container (min-width:960px){ .\@2xl\:space-x-7 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-7); } } }
+@container (min-width:320px){ .\@sm\:space-y-7 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-7); } } }
+@container (min-width:480px){ .\@md\:space-y-7 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-7); } } }
+@container (min-width:640px){ .\@lg\:space-y-7 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-7); } } }
+@container (min-width:800px){ .\@xl\:space-y-7 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-7); } } }
+@container (min-width:960px){ .\@2xl\:space-y-7 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-7); } } }
+@container (min-width:320px){ .\@sm\:\-space-x-7 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-1.75rem; } } }
+@container (min-width:480px){ .\@md\:\-space-x-7 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-1.75rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-x-7 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-1.75rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-x-7 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-1.75rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-x-7 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-1.75rem; } } }
+@container (min-width:320px){ .\@sm\:\-space-y-7 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-1.75rem; } } }
+@container (min-width:480px){ .\@md\:\-space-y-7 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-1.75rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-y-7 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-1.75rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-y-7 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-1.75rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-y-7 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-1.75rem; } } }
+@container (min-width:320px){ .\@sm\:space-x-8 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-8); } } }
+@container (min-width:480px){ .\@md\:space-x-8 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-8); } } }
+@container (min-width:640px){ .\@lg\:space-x-8 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-8); } } }
+@container (min-width:800px){ .\@xl\:space-x-8 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-8); } } }
+@container (min-width:960px){ .\@2xl\:space-x-8 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-8); } } }
+@container (min-width:320px){ .\@sm\:space-y-8 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-8); } } }
+@container (min-width:480px){ .\@md\:space-y-8 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-8); } } }
+@container (min-width:640px){ .\@lg\:space-y-8 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-8); } } }
+@container (min-width:800px){ .\@xl\:space-y-8 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-8); } } }
+@container (min-width:960px){ .\@2xl\:space-y-8 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-8); } } }
+@container (min-width:320px){ .\@sm\:\-space-x-8 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-2rem; } } }
+@container (min-width:480px){ .\@md\:\-space-x-8 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-2rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-x-8 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-2rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-x-8 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-2rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-x-8 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-2rem; } } }
+@container (min-width:320px){ .\@sm\:\-space-y-8 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-2rem; } } }
+@container (min-width:480px){ .\@md\:\-space-y-8 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-2rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-y-8 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-2rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-y-8 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-2rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-y-8 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-2rem; } } }
+@container (min-width:320px){ .\@sm\:space-x-9 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-9); } } }
+@container (min-width:480px){ .\@md\:space-x-9 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-9); } } }
+@container (min-width:640px){ .\@lg\:space-x-9 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-9); } } }
+@container (min-width:800px){ .\@xl\:space-x-9 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-9); } } }
+@container (min-width:960px){ .\@2xl\:space-x-9 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-9); } } }
+@container (min-width:320px){ .\@sm\:space-y-9 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-9); } } }
+@container (min-width:480px){ .\@md\:space-y-9 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-9); } } }
+@container (min-width:640px){ .\@lg\:space-y-9 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-9); } } }
+@container (min-width:800px){ .\@xl\:space-y-9 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-9); } } }
+@container (min-width:960px){ .\@2xl\:space-y-9 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-9); } } }
+@container (min-width:320px){ .\@sm\:\-space-x-9 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-2.25rem; } } }
+@container (min-width:480px){ .\@md\:\-space-x-9 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-2.25rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-x-9 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-2.25rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-x-9 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-2.25rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-x-9 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-2.25rem; } } }
+@container (min-width:320px){ .\@sm\:\-space-y-9 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-2.25rem; } } }
+@container (min-width:480px){ .\@md\:\-space-y-9 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-2.25rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-y-9 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-2.25rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-y-9 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-2.25rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-y-9 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-2.25rem; } } }
+@container (min-width:320px){ .\@sm\:space-x-10 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-10); } } }
+@container (min-width:480px){ .\@md\:space-x-10 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-10); } } }
+@container (min-width:640px){ .\@lg\:space-x-10 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-10); } } }
+@container (min-width:800px){ .\@xl\:space-x-10 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-10); } } }
+@container (min-width:960px){ .\@2xl\:space-x-10 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-10); } } }
+@container (min-width:320px){ .\@sm\:space-y-10 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-10); } } }
+@container (min-width:480px){ .\@md\:space-y-10 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-10); } } }
+@container (min-width:640px){ .\@lg\:space-y-10 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-10); } } }
+@container (min-width:800px){ .\@xl\:space-y-10 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-10); } } }
+@container (min-width:960px){ .\@2xl\:space-y-10 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-10); } } }
+@container (min-width:320px){ .\@sm\:\-space-x-10 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-2.5rem; } } }
+@container (min-width:480px){ .\@md\:\-space-x-10 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-2.5rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-x-10 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-2.5rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-x-10 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-2.5rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-x-10 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-2.5rem; } } }
+@container (min-width:320px){ .\@sm\:\-space-y-10 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-2.5rem; } } }
+@container (min-width:480px){ .\@md\:\-space-y-10 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-2.5rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-y-10 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-2.5rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-y-10 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-2.5rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-y-10 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-2.5rem; } } }
+@container (min-width:320px){ .\@sm\:space-x-11 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-11); } } }
+@container (min-width:480px){ .\@md\:space-x-11 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-11); } } }
+@container (min-width:640px){ .\@lg\:space-x-11 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-11); } } }
+@container (min-width:800px){ .\@xl\:space-x-11 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-11); } } }
+@container (min-width:960px){ .\@2xl\:space-x-11 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-11); } } }
+@container (min-width:320px){ .\@sm\:space-y-11 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-11); } } }
+@container (min-width:480px){ .\@md\:space-y-11 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-11); } } }
+@container (min-width:640px){ .\@lg\:space-y-11 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-11); } } }
+@container (min-width:800px){ .\@xl\:space-y-11 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-11); } } }
+@container (min-width:960px){ .\@2xl\:space-y-11 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-11); } } }
+@container (min-width:320px){ .\@sm\:\-space-x-11 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-2.75rem; } } }
+@container (min-width:480px){ .\@md\:\-space-x-11 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-2.75rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-x-11 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-2.75rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-x-11 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-2.75rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-x-11 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-2.75rem; } } }
+@container (min-width:320px){ .\@sm\:\-space-y-11 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-2.75rem; } } }
+@container (min-width:480px){ .\@md\:\-space-y-11 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-2.75rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-y-11 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-2.75rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-y-11 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-2.75rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-y-11 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-2.75rem; } } }
+@container (min-width:320px){ .\@sm\:space-x-12 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-12); } } }
+@container (min-width:480px){ .\@md\:space-x-12 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-12); } } }
+@container (min-width:640px){ .\@lg\:space-x-12 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-12); } } }
+@container (min-width:800px){ .\@xl\:space-x-12 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-12); } } }
+@container (min-width:960px){ .\@2xl\:space-x-12 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-12); } } }
+@container (min-width:320px){ .\@sm\:space-y-12 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-12); } } }
+@container (min-width:480px){ .\@md\:space-y-12 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-12); } } }
+@container (min-width:640px){ .\@lg\:space-y-12 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-12); } } }
+@container (min-width:800px){ .\@xl\:space-y-12 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-12); } } }
+@container (min-width:960px){ .\@2xl\:space-y-12 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-12); } } }
+@container (min-width:320px){ .\@sm\:\-space-x-12 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-3rem; } } }
+@container (min-width:480px){ .\@md\:\-space-x-12 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-3rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-x-12 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-3rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-x-12 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-3rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-x-12 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-3rem; } } }
+@container (min-width:320px){ .\@sm\:\-space-y-12 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-3rem; } } }
+@container (min-width:480px){ .\@md\:\-space-y-12 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-3rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-y-12 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-3rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-y-12 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-3rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-y-12 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-3rem; } } }
+@container (min-width:320px){ .\@sm\:space-x-14 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-14); } } }
+@container (min-width:480px){ .\@md\:space-x-14 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-14); } } }
+@container (min-width:640px){ .\@lg\:space-x-14 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-14); } } }
+@container (min-width:800px){ .\@xl\:space-x-14 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-14); } } }
+@container (min-width:960px){ .\@2xl\:space-x-14 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-14); } } }
+@container (min-width:320px){ .\@sm\:space-y-14 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-14); } } }
+@container (min-width:480px){ .\@md\:space-y-14 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-14); } } }
+@container (min-width:640px){ .\@lg\:space-y-14 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-14); } } }
+@container (min-width:800px){ .\@xl\:space-y-14 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-14); } } }
+@container (min-width:960px){ .\@2xl\:space-y-14 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-14); } } }
+@container (min-width:320px){ .\@sm\:\-space-x-14 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-3.5rem; } } }
+@container (min-width:480px){ .\@md\:\-space-x-14 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-3.5rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-x-14 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-3.5rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-x-14 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-3.5rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-x-14 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-3.5rem; } } }
+@container (min-width:320px){ .\@sm\:\-space-y-14 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-3.5rem; } } }
+@container (min-width:480px){ .\@md\:\-space-y-14 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-3.5rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-y-14 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-3.5rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-y-14 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-3.5rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-y-14 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-3.5rem; } } }
+@container (min-width:320px){ .\@sm\:space-x-16 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-16); } } }
+@container (min-width:480px){ .\@md\:space-x-16 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-16); } } }
+@container (min-width:640px){ .\@lg\:space-x-16 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-16); } } }
+@container (min-width:800px){ .\@xl\:space-x-16 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-16); } } }
+@container (min-width:960px){ .\@2xl\:space-x-16 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-16); } } }
+@container (min-width:320px){ .\@sm\:space-y-16 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-16); } } }
+@container (min-width:480px){ .\@md\:space-y-16 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-16); } } }
+@container (min-width:640px){ .\@lg\:space-y-16 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-16); } } }
+@container (min-width:800px){ .\@xl\:space-y-16 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-16); } } }
+@container (min-width:960px){ .\@2xl\:space-y-16 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-16); } } }
+@container (min-width:320px){ .\@sm\:\-space-x-16 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-4rem; } } }
+@container (min-width:480px){ .\@md\:\-space-x-16 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-4rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-x-16 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-4rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-x-16 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-4rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-x-16 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-4rem; } } }
+@container (min-width:320px){ .\@sm\:\-space-y-16 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-4rem; } } }
+@container (min-width:480px){ .\@md\:\-space-y-16 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-4rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-y-16 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-4rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-y-16 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-4rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-y-16 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-4rem; } } }
+@container (min-width:320px){ .\@sm\:space-x-20 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-20); } } }
+@container (min-width:480px){ .\@md\:space-x-20 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-20); } } }
+@container (min-width:640px){ .\@lg\:space-x-20 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-20); } } }
+@container (min-width:800px){ .\@xl\:space-x-20 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-20); } } }
+@container (min-width:960px){ .\@2xl\:space-x-20 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-20); } } }
+@container (min-width:320px){ .\@sm\:space-y-20 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-20); } } }
+@container (min-width:480px){ .\@md\:space-y-20 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-20); } } }
+@container (min-width:640px){ .\@lg\:space-y-20 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-20); } } }
+@container (min-width:800px){ .\@xl\:space-y-20 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-20); } } }
+@container (min-width:960px){ .\@2xl\:space-y-20 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-20); } } }
+@container (min-width:320px){ .\@sm\:\-space-x-20 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-5rem; } } }
+@container (min-width:480px){ .\@md\:\-space-x-20 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-5rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-x-20 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-5rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-x-20 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-5rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-x-20 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-5rem; } } }
+@container (min-width:320px){ .\@sm\:\-space-y-20 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-5rem; } } }
+@container (min-width:480px){ .\@md\:\-space-y-20 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-5rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-y-20 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-5rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-y-20 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-5rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-y-20 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-5rem; } } }
+@container (min-width:320px){ .\@sm\:space-x-24 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-24); } } }
+@container (min-width:480px){ .\@md\:space-x-24 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-24); } } }
+@container (min-width:640px){ .\@lg\:space-x-24 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-24); } } }
+@container (min-width:800px){ .\@xl\:space-x-24 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-24); } } }
+@container (min-width:960px){ .\@2xl\:space-x-24 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-24); } } }
+@container (min-width:320px){ .\@sm\:space-y-24 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-24); } } }
+@container (min-width:480px){ .\@md\:space-y-24 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-24); } } }
+@container (min-width:640px){ .\@lg\:space-y-24 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-24); } } }
+@container (min-width:800px){ .\@xl\:space-y-24 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-24); } } }
+@container (min-width:960px){ .\@2xl\:space-y-24 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-24); } } }
+@container (min-width:320px){ .\@sm\:\-space-x-24 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-6rem; } } }
+@container (min-width:480px){ .\@md\:\-space-x-24 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-6rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-x-24 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-6rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-x-24 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-6rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-x-24 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-6rem; } } }
+@container (min-width:320px){ .\@sm\:\-space-y-24 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-6rem; } } }
+@container (min-width:480px){ .\@md\:\-space-y-24 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-6rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-y-24 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-6rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-y-24 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-6rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-y-24 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-6rem; } } }
+@container (min-width:320px){ .\@sm\:space-x-28 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-28); } } }
+@container (min-width:480px){ .\@md\:space-x-28 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-28); } } }
+@container (min-width:640px){ .\@lg\:space-x-28 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-28); } } }
+@container (min-width:800px){ .\@xl\:space-x-28 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-28); } } }
+@container (min-width:960px){ .\@2xl\:space-x-28 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-28); } } }
+@container (min-width:320px){ .\@sm\:space-y-28 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-28); } } }
+@container (min-width:480px){ .\@md\:space-y-28 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-28); } } }
+@container (min-width:640px){ .\@lg\:space-y-28 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-28); } } }
+@container (min-width:800px){ .\@xl\:space-y-28 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-28); } } }
+@container (min-width:960px){ .\@2xl\:space-y-28 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-28); } } }
+@container (min-width:320px){ .\@sm\:\-space-x-28 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-7rem; } } }
+@container (min-width:480px){ .\@md\:\-space-x-28 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-7rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-x-28 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-7rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-x-28 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-7rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-x-28 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-7rem; } } }
+@container (min-width:320px){ .\@sm\:\-space-y-28 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-7rem; } } }
+@container (min-width:480px){ .\@md\:\-space-y-28 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-7rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-y-28 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-7rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-y-28 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-7rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-y-28 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-7rem; } } }
+@container (min-width:320px){ .\@sm\:space-x-32 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-32); } } }
+@container (min-width:480px){ .\@md\:space-x-32 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-32); } } }
+@container (min-width:640px){ .\@lg\:space-x-32 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-32); } } }
+@container (min-width:800px){ .\@xl\:space-x-32 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-32); } } }
+@container (min-width:960px){ .\@2xl\:space-x-32 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-32); } } }
+@container (min-width:320px){ .\@sm\:space-y-32 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-32); } } }
+@container (min-width:480px){ .\@md\:space-y-32 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-32); } } }
+@container (min-width:640px){ .\@lg\:space-y-32 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-32); } } }
+@container (min-width:800px){ .\@xl\:space-y-32 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-32); } } }
+@container (min-width:960px){ .\@2xl\:space-y-32 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-32); } } }
+@container (min-width:320px){ .\@sm\:\-space-x-32 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-8rem; } } }
+@container (min-width:480px){ .\@md\:\-space-x-32 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-8rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-x-32 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-8rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-x-32 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-8rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-x-32 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-8rem; } } }
+@container (min-width:320px){ .\@sm\:\-space-y-32 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-8rem; } } }
+@container (min-width:480px){ .\@md\:\-space-y-32 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-8rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-y-32 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-8rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-y-32 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-8rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-y-32 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-8rem; } } }
+@container (min-width:320px){ .\@sm\:space-x-36 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-36); } } }
+@container (min-width:480px){ .\@md\:space-x-36 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-36); } } }
+@container (min-width:640px){ .\@lg\:space-x-36 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-36); } } }
+@container (min-width:800px){ .\@xl\:space-x-36 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-36); } } }
+@container (min-width:960px){ .\@2xl\:space-x-36 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-36); } } }
+@container (min-width:320px){ .\@sm\:space-y-36 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-36); } } }
+@container (min-width:480px){ .\@md\:space-y-36 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-36); } } }
+@container (min-width:640px){ .\@lg\:space-y-36 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-36); } } }
+@container (min-width:800px){ .\@xl\:space-y-36 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-36); } } }
+@container (min-width:960px){ .\@2xl\:space-y-36 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-36); } } }
+@container (min-width:320px){ .\@sm\:\-space-x-36 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-9rem; } } }
+@container (min-width:480px){ .\@md\:\-space-x-36 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-9rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-x-36 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-9rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-x-36 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-9rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-x-36 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-9rem; } } }
+@container (min-width:320px){ .\@sm\:\-space-y-36 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-9rem; } } }
+@container (min-width:480px){ .\@md\:\-space-y-36 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-9rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-y-36 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-9rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-y-36 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-9rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-y-36 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-9rem; } } }
+@container (min-width:320px){ .\@sm\:space-x-40 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-40); } } }
+@container (min-width:480px){ .\@md\:space-x-40 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-40); } } }
+@container (min-width:640px){ .\@lg\:space-x-40 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-40); } } }
+@container (min-width:800px){ .\@xl\:space-x-40 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-40); } } }
+@container (min-width:960px){ .\@2xl\:space-x-40 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-40); } } }
+@container (min-width:320px){ .\@sm\:space-y-40 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-40); } } }
+@container (min-width:480px){ .\@md\:space-y-40 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-40); } } }
+@container (min-width:640px){ .\@lg\:space-y-40 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-40); } } }
+@container (min-width:800px){ .\@xl\:space-y-40 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-40); } } }
+@container (min-width:960px){ .\@2xl\:space-y-40 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-40); } } }
+@container (min-width:320px){ .\@sm\:\-space-x-40 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-10rem; } } }
+@container (min-width:480px){ .\@md\:\-space-x-40 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-10rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-x-40 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-10rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-x-40 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-10rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-x-40 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-10rem; } } }
+@container (min-width:320px){ .\@sm\:\-space-y-40 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-10rem; } } }
+@container (min-width:480px){ .\@md\:\-space-y-40 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-10rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-y-40 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-10rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-y-40 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-10rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-y-40 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-10rem; } } }
+@container (min-width:320px){ .\@sm\:space-x-44 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-44); } } }
+@container (min-width:480px){ .\@md\:space-x-44 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-44); } } }
+@container (min-width:640px){ .\@lg\:space-x-44 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-44); } } }
+@container (min-width:800px){ .\@xl\:space-x-44 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-44); } } }
+@container (min-width:960px){ .\@2xl\:space-x-44 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-44); } } }
+@container (min-width:320px){ .\@sm\:space-y-44 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-44); } } }
+@container (min-width:480px){ .\@md\:space-y-44 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-44); } } }
+@container (min-width:640px){ .\@lg\:space-y-44 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-44); } } }
+@container (min-width:800px){ .\@xl\:space-y-44 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-44); } } }
+@container (min-width:960px){ .\@2xl\:space-y-44 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-44); } } }
+@container (min-width:320px){ .\@sm\:\-space-x-44 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-11rem; } } }
+@container (min-width:480px){ .\@md\:\-space-x-44 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-11rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-x-44 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-11rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-x-44 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-11rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-x-44 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-11rem; } } }
+@container (min-width:320px){ .\@sm\:\-space-y-44 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-11rem; } } }
+@container (min-width:480px){ .\@md\:\-space-y-44 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-11rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-y-44 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-11rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-y-44 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-11rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-y-44 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-11rem; } } }
+@container (min-width:320px){ .\@sm\:space-x-48 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-48); } } }
+@container (min-width:480px){ .\@md\:space-x-48 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-48); } } }
+@container (min-width:640px){ .\@lg\:space-x-48 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-48); } } }
+@container (min-width:800px){ .\@xl\:space-x-48 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-48); } } }
+@container (min-width:960px){ .\@2xl\:space-x-48 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-48); } } }
+@container (min-width:320px){ .\@sm\:space-y-48 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-48); } } }
+@container (min-width:480px){ .\@md\:space-y-48 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-48); } } }
+@container (min-width:640px){ .\@lg\:space-y-48 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-48); } } }
+@container (min-width:800px){ .\@xl\:space-y-48 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-48); } } }
+@container (min-width:960px){ .\@2xl\:space-y-48 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-48); } } }
+@container (min-width:320px){ .\@sm\:\-space-x-48 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-12rem; } } }
+@container (min-width:480px){ .\@md\:\-space-x-48 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-12rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-x-48 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-12rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-x-48 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-12rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-x-48 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-12rem; } } }
+@container (min-width:320px){ .\@sm\:\-space-y-48 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-12rem; } } }
+@container (min-width:480px){ .\@md\:\-space-y-48 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-12rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-y-48 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-12rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-y-48 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-12rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-y-48 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-12rem; } } }
+@container (min-width:320px){ .\@sm\:space-x-52 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-52); } } }
+@container (min-width:480px){ .\@md\:space-x-52 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-52); } } }
+@container (min-width:640px){ .\@lg\:space-x-52 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-52); } } }
+@container (min-width:800px){ .\@xl\:space-x-52 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-52); } } }
+@container (min-width:960px){ .\@2xl\:space-x-52 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-52); } } }
+@container (min-width:320px){ .\@sm\:space-y-52 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-52); } } }
+@container (min-width:480px){ .\@md\:space-y-52 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-52); } } }
+@container (min-width:640px){ .\@lg\:space-y-52 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-52); } } }
+@container (min-width:800px){ .\@xl\:space-y-52 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-52); } } }
+@container (min-width:960px){ .\@2xl\:space-y-52 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-52); } } }
+@container (min-width:320px){ .\@sm\:\-space-x-52 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-13rem; } } }
+@container (min-width:480px){ .\@md\:\-space-x-52 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-13rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-x-52 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-13rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-x-52 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-13rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-x-52 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-13rem; } } }
+@container (min-width:320px){ .\@sm\:\-space-y-52 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-13rem; } } }
+@container (min-width:480px){ .\@md\:\-space-y-52 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-13rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-y-52 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-13rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-y-52 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-13rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-y-52 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-13rem; } } }
+@container (min-width:320px){ .\@sm\:space-x-56 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-56); } } }
+@container (min-width:480px){ .\@md\:space-x-56 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-56); } } }
+@container (min-width:640px){ .\@lg\:space-x-56 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-56); } } }
+@container (min-width:800px){ .\@xl\:space-x-56 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-56); } } }
+@container (min-width:960px){ .\@2xl\:space-x-56 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-56); } } }
+@container (min-width:320px){ .\@sm\:space-y-56 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-56); } } }
+@container (min-width:480px){ .\@md\:space-y-56 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-56); } } }
+@container (min-width:640px){ .\@lg\:space-y-56 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-56); } } }
+@container (min-width:800px){ .\@xl\:space-y-56 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-56); } } }
+@container (min-width:960px){ .\@2xl\:space-y-56 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-56); } } }
+@container (min-width:320px){ .\@sm\:\-space-x-56 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-14rem; } } }
+@container (min-width:480px){ .\@md\:\-space-x-56 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-14rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-x-56 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-14rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-x-56 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-14rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-x-56 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-14rem; } } }
+@container (min-width:320px){ .\@sm\:\-space-y-56 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-14rem; } } }
+@container (min-width:480px){ .\@md\:\-space-y-56 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-14rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-y-56 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-14rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-y-56 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-14rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-y-56 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-14rem; } } }
+@container (min-width:320px){ .\@sm\:space-x-60 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-60); } } }
+@container (min-width:480px){ .\@md\:space-x-60 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-60); } } }
+@container (min-width:640px){ .\@lg\:space-x-60 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-60); } } }
+@container (min-width:800px){ .\@xl\:space-x-60 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-60); } } }
+@container (min-width:960px){ .\@2xl\:space-x-60 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-60); } } }
+@container (min-width:320px){ .\@sm\:space-y-60 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-60); } } }
+@container (min-width:480px){ .\@md\:space-y-60 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-60); } } }
+@container (min-width:640px){ .\@lg\:space-y-60 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-60); } } }
+@container (min-width:800px){ .\@xl\:space-y-60 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-60); } } }
+@container (min-width:960px){ .\@2xl\:space-y-60 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-60); } } }
+@container (min-width:320px){ .\@sm\:\-space-x-60 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-15rem; } } }
+@container (min-width:480px){ .\@md\:\-space-x-60 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-15rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-x-60 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-15rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-x-60 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-15rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-x-60 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-15rem; } } }
+@container (min-width:320px){ .\@sm\:\-space-y-60 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-15rem; } } }
+@container (min-width:480px){ .\@md\:\-space-y-60 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-15rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-y-60 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-15rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-y-60 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-15rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-y-60 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-15rem; } } }
+@container (min-width:320px){ .\@sm\:space-x-64 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-64); } } }
+@container (min-width:480px){ .\@md\:space-x-64 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-64); } } }
+@container (min-width:640px){ .\@lg\:space-x-64 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-64); } } }
+@container (min-width:800px){ .\@xl\:space-x-64 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-64); } } }
+@container (min-width:960px){ .\@2xl\:space-x-64 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-64); } } }
+@container (min-width:320px){ .\@sm\:space-y-64 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-64); } } }
+@container (min-width:480px){ .\@md\:space-y-64 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-64); } } }
+@container (min-width:640px){ .\@lg\:space-y-64 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-64); } } }
+@container (min-width:800px){ .\@xl\:space-y-64 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-64); } } }
+@container (min-width:960px){ .\@2xl\:space-y-64 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-64); } } }
+@container (min-width:320px){ .\@sm\:\-space-x-64 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-16rem; } } }
+@container (min-width:480px){ .\@md\:\-space-x-64 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-16rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-x-64 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-16rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-x-64 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-16rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-x-64 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-16rem; } } }
+@container (min-width:320px){ .\@sm\:\-space-y-64 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-16rem; } } }
+@container (min-width:480px){ .\@md\:\-space-y-64 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-16rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-y-64 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-16rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-y-64 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-16rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-y-64 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-16rem; } } }
+@container (min-width:320px){ .\@sm\:space-x-72 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-72); } } }
+@container (min-width:480px){ .\@md\:space-x-72 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-72); } } }
+@container (min-width:640px){ .\@lg\:space-x-72 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-72); } } }
+@container (min-width:800px){ .\@xl\:space-x-72 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-72); } } }
+@container (min-width:960px){ .\@2xl\:space-x-72 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-72); } } }
+@container (min-width:320px){ .\@sm\:space-y-72 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-72); } } }
+@container (min-width:480px){ .\@md\:space-y-72 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-72); } } }
+@container (min-width:640px){ .\@lg\:space-y-72 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-72); } } }
+@container (min-width:800px){ .\@xl\:space-y-72 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-72); } } }
+@container (min-width:960px){ .\@2xl\:space-y-72 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-72); } } }
+@container (min-width:320px){ .\@sm\:\-space-x-72 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-18rem; } } }
+@container (min-width:480px){ .\@md\:\-space-x-72 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-18rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-x-72 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-18rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-x-72 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-18rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-x-72 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-18rem; } } }
+@container (min-width:320px){ .\@sm\:\-space-y-72 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-18rem; } } }
+@container (min-width:480px){ .\@md\:\-space-y-72 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-18rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-y-72 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-18rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-y-72 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-18rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-y-72 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-18rem; } } }
+@container (min-width:320px){ .\@sm\:space-x-80 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-80); } } }
+@container (min-width:480px){ .\@md\:space-x-80 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-80); } } }
+@container (min-width:640px){ .\@lg\:space-x-80 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-80); } } }
+@container (min-width:800px){ .\@xl\:space-x-80 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-80); } } }
+@container (min-width:960px){ .\@2xl\:space-x-80 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-80); } } }
+@container (min-width:320px){ .\@sm\:space-y-80 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-80); } } }
+@container (min-width:480px){ .\@md\:space-y-80 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-80); } } }
+@container (min-width:640px){ .\@lg\:space-y-80 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-80); } } }
+@container (min-width:800px){ .\@xl\:space-y-80 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-80); } } }
+@container (min-width:960px){ .\@2xl\:space-y-80 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-80); } } }
+@container (min-width:320px){ .\@sm\:\-space-x-80 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-20rem; } } }
+@container (min-width:480px){ .\@md\:\-space-x-80 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-20rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-x-80 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-20rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-x-80 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-20rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-x-80 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-20rem; } } }
+@container (min-width:320px){ .\@sm\:\-space-y-80 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-20rem; } } }
+@container (min-width:480px){ .\@md\:\-space-y-80 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-20rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-y-80 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-20rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-y-80 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-20rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-y-80 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-20rem; } } }
+@container (min-width:320px){ .\@sm\:space-x-96 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-96); } } }
+@container (min-width:480px){ .\@md\:space-x-96 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-96); } } }
+@container (min-width:640px){ .\@lg\:space-x-96 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-96); } } }
+@container (min-width:800px){ .\@xl\:space-x-96 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-96); } } }
+@container (min-width:960px){ .\@2xl\:space-x-96 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:var(--say-space-96); } } }
+@container (min-width:320px){ .\@sm\:space-y-96 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-96); } } }
+@container (min-width:480px){ .\@md\:space-y-96 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-96); } } }
+@container (min-width:640px){ .\@lg\:space-y-96 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-96); } } }
+@container (min-width:800px){ .\@xl\:space-y-96 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-96); } } }
+@container (min-width:960px){ .\@2xl\:space-y-96 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:var(--say-space-96); } } }
+@container (min-width:320px){ .\@sm\:\-space-x-96 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-24rem; } } }
+@container (min-width:480px){ .\@md\:\-space-x-96 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-24rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-x-96 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-24rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-x-96 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-24rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-x-96 { & > :not([hidden]) ~ :not([hidden]) { margin-inline-start:-24rem; } } }
+@container (min-width:320px){ .\@sm\:\-space-y-96 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-24rem; } } }
+@container (min-width:480px){ .\@md\:\-space-y-96 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-24rem; } } }
+@container (min-width:640px){ .\@lg\:\-space-y-96 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-24rem; } } }
+@container (min-width:800px){ .\@xl\:\-space-y-96 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-24rem; } } }
+@container (min-width:960px){ .\@2xl\:\-space-y-96 { & > :not([hidden]) ~ :not([hidden]) { margin-block-start:-24rem; } } }
 @container (min-width:320px){ .\@sm\:w-0 { width:var(--say-space-0); } }
 @container (min-width:480px){ .\@md\:w-0 { width:var(--say-space-0); } }
 @container (min-width:640px){ .\@lg\:w-0 { width:var(--say-space-0); } }
@@ -7109,6 +7789,106 @@
 @container (min-width:640px){ .\@lg\:max-h-fit { max-height:fit-content; } }
 @container (min-width:800px){ .\@xl\:max-h-fit { max-height:fit-content; } }
 @container (min-width:960px){ .\@2xl\:max-h-fit { max-height:fit-content; } }
+@container (min-width:320px){ .\@sm\:max-w-none { max-width:none; } }
+@container (min-width:480px){ .\@md\:max-w-none { max-width:none; } }
+@container (min-width:640px){ .\@lg\:max-w-none { max-width:none; } }
+@container (min-width:800px){ .\@xl\:max-w-none { max-width:none; } }
+@container (min-width:960px){ .\@2xl\:max-w-none { max-width:none; } }
+@container (min-width:320px){ .\@sm\:max-w-xs { max-width:20rem; } }
+@container (min-width:480px){ .\@md\:max-w-xs { max-width:20rem; } }
+@container (min-width:640px){ .\@lg\:max-w-xs { max-width:20rem; } }
+@container (min-width:800px){ .\@xl\:max-w-xs { max-width:20rem; } }
+@container (min-width:960px){ .\@2xl\:max-w-xs { max-width:20rem; } }
+@container (min-width:320px){ .\@sm\:max-w-sm { max-width:24rem; } }
+@container (min-width:480px){ .\@md\:max-w-sm { max-width:24rem; } }
+@container (min-width:640px){ .\@lg\:max-w-sm { max-width:24rem; } }
+@container (min-width:800px){ .\@xl\:max-w-sm { max-width:24rem; } }
+@container (min-width:960px){ .\@2xl\:max-w-sm { max-width:24rem; } }
+@container (min-width:320px){ .\@sm\:max-w-md { max-width:28rem; } }
+@container (min-width:480px){ .\@md\:max-w-md { max-width:28rem; } }
+@container (min-width:640px){ .\@lg\:max-w-md { max-width:28rem; } }
+@container (min-width:800px){ .\@xl\:max-w-md { max-width:28rem; } }
+@container (min-width:960px){ .\@2xl\:max-w-md { max-width:28rem; } }
+@container (min-width:320px){ .\@sm\:max-w-lg { max-width:32rem; } }
+@container (min-width:480px){ .\@md\:max-w-lg { max-width:32rem; } }
+@container (min-width:640px){ .\@lg\:max-w-lg { max-width:32rem; } }
+@container (min-width:800px){ .\@xl\:max-w-lg { max-width:32rem; } }
+@container (min-width:960px){ .\@2xl\:max-w-lg { max-width:32rem; } }
+@container (min-width:320px){ .\@sm\:max-w-xl { max-width:36rem; } }
+@container (min-width:480px){ .\@md\:max-w-xl { max-width:36rem; } }
+@container (min-width:640px){ .\@lg\:max-w-xl { max-width:36rem; } }
+@container (min-width:800px){ .\@xl\:max-w-xl { max-width:36rem; } }
+@container (min-width:960px){ .\@2xl\:max-w-xl { max-width:36rem; } }
+@container (min-width:320px){ .\@sm\:max-w-2xl { max-width:42rem; } }
+@container (min-width:480px){ .\@md\:max-w-2xl { max-width:42rem; } }
+@container (min-width:640px){ .\@lg\:max-w-2xl { max-width:42rem; } }
+@container (min-width:800px){ .\@xl\:max-w-2xl { max-width:42rem; } }
+@container (min-width:960px){ .\@2xl\:max-w-2xl { max-width:42rem; } }
+@container (min-width:320px){ .\@sm\:max-w-3xl { max-width:48rem; } }
+@container (min-width:480px){ .\@md\:max-w-3xl { max-width:48rem; } }
+@container (min-width:640px){ .\@lg\:max-w-3xl { max-width:48rem; } }
+@container (min-width:800px){ .\@xl\:max-w-3xl { max-width:48rem; } }
+@container (min-width:960px){ .\@2xl\:max-w-3xl { max-width:48rem; } }
+@container (min-width:320px){ .\@sm\:max-w-4xl { max-width:56rem; } }
+@container (min-width:480px){ .\@md\:max-w-4xl { max-width:56rem; } }
+@container (min-width:640px){ .\@lg\:max-w-4xl { max-width:56rem; } }
+@container (min-width:800px){ .\@xl\:max-w-4xl { max-width:56rem; } }
+@container (min-width:960px){ .\@2xl\:max-w-4xl { max-width:56rem; } }
+@container (min-width:320px){ .\@sm\:max-w-5xl { max-width:64rem; } }
+@container (min-width:480px){ .\@md\:max-w-5xl { max-width:64rem; } }
+@container (min-width:640px){ .\@lg\:max-w-5xl { max-width:64rem; } }
+@container (min-width:800px){ .\@xl\:max-w-5xl { max-width:64rem; } }
+@container (min-width:960px){ .\@2xl\:max-w-5xl { max-width:64rem; } }
+@container (min-width:320px){ .\@sm\:max-w-6xl { max-width:72rem; } }
+@container (min-width:480px){ .\@md\:max-w-6xl { max-width:72rem; } }
+@container (min-width:640px){ .\@lg\:max-w-6xl { max-width:72rem; } }
+@container (min-width:800px){ .\@xl\:max-w-6xl { max-width:72rem; } }
+@container (min-width:960px){ .\@2xl\:max-w-6xl { max-width:72rem; } }
+@container (min-width:320px){ .\@sm\:max-w-7xl { max-width:80rem; } }
+@container (min-width:480px){ .\@md\:max-w-7xl { max-width:80rem; } }
+@container (min-width:640px){ .\@lg\:max-w-7xl { max-width:80rem; } }
+@container (min-width:800px){ .\@xl\:max-w-7xl { max-width:80rem; } }
+@container (min-width:960px){ .\@2xl\:max-w-7xl { max-width:80rem; } }
+@container (min-width:320px){ .\@sm\:max-w-prose { max-width:65ch; } }
+@container (min-width:480px){ .\@md\:max-w-prose { max-width:65ch; } }
+@container (min-width:640px){ .\@lg\:max-w-prose { max-width:65ch; } }
+@container (min-width:800px){ .\@xl\:max-w-prose { max-width:65ch; } }
+@container (min-width:960px){ .\@2xl\:max-w-prose { max-width:65ch; } }
+@container (min-width:320px){ .\@sm\:max-w-screen-sm { max-width:640px; } }
+@container (min-width:480px){ .\@md\:max-w-screen-sm { max-width:640px; } }
+@container (min-width:640px){ .\@lg\:max-w-screen-sm { max-width:640px; } }
+@container (min-width:800px){ .\@xl\:max-w-screen-sm { max-width:640px; } }
+@container (min-width:960px){ .\@2xl\:max-w-screen-sm { max-width:640px; } }
+@container (min-width:320px){ .\@sm\:max-w-screen-md { max-width:768px; } }
+@container (min-width:480px){ .\@md\:max-w-screen-md { max-width:768px; } }
+@container (min-width:640px){ .\@lg\:max-w-screen-md { max-width:768px; } }
+@container (min-width:800px){ .\@xl\:max-w-screen-md { max-width:768px; } }
+@container (min-width:960px){ .\@2xl\:max-w-screen-md { max-width:768px; } }
+@container (min-width:320px){ .\@sm\:max-w-screen-lg { max-width:1024px; } }
+@container (min-width:480px){ .\@md\:max-w-screen-lg { max-width:1024px; } }
+@container (min-width:640px){ .\@lg\:max-w-screen-lg { max-width:1024px; } }
+@container (min-width:800px){ .\@xl\:max-w-screen-lg { max-width:1024px; } }
+@container (min-width:960px){ .\@2xl\:max-w-screen-lg { max-width:1024px; } }
+@container (min-width:320px){ .\@sm\:max-w-screen-xl { max-width:1280px; } }
+@container (min-width:480px){ .\@md\:max-w-screen-xl { max-width:1280px; } }
+@container (min-width:640px){ .\@lg\:max-w-screen-xl { max-width:1280px; } }
+@container (min-width:800px){ .\@xl\:max-w-screen-xl { max-width:1280px; } }
+@container (min-width:960px){ .\@2xl\:max-w-screen-xl { max-width:1280px; } }
+@container (min-width:320px){ .\@sm\:max-w-screen-2xl { max-width:1536px; } }
+@container (min-width:480px){ .\@md\:max-w-screen-2xl { max-width:1536px; } }
+@container (min-width:640px){ .\@lg\:max-w-screen-2xl { max-width:1536px; } }
+@container (min-width:800px){ .\@xl\:max-w-screen-2xl { max-width:1536px; } }
+@container (min-width:960px){ .\@2xl\:max-w-screen-2xl { max-width:1536px; } }
+@container (min-width:320px){ .\@sm\:min-h-screen { min-height:100vh; } }
+@container (min-width:480px){ .\@md\:min-h-screen { min-height:100vh; } }
+@container (min-width:640px){ .\@lg\:min-h-screen { min-height:100vh; } }
+@container (min-width:800px){ .\@xl\:min-h-screen { min-height:100vh; } }
+@container (min-width:960px){ .\@2xl\:min-h-screen { min-height:100vh; } }
+@container (min-width:320px){ .\@sm\:max-h-screen { max-height:100vh; } }
+@container (min-width:480px){ .\@md\:max-h-screen { max-height:100vh; } }
+@container (min-width:640px){ .\@lg\:max-h-screen { max-height:100vh; } }
+@container (min-width:800px){ .\@xl\:max-h-screen { max-height:100vh; } }
+@container (min-width:960px){ .\@2xl\:max-h-screen { max-height:100vh; } }
 @container (min-width:320px){ .\@sm\:w-1\/2 { width:50%; } }
 @container (min-width:480px){ .\@md\:w-1\/2 { width:50%; } }
 @container (min-width:640px){ .\@lg\:w-1\/2 { width:50%; } }
@@ -8729,6 +9509,61 @@
 @container (min-width:640px){ .\@lg\:text-rose-950 { color:var(--say-color-rose-950); } }
 @container (min-width:800px){ .\@xl\:text-rose-950 { color:var(--say-color-rose-950); } }
 @container (min-width:960px){ .\@2xl\:text-rose-950 { color:var(--say-color-rose-950); } }
+@container (min-width:320px){ .\@sm\:text-primary-50 { color:var(--say-color-primary-50); } }
+@container (min-width:480px){ .\@md\:text-primary-50 { color:var(--say-color-primary-50); } }
+@container (min-width:640px){ .\@lg\:text-primary-50 { color:var(--say-color-primary-50); } }
+@container (min-width:800px){ .\@xl\:text-primary-50 { color:var(--say-color-primary-50); } }
+@container (min-width:960px){ .\@2xl\:text-primary-50 { color:var(--say-color-primary-50); } }
+@container (min-width:320px){ .\@sm\:text-primary-100 { color:var(--say-color-primary-100); } }
+@container (min-width:480px){ .\@md\:text-primary-100 { color:var(--say-color-primary-100); } }
+@container (min-width:640px){ .\@lg\:text-primary-100 { color:var(--say-color-primary-100); } }
+@container (min-width:800px){ .\@xl\:text-primary-100 { color:var(--say-color-primary-100); } }
+@container (min-width:960px){ .\@2xl\:text-primary-100 { color:var(--say-color-primary-100); } }
+@container (min-width:320px){ .\@sm\:text-primary-200 { color:var(--say-color-primary-200); } }
+@container (min-width:480px){ .\@md\:text-primary-200 { color:var(--say-color-primary-200); } }
+@container (min-width:640px){ .\@lg\:text-primary-200 { color:var(--say-color-primary-200); } }
+@container (min-width:800px){ .\@xl\:text-primary-200 { color:var(--say-color-primary-200); } }
+@container (min-width:960px){ .\@2xl\:text-primary-200 { color:var(--say-color-primary-200); } }
+@container (min-width:320px){ .\@sm\:text-primary-300 { color:var(--say-color-primary-300); } }
+@container (min-width:480px){ .\@md\:text-primary-300 { color:var(--say-color-primary-300); } }
+@container (min-width:640px){ .\@lg\:text-primary-300 { color:var(--say-color-primary-300); } }
+@container (min-width:800px){ .\@xl\:text-primary-300 { color:var(--say-color-primary-300); } }
+@container (min-width:960px){ .\@2xl\:text-primary-300 { color:var(--say-color-primary-300); } }
+@container (min-width:320px){ .\@sm\:text-primary-400 { color:var(--say-color-primary-400); } }
+@container (min-width:480px){ .\@md\:text-primary-400 { color:var(--say-color-primary-400); } }
+@container (min-width:640px){ .\@lg\:text-primary-400 { color:var(--say-color-primary-400); } }
+@container (min-width:800px){ .\@xl\:text-primary-400 { color:var(--say-color-primary-400); } }
+@container (min-width:960px){ .\@2xl\:text-primary-400 { color:var(--say-color-primary-400); } }
+@container (min-width:320px){ .\@sm\:text-primary-500 { color:var(--say-color-primary-500); } }
+@container (min-width:480px){ .\@md\:text-primary-500 { color:var(--say-color-primary-500); } }
+@container (min-width:640px){ .\@lg\:text-primary-500 { color:var(--say-color-primary-500); } }
+@container (min-width:800px){ .\@xl\:text-primary-500 { color:var(--say-color-primary-500); } }
+@container (min-width:960px){ .\@2xl\:text-primary-500 { color:var(--say-color-primary-500); } }
+@container (min-width:320px){ .\@sm\:text-primary-600 { color:var(--say-color-primary-600); } }
+@container (min-width:480px){ .\@md\:text-primary-600 { color:var(--say-color-primary-600); } }
+@container (min-width:640px){ .\@lg\:text-primary-600 { color:var(--say-color-primary-600); } }
+@container (min-width:800px){ .\@xl\:text-primary-600 { color:var(--say-color-primary-600); } }
+@container (min-width:960px){ .\@2xl\:text-primary-600 { color:var(--say-color-primary-600); } }
+@container (min-width:320px){ .\@sm\:text-primary-700 { color:var(--say-color-primary-700); } }
+@container (min-width:480px){ .\@md\:text-primary-700 { color:var(--say-color-primary-700); } }
+@container (min-width:640px){ .\@lg\:text-primary-700 { color:var(--say-color-primary-700); } }
+@container (min-width:800px){ .\@xl\:text-primary-700 { color:var(--say-color-primary-700); } }
+@container (min-width:960px){ .\@2xl\:text-primary-700 { color:var(--say-color-primary-700); } }
+@container (min-width:320px){ .\@sm\:text-primary-800 { color:var(--say-color-primary-800); } }
+@container (min-width:480px){ .\@md\:text-primary-800 { color:var(--say-color-primary-800); } }
+@container (min-width:640px){ .\@lg\:text-primary-800 { color:var(--say-color-primary-800); } }
+@container (min-width:800px){ .\@xl\:text-primary-800 { color:var(--say-color-primary-800); } }
+@container (min-width:960px){ .\@2xl\:text-primary-800 { color:var(--say-color-primary-800); } }
+@container (min-width:320px){ .\@sm\:text-primary-900 { color:var(--say-color-primary-900); } }
+@container (min-width:480px){ .\@md\:text-primary-900 { color:var(--say-color-primary-900); } }
+@container (min-width:640px){ .\@lg\:text-primary-900 { color:var(--say-color-primary-900); } }
+@container (min-width:800px){ .\@xl\:text-primary-900 { color:var(--say-color-primary-900); } }
+@container (min-width:960px){ .\@2xl\:text-primary-900 { color:var(--say-color-primary-900); } }
+@container (min-width:320px){ .\@sm\:text-primary-950 { color:var(--say-color-primary-950); } }
+@container (min-width:480px){ .\@md\:text-primary-950 { color:var(--say-color-primary-950); } }
+@container (min-width:640px){ .\@lg\:text-primary-950 { color:var(--say-color-primary-950); } }
+@container (min-width:800px){ .\@xl\:text-primary-950 { color:var(--say-color-primary-950); } }
+@container (min-width:960px){ .\@2xl\:text-primary-950 { color:var(--say-color-primary-950); } }
 @container (min-width:320px){ .\@sm\:text-success { color:var(--say-color-success); } }
 @container (min-width:480px){ .\@md\:text-success { color:var(--say-color-success); } }
 @container (min-width:640px){ .\@lg\:text-success { color:var(--say-color-success); } }
@@ -9974,6 +10809,61 @@
 @container (min-width:640px){ .\@lg\:bg-rose-950 { background-color:var(--say-color-rose-950); } }
 @container (min-width:800px){ .\@xl\:bg-rose-950 { background-color:var(--say-color-rose-950); } }
 @container (min-width:960px){ .\@2xl\:bg-rose-950 { background-color:var(--say-color-rose-950); } }
+@container (min-width:320px){ .\@sm\:bg-primary-50 { background-color:var(--say-color-primary-50); } }
+@container (min-width:480px){ .\@md\:bg-primary-50 { background-color:var(--say-color-primary-50); } }
+@container (min-width:640px){ .\@lg\:bg-primary-50 { background-color:var(--say-color-primary-50); } }
+@container (min-width:800px){ .\@xl\:bg-primary-50 { background-color:var(--say-color-primary-50); } }
+@container (min-width:960px){ .\@2xl\:bg-primary-50 { background-color:var(--say-color-primary-50); } }
+@container (min-width:320px){ .\@sm\:bg-primary-100 { background-color:var(--say-color-primary-100); } }
+@container (min-width:480px){ .\@md\:bg-primary-100 { background-color:var(--say-color-primary-100); } }
+@container (min-width:640px){ .\@lg\:bg-primary-100 { background-color:var(--say-color-primary-100); } }
+@container (min-width:800px){ .\@xl\:bg-primary-100 { background-color:var(--say-color-primary-100); } }
+@container (min-width:960px){ .\@2xl\:bg-primary-100 { background-color:var(--say-color-primary-100); } }
+@container (min-width:320px){ .\@sm\:bg-primary-200 { background-color:var(--say-color-primary-200); } }
+@container (min-width:480px){ .\@md\:bg-primary-200 { background-color:var(--say-color-primary-200); } }
+@container (min-width:640px){ .\@lg\:bg-primary-200 { background-color:var(--say-color-primary-200); } }
+@container (min-width:800px){ .\@xl\:bg-primary-200 { background-color:var(--say-color-primary-200); } }
+@container (min-width:960px){ .\@2xl\:bg-primary-200 { background-color:var(--say-color-primary-200); } }
+@container (min-width:320px){ .\@sm\:bg-primary-300 { background-color:var(--say-color-primary-300); } }
+@container (min-width:480px){ .\@md\:bg-primary-300 { background-color:var(--say-color-primary-300); } }
+@container (min-width:640px){ .\@lg\:bg-primary-300 { background-color:var(--say-color-primary-300); } }
+@container (min-width:800px){ .\@xl\:bg-primary-300 { background-color:var(--say-color-primary-300); } }
+@container (min-width:960px){ .\@2xl\:bg-primary-300 { background-color:var(--say-color-primary-300); } }
+@container (min-width:320px){ .\@sm\:bg-primary-400 { background-color:var(--say-color-primary-400); } }
+@container (min-width:480px){ .\@md\:bg-primary-400 { background-color:var(--say-color-primary-400); } }
+@container (min-width:640px){ .\@lg\:bg-primary-400 { background-color:var(--say-color-primary-400); } }
+@container (min-width:800px){ .\@xl\:bg-primary-400 { background-color:var(--say-color-primary-400); } }
+@container (min-width:960px){ .\@2xl\:bg-primary-400 { background-color:var(--say-color-primary-400); } }
+@container (min-width:320px){ .\@sm\:bg-primary-500 { background-color:var(--say-color-primary-500); } }
+@container (min-width:480px){ .\@md\:bg-primary-500 { background-color:var(--say-color-primary-500); } }
+@container (min-width:640px){ .\@lg\:bg-primary-500 { background-color:var(--say-color-primary-500); } }
+@container (min-width:800px){ .\@xl\:bg-primary-500 { background-color:var(--say-color-primary-500); } }
+@container (min-width:960px){ .\@2xl\:bg-primary-500 { background-color:var(--say-color-primary-500); } }
+@container (min-width:320px){ .\@sm\:bg-primary-600 { background-color:var(--say-color-primary-600); } }
+@container (min-width:480px){ .\@md\:bg-primary-600 { background-color:var(--say-color-primary-600); } }
+@container (min-width:640px){ .\@lg\:bg-primary-600 { background-color:var(--say-color-primary-600); } }
+@container (min-width:800px){ .\@xl\:bg-primary-600 { background-color:var(--say-color-primary-600); } }
+@container (min-width:960px){ .\@2xl\:bg-primary-600 { background-color:var(--say-color-primary-600); } }
+@container (min-width:320px){ .\@sm\:bg-primary-700 { background-color:var(--say-color-primary-700); } }
+@container (min-width:480px){ .\@md\:bg-primary-700 { background-color:var(--say-color-primary-700); } }
+@container (min-width:640px){ .\@lg\:bg-primary-700 { background-color:var(--say-color-primary-700); } }
+@container (min-width:800px){ .\@xl\:bg-primary-700 { background-color:var(--say-color-primary-700); } }
+@container (min-width:960px){ .\@2xl\:bg-primary-700 { background-color:var(--say-color-primary-700); } }
+@container (min-width:320px){ .\@sm\:bg-primary-800 { background-color:var(--say-color-primary-800); } }
+@container (min-width:480px){ .\@md\:bg-primary-800 { background-color:var(--say-color-primary-800); } }
+@container (min-width:640px){ .\@lg\:bg-primary-800 { background-color:var(--say-color-primary-800); } }
+@container (min-width:800px){ .\@xl\:bg-primary-800 { background-color:var(--say-color-primary-800); } }
+@container (min-width:960px){ .\@2xl\:bg-primary-800 { background-color:var(--say-color-primary-800); } }
+@container (min-width:320px){ .\@sm\:bg-primary-900 { background-color:var(--say-color-primary-900); } }
+@container (min-width:480px){ .\@md\:bg-primary-900 { background-color:var(--say-color-primary-900); } }
+@container (min-width:640px){ .\@lg\:bg-primary-900 { background-color:var(--say-color-primary-900); } }
+@container (min-width:800px){ .\@xl\:bg-primary-900 { background-color:var(--say-color-primary-900); } }
+@container (min-width:960px){ .\@2xl\:bg-primary-900 { background-color:var(--say-color-primary-900); } }
+@container (min-width:320px){ .\@sm\:bg-primary-950 { background-color:var(--say-color-primary-950); } }
+@container (min-width:480px){ .\@md\:bg-primary-950 { background-color:var(--say-color-primary-950); } }
+@container (min-width:640px){ .\@lg\:bg-primary-950 { background-color:var(--say-color-primary-950); } }
+@container (min-width:800px){ .\@xl\:bg-primary-950 { background-color:var(--say-color-primary-950); } }
+@container (min-width:960px){ .\@2xl\:bg-primary-950 { background-color:var(--say-color-primary-950); } }
 @container (min-width:320px){ .\@sm\:bg-success { background-color:var(--say-color-success); } }
 @container (min-width:480px){ .\@md\:bg-success { background-color:var(--say-color-success); } }
 @container (min-width:640px){ .\@lg\:bg-success { background-color:var(--say-color-success); } }
@@ -11219,6 +12109,61 @@
 @container (min-width:640px){ .\@lg\:border-rose-950 { border-color:var(--say-color-rose-950); } }
 @container (min-width:800px){ .\@xl\:border-rose-950 { border-color:var(--say-color-rose-950); } }
 @container (min-width:960px){ .\@2xl\:border-rose-950 { border-color:var(--say-color-rose-950); } }
+@container (min-width:320px){ .\@sm\:border-primary-50 { border-color:var(--say-color-primary-50); } }
+@container (min-width:480px){ .\@md\:border-primary-50 { border-color:var(--say-color-primary-50); } }
+@container (min-width:640px){ .\@lg\:border-primary-50 { border-color:var(--say-color-primary-50); } }
+@container (min-width:800px){ .\@xl\:border-primary-50 { border-color:var(--say-color-primary-50); } }
+@container (min-width:960px){ .\@2xl\:border-primary-50 { border-color:var(--say-color-primary-50); } }
+@container (min-width:320px){ .\@sm\:border-primary-100 { border-color:var(--say-color-primary-100); } }
+@container (min-width:480px){ .\@md\:border-primary-100 { border-color:var(--say-color-primary-100); } }
+@container (min-width:640px){ .\@lg\:border-primary-100 { border-color:var(--say-color-primary-100); } }
+@container (min-width:800px){ .\@xl\:border-primary-100 { border-color:var(--say-color-primary-100); } }
+@container (min-width:960px){ .\@2xl\:border-primary-100 { border-color:var(--say-color-primary-100); } }
+@container (min-width:320px){ .\@sm\:border-primary-200 { border-color:var(--say-color-primary-200); } }
+@container (min-width:480px){ .\@md\:border-primary-200 { border-color:var(--say-color-primary-200); } }
+@container (min-width:640px){ .\@lg\:border-primary-200 { border-color:var(--say-color-primary-200); } }
+@container (min-width:800px){ .\@xl\:border-primary-200 { border-color:var(--say-color-primary-200); } }
+@container (min-width:960px){ .\@2xl\:border-primary-200 { border-color:var(--say-color-primary-200); } }
+@container (min-width:320px){ .\@sm\:border-primary-300 { border-color:var(--say-color-primary-300); } }
+@container (min-width:480px){ .\@md\:border-primary-300 { border-color:var(--say-color-primary-300); } }
+@container (min-width:640px){ .\@lg\:border-primary-300 { border-color:var(--say-color-primary-300); } }
+@container (min-width:800px){ .\@xl\:border-primary-300 { border-color:var(--say-color-primary-300); } }
+@container (min-width:960px){ .\@2xl\:border-primary-300 { border-color:var(--say-color-primary-300); } }
+@container (min-width:320px){ .\@sm\:border-primary-400 { border-color:var(--say-color-primary-400); } }
+@container (min-width:480px){ .\@md\:border-primary-400 { border-color:var(--say-color-primary-400); } }
+@container (min-width:640px){ .\@lg\:border-primary-400 { border-color:var(--say-color-primary-400); } }
+@container (min-width:800px){ .\@xl\:border-primary-400 { border-color:var(--say-color-primary-400); } }
+@container (min-width:960px){ .\@2xl\:border-primary-400 { border-color:var(--say-color-primary-400); } }
+@container (min-width:320px){ .\@sm\:border-primary-500 { border-color:var(--say-color-primary-500); } }
+@container (min-width:480px){ .\@md\:border-primary-500 { border-color:var(--say-color-primary-500); } }
+@container (min-width:640px){ .\@lg\:border-primary-500 { border-color:var(--say-color-primary-500); } }
+@container (min-width:800px){ .\@xl\:border-primary-500 { border-color:var(--say-color-primary-500); } }
+@container (min-width:960px){ .\@2xl\:border-primary-500 { border-color:var(--say-color-primary-500); } }
+@container (min-width:320px){ .\@sm\:border-primary-600 { border-color:var(--say-color-primary-600); } }
+@container (min-width:480px){ .\@md\:border-primary-600 { border-color:var(--say-color-primary-600); } }
+@container (min-width:640px){ .\@lg\:border-primary-600 { border-color:var(--say-color-primary-600); } }
+@container (min-width:800px){ .\@xl\:border-primary-600 { border-color:var(--say-color-primary-600); } }
+@container (min-width:960px){ .\@2xl\:border-primary-600 { border-color:var(--say-color-primary-600); } }
+@container (min-width:320px){ .\@sm\:border-primary-700 { border-color:var(--say-color-primary-700); } }
+@container (min-width:480px){ .\@md\:border-primary-700 { border-color:var(--say-color-primary-700); } }
+@container (min-width:640px){ .\@lg\:border-primary-700 { border-color:var(--say-color-primary-700); } }
+@container (min-width:800px){ .\@xl\:border-primary-700 { border-color:var(--say-color-primary-700); } }
+@container (min-width:960px){ .\@2xl\:border-primary-700 { border-color:var(--say-color-primary-700); } }
+@container (min-width:320px){ .\@sm\:border-primary-800 { border-color:var(--say-color-primary-800); } }
+@container (min-width:480px){ .\@md\:border-primary-800 { border-color:var(--say-color-primary-800); } }
+@container (min-width:640px){ .\@lg\:border-primary-800 { border-color:var(--say-color-primary-800); } }
+@container (min-width:800px){ .\@xl\:border-primary-800 { border-color:var(--say-color-primary-800); } }
+@container (min-width:960px){ .\@2xl\:border-primary-800 { border-color:var(--say-color-primary-800); } }
+@container (min-width:320px){ .\@sm\:border-primary-900 { border-color:var(--say-color-primary-900); } }
+@container (min-width:480px){ .\@md\:border-primary-900 { border-color:var(--say-color-primary-900); } }
+@container (min-width:640px){ .\@lg\:border-primary-900 { border-color:var(--say-color-primary-900); } }
+@container (min-width:800px){ .\@xl\:border-primary-900 { border-color:var(--say-color-primary-900); } }
+@container (min-width:960px){ .\@2xl\:border-primary-900 { border-color:var(--say-color-primary-900); } }
+@container (min-width:320px){ .\@sm\:border-primary-950 { border-color:var(--say-color-primary-950); } }
+@container (min-width:480px){ .\@md\:border-primary-950 { border-color:var(--say-color-primary-950); } }
+@container (min-width:640px){ .\@lg\:border-primary-950 { border-color:var(--say-color-primary-950); } }
+@container (min-width:800px){ .\@xl\:border-primary-950 { border-color:var(--say-color-primary-950); } }
+@container (min-width:960px){ .\@2xl\:border-primary-950 { border-color:var(--say-color-primary-950); } }
 @container (min-width:320px){ .\@sm\:border-success { border-color:var(--say-color-success); } }
 @container (min-width:480px){ .\@md\:border-success { border-color:var(--say-color-success); } }
 @container (min-width:640px){ .\@lg\:border-success { border-color:var(--say-color-success); } }
@@ -11254,6 +12199,36 @@
 @container (min-width:640px){ .\@lg\:border-transparent { border-color:transparent; } }
 @container (min-width:800px){ .\@xl\:border-transparent { border-color:transparent; } }
 @container (min-width:960px){ .\@2xl\:border-transparent { border-color:transparent; } }
+@container (min-width:320px){ .\@sm\:text-white { color:#fff; } }
+@container (min-width:480px){ .\@md\:text-white { color:#fff; } }
+@container (min-width:640px){ .\@lg\:text-white { color:#fff; } }
+@container (min-width:800px){ .\@xl\:text-white { color:#fff; } }
+@container (min-width:960px){ .\@2xl\:text-white { color:#fff; } }
+@container (min-width:320px){ .\@sm\:bg-white { background-color:#fff; } }
+@container (min-width:480px){ .\@md\:bg-white { background-color:#fff; } }
+@container (min-width:640px){ .\@lg\:bg-white { background-color:#fff; } }
+@container (min-width:800px){ .\@xl\:bg-white { background-color:#fff; } }
+@container (min-width:960px){ .\@2xl\:bg-white { background-color:#fff; } }
+@container (min-width:320px){ .\@sm\:border-white { border-color:#fff; } }
+@container (min-width:480px){ .\@md\:border-white { border-color:#fff; } }
+@container (min-width:640px){ .\@lg\:border-white { border-color:#fff; } }
+@container (min-width:800px){ .\@xl\:border-white { border-color:#fff; } }
+@container (min-width:960px){ .\@2xl\:border-white { border-color:#fff; } }
+@container (min-width:320px){ .\@sm\:text-black { color:#000; } }
+@container (min-width:480px){ .\@md\:text-black { color:#000; } }
+@container (min-width:640px){ .\@lg\:text-black { color:#000; } }
+@container (min-width:800px){ .\@xl\:text-black { color:#000; } }
+@container (min-width:960px){ .\@2xl\:text-black { color:#000; } }
+@container (min-width:320px){ .\@sm\:bg-black { background-color:#000; } }
+@container (min-width:480px){ .\@md\:bg-black { background-color:#000; } }
+@container (min-width:640px){ .\@lg\:bg-black { background-color:#000; } }
+@container (min-width:800px){ .\@xl\:bg-black { background-color:#000; } }
+@container (min-width:960px){ .\@2xl\:bg-black { background-color:#000; } }
+@container (min-width:320px){ .\@sm\:border-black { border-color:#000; } }
+@container (min-width:480px){ .\@md\:border-black { border-color:#000; } }
+@container (min-width:640px){ .\@lg\:border-black { border-color:#000; } }
+@container (min-width:800px){ .\@xl\:border-black { border-color:#000; } }
+@container (min-width:960px){ .\@2xl\:border-black { border-color:#000; } }
 @container (min-width:320px){ .\@sm\:border { border-width:1px;border-style:solid; } }
 @container (min-width:480px){ .\@md\:border { border-width:1px;border-style:solid; } }
 @container (min-width:640px){ .\@lg\:border { border-width:1px;border-style:solid; } }
@@ -11709,21 +12684,16 @@
 @container (min-width:640px){ .\@lg\:rounded-bl-full { border-bottom-left-radius:var(--say-radius-full); } }
 @container (min-width:800px){ .\@xl\:rounded-bl-full { border-bottom-left-radius:var(--say-radius-full); } }
 @container (min-width:960px){ .\@2xl\:rounded-bl-full { border-bottom-left-radius:var(--say-radius-full); } }
-@container (min-width:320px){ .\@sm\:divide-y { & > * + * { border-top-width:1px; } } }
-@container (min-width:480px){ .\@md\:divide-y { & > * + * { border-top-width:1px; } } }
-@container (min-width:640px){ .\@lg\:divide-y { & > * + * { border-top-width:1px; } } }
-@container (min-width:800px){ .\@xl\:divide-y { & > * + * { border-top-width:1px; } } }
-@container (min-width:960px){ .\@2xl\:divide-y { & > * + * { border-top-width:1px; } } }
-@container (min-width:320px){ .\@sm\:divide-y { & > * + * { border-top-width:1px; } } }
-@container (min-width:480px){ .\@md\:divide-y { & > * + * { border-top-width:1px; } } }
-@container (min-width:640px){ .\@lg\:divide-y { & > * + * { border-top-width:1px; } } }
-@container (min-width:800px){ .\@xl\:divide-y { & > * + * { border-top-width:1px; } } }
-@container (min-width:960px){ .\@2xl\:divide-y { & > * + * { border-top-width:1px; } } }
-@container (min-width:320px){ .\@sm\:divide-x { & > * + * { border-left-width:1px; } } }
-@container (min-width:480px){ .\@md\:divide-x { & > * + * { border-left-width:1px; } } }
-@container (min-width:640px){ .\@lg\:divide-x { & > * + * { border-left-width:1px; } } }
-@container (min-width:800px){ .\@xl\:divide-x { & > * + * { border-left-width:1px; } } }
-@container (min-width:960px){ .\@2xl\:divide-x { & > * + * { border-left-width:1px; } } }
+@container (min-width:320px){ .\@sm\:divide-y { & > * + * { border-top-width:1px; border-top-style:solid; } } }
+@container (min-width:480px){ .\@md\:divide-y { & > * + * { border-top-width:1px; border-top-style:solid; } } }
+@container (min-width:640px){ .\@lg\:divide-y { & > * + * { border-top-width:1px; border-top-style:solid; } } }
+@container (min-width:800px){ .\@xl\:divide-y { & > * + * { border-top-width:1px; border-top-style:solid; } } }
+@container (min-width:960px){ .\@2xl\:divide-y { & > * + * { border-top-width:1px; border-top-style:solid; } } }
+@container (min-width:320px){ .\@sm\:divide-x { & > * + * { border-left-width:1px; border-left-style:solid; } } }
+@container (min-width:480px){ .\@md\:divide-x { & > * + * { border-left-width:1px; border-left-style:solid; } } }
+@container (min-width:640px){ .\@lg\:divide-x { & > * + * { border-left-width:1px; border-left-style:solid; } } }
+@container (min-width:800px){ .\@xl\:divide-x { & > * + * { border-left-width:1px; border-left-style:solid; } } }
+@container (min-width:960px){ .\@2xl\:divide-x { & > * + * { border-left-width:1px; border-left-style:solid; } } }
 @container (min-width:320px){ .\@sm\:divide-y-0 { & > * + * { border-top-width:0; } } }
 @container (min-width:480px){ .\@md\:divide-y-0 { & > * + * { border-top-width:0; } } }
 @container (min-width:640px){ .\@lg\:divide-y-0 { & > * + * { border-top-width:0; } } }
@@ -14194,6 +15164,116 @@
 @container (min-width:640px){ .\@lg\:to-rose-950 { --say-g-to: var(--say-color-rose-950); } }
 @container (min-width:800px){ .\@xl\:to-rose-950 { --say-g-to: var(--say-color-rose-950); } }
 @container (min-width:960px){ .\@2xl\:to-rose-950 { --say-g-to: var(--say-color-rose-950); } }
+@container (min-width:320px){ .\@sm\:from-primary-50 { --say-g-from: var(--say-color-primary-50); } }
+@container (min-width:480px){ .\@md\:from-primary-50 { --say-g-from: var(--say-color-primary-50); } }
+@container (min-width:640px){ .\@lg\:from-primary-50 { --say-g-from: var(--say-color-primary-50); } }
+@container (min-width:800px){ .\@xl\:from-primary-50 { --say-g-from: var(--say-color-primary-50); } }
+@container (min-width:960px){ .\@2xl\:from-primary-50 { --say-g-from: var(--say-color-primary-50); } }
+@container (min-width:320px){ .\@sm\:to-primary-50 { --say-g-to: var(--say-color-primary-50); } }
+@container (min-width:480px){ .\@md\:to-primary-50 { --say-g-to: var(--say-color-primary-50); } }
+@container (min-width:640px){ .\@lg\:to-primary-50 { --say-g-to: var(--say-color-primary-50); } }
+@container (min-width:800px){ .\@xl\:to-primary-50 { --say-g-to: var(--say-color-primary-50); } }
+@container (min-width:960px){ .\@2xl\:to-primary-50 { --say-g-to: var(--say-color-primary-50); } }
+@container (min-width:320px){ .\@sm\:from-primary-100 { --say-g-from: var(--say-color-primary-100); } }
+@container (min-width:480px){ .\@md\:from-primary-100 { --say-g-from: var(--say-color-primary-100); } }
+@container (min-width:640px){ .\@lg\:from-primary-100 { --say-g-from: var(--say-color-primary-100); } }
+@container (min-width:800px){ .\@xl\:from-primary-100 { --say-g-from: var(--say-color-primary-100); } }
+@container (min-width:960px){ .\@2xl\:from-primary-100 { --say-g-from: var(--say-color-primary-100); } }
+@container (min-width:320px){ .\@sm\:to-primary-100 { --say-g-to: var(--say-color-primary-100); } }
+@container (min-width:480px){ .\@md\:to-primary-100 { --say-g-to: var(--say-color-primary-100); } }
+@container (min-width:640px){ .\@lg\:to-primary-100 { --say-g-to: var(--say-color-primary-100); } }
+@container (min-width:800px){ .\@xl\:to-primary-100 { --say-g-to: var(--say-color-primary-100); } }
+@container (min-width:960px){ .\@2xl\:to-primary-100 { --say-g-to: var(--say-color-primary-100); } }
+@container (min-width:320px){ .\@sm\:from-primary-200 { --say-g-from: var(--say-color-primary-200); } }
+@container (min-width:480px){ .\@md\:from-primary-200 { --say-g-from: var(--say-color-primary-200); } }
+@container (min-width:640px){ .\@lg\:from-primary-200 { --say-g-from: var(--say-color-primary-200); } }
+@container (min-width:800px){ .\@xl\:from-primary-200 { --say-g-from: var(--say-color-primary-200); } }
+@container (min-width:960px){ .\@2xl\:from-primary-200 { --say-g-from: var(--say-color-primary-200); } }
+@container (min-width:320px){ .\@sm\:to-primary-200 { --say-g-to: var(--say-color-primary-200); } }
+@container (min-width:480px){ .\@md\:to-primary-200 { --say-g-to: var(--say-color-primary-200); } }
+@container (min-width:640px){ .\@lg\:to-primary-200 { --say-g-to: var(--say-color-primary-200); } }
+@container (min-width:800px){ .\@xl\:to-primary-200 { --say-g-to: var(--say-color-primary-200); } }
+@container (min-width:960px){ .\@2xl\:to-primary-200 { --say-g-to: var(--say-color-primary-200); } }
+@container (min-width:320px){ .\@sm\:from-primary-300 { --say-g-from: var(--say-color-primary-300); } }
+@container (min-width:480px){ .\@md\:from-primary-300 { --say-g-from: var(--say-color-primary-300); } }
+@container (min-width:640px){ .\@lg\:from-primary-300 { --say-g-from: var(--say-color-primary-300); } }
+@container (min-width:800px){ .\@xl\:from-primary-300 { --say-g-from: var(--say-color-primary-300); } }
+@container (min-width:960px){ .\@2xl\:from-primary-300 { --say-g-from: var(--say-color-primary-300); } }
+@container (min-width:320px){ .\@sm\:to-primary-300 { --say-g-to: var(--say-color-primary-300); } }
+@container (min-width:480px){ .\@md\:to-primary-300 { --say-g-to: var(--say-color-primary-300); } }
+@container (min-width:640px){ .\@lg\:to-primary-300 { --say-g-to: var(--say-color-primary-300); } }
+@container (min-width:800px){ .\@xl\:to-primary-300 { --say-g-to: var(--say-color-primary-300); } }
+@container (min-width:960px){ .\@2xl\:to-primary-300 { --say-g-to: var(--say-color-primary-300); } }
+@container (min-width:320px){ .\@sm\:from-primary-400 { --say-g-from: var(--say-color-primary-400); } }
+@container (min-width:480px){ .\@md\:from-primary-400 { --say-g-from: var(--say-color-primary-400); } }
+@container (min-width:640px){ .\@lg\:from-primary-400 { --say-g-from: var(--say-color-primary-400); } }
+@container (min-width:800px){ .\@xl\:from-primary-400 { --say-g-from: var(--say-color-primary-400); } }
+@container (min-width:960px){ .\@2xl\:from-primary-400 { --say-g-from: var(--say-color-primary-400); } }
+@container (min-width:320px){ .\@sm\:to-primary-400 { --say-g-to: var(--say-color-primary-400); } }
+@container (min-width:480px){ .\@md\:to-primary-400 { --say-g-to: var(--say-color-primary-400); } }
+@container (min-width:640px){ .\@lg\:to-primary-400 { --say-g-to: var(--say-color-primary-400); } }
+@container (min-width:800px){ .\@xl\:to-primary-400 { --say-g-to: var(--say-color-primary-400); } }
+@container (min-width:960px){ .\@2xl\:to-primary-400 { --say-g-to: var(--say-color-primary-400); } }
+@container (min-width:320px){ .\@sm\:from-primary-500 { --say-g-from: var(--say-color-primary-500); } }
+@container (min-width:480px){ .\@md\:from-primary-500 { --say-g-from: var(--say-color-primary-500); } }
+@container (min-width:640px){ .\@lg\:from-primary-500 { --say-g-from: var(--say-color-primary-500); } }
+@container (min-width:800px){ .\@xl\:from-primary-500 { --say-g-from: var(--say-color-primary-500); } }
+@container (min-width:960px){ .\@2xl\:from-primary-500 { --say-g-from: var(--say-color-primary-500); } }
+@container (min-width:320px){ .\@sm\:to-primary-500 { --say-g-to: var(--say-color-primary-500); } }
+@container (min-width:480px){ .\@md\:to-primary-500 { --say-g-to: var(--say-color-primary-500); } }
+@container (min-width:640px){ .\@lg\:to-primary-500 { --say-g-to: var(--say-color-primary-500); } }
+@container (min-width:800px){ .\@xl\:to-primary-500 { --say-g-to: var(--say-color-primary-500); } }
+@container (min-width:960px){ .\@2xl\:to-primary-500 { --say-g-to: var(--say-color-primary-500); } }
+@container (min-width:320px){ .\@sm\:from-primary-600 { --say-g-from: var(--say-color-primary-600); } }
+@container (min-width:480px){ .\@md\:from-primary-600 { --say-g-from: var(--say-color-primary-600); } }
+@container (min-width:640px){ .\@lg\:from-primary-600 { --say-g-from: var(--say-color-primary-600); } }
+@container (min-width:800px){ .\@xl\:from-primary-600 { --say-g-from: var(--say-color-primary-600); } }
+@container (min-width:960px){ .\@2xl\:from-primary-600 { --say-g-from: var(--say-color-primary-600); } }
+@container (min-width:320px){ .\@sm\:to-primary-600 { --say-g-to: var(--say-color-primary-600); } }
+@container (min-width:480px){ .\@md\:to-primary-600 { --say-g-to: var(--say-color-primary-600); } }
+@container (min-width:640px){ .\@lg\:to-primary-600 { --say-g-to: var(--say-color-primary-600); } }
+@container (min-width:800px){ .\@xl\:to-primary-600 { --say-g-to: var(--say-color-primary-600); } }
+@container (min-width:960px){ .\@2xl\:to-primary-600 { --say-g-to: var(--say-color-primary-600); } }
+@container (min-width:320px){ .\@sm\:from-primary-700 { --say-g-from: var(--say-color-primary-700); } }
+@container (min-width:480px){ .\@md\:from-primary-700 { --say-g-from: var(--say-color-primary-700); } }
+@container (min-width:640px){ .\@lg\:from-primary-700 { --say-g-from: var(--say-color-primary-700); } }
+@container (min-width:800px){ .\@xl\:from-primary-700 { --say-g-from: var(--say-color-primary-700); } }
+@container (min-width:960px){ .\@2xl\:from-primary-700 { --say-g-from: var(--say-color-primary-700); } }
+@container (min-width:320px){ .\@sm\:to-primary-700 { --say-g-to: var(--say-color-primary-700); } }
+@container (min-width:480px){ .\@md\:to-primary-700 { --say-g-to: var(--say-color-primary-700); } }
+@container (min-width:640px){ .\@lg\:to-primary-700 { --say-g-to: var(--say-color-primary-700); } }
+@container (min-width:800px){ .\@xl\:to-primary-700 { --say-g-to: var(--say-color-primary-700); } }
+@container (min-width:960px){ .\@2xl\:to-primary-700 { --say-g-to: var(--say-color-primary-700); } }
+@container (min-width:320px){ .\@sm\:from-primary-800 { --say-g-from: var(--say-color-primary-800); } }
+@container (min-width:480px){ .\@md\:from-primary-800 { --say-g-from: var(--say-color-primary-800); } }
+@container (min-width:640px){ .\@lg\:from-primary-800 { --say-g-from: var(--say-color-primary-800); } }
+@container (min-width:800px){ .\@xl\:from-primary-800 { --say-g-from: var(--say-color-primary-800); } }
+@container (min-width:960px){ .\@2xl\:from-primary-800 { --say-g-from: var(--say-color-primary-800); } }
+@container (min-width:320px){ .\@sm\:to-primary-800 { --say-g-to: var(--say-color-primary-800); } }
+@container (min-width:480px){ .\@md\:to-primary-800 { --say-g-to: var(--say-color-primary-800); } }
+@container (min-width:640px){ .\@lg\:to-primary-800 { --say-g-to: var(--say-color-primary-800); } }
+@container (min-width:800px){ .\@xl\:to-primary-800 { --say-g-to: var(--say-color-primary-800); } }
+@container (min-width:960px){ .\@2xl\:to-primary-800 { --say-g-to: var(--say-color-primary-800); } }
+@container (min-width:320px){ .\@sm\:from-primary-900 { --say-g-from: var(--say-color-primary-900); } }
+@container (min-width:480px){ .\@md\:from-primary-900 { --say-g-from: var(--say-color-primary-900); } }
+@container (min-width:640px){ .\@lg\:from-primary-900 { --say-g-from: var(--say-color-primary-900); } }
+@container (min-width:800px){ .\@xl\:from-primary-900 { --say-g-from: var(--say-color-primary-900); } }
+@container (min-width:960px){ .\@2xl\:from-primary-900 { --say-g-from: var(--say-color-primary-900); } }
+@container (min-width:320px){ .\@sm\:to-primary-900 { --say-g-to: var(--say-color-primary-900); } }
+@container (min-width:480px){ .\@md\:to-primary-900 { --say-g-to: var(--say-color-primary-900); } }
+@container (min-width:640px){ .\@lg\:to-primary-900 { --say-g-to: var(--say-color-primary-900); } }
+@container (min-width:800px){ .\@xl\:to-primary-900 { --say-g-to: var(--say-color-primary-900); } }
+@container (min-width:960px){ .\@2xl\:to-primary-900 { --say-g-to: var(--say-color-primary-900); } }
+@container (min-width:320px){ .\@sm\:from-primary-950 { --say-g-from: var(--say-color-primary-950); } }
+@container (min-width:480px){ .\@md\:from-primary-950 { --say-g-from: var(--say-color-primary-950); } }
+@container (min-width:640px){ .\@lg\:from-primary-950 { --say-g-from: var(--say-color-primary-950); } }
+@container (min-width:800px){ .\@xl\:from-primary-950 { --say-g-from: var(--say-color-primary-950); } }
+@container (min-width:960px){ .\@2xl\:from-primary-950 { --say-g-from: var(--say-color-primary-950); } }
+@container (min-width:320px){ .\@sm\:to-primary-950 { --say-g-to: var(--say-color-primary-950); } }
+@container (min-width:480px){ .\@md\:to-primary-950 { --say-g-to: var(--say-color-primary-950); } }
+@container (min-width:640px){ .\@lg\:to-primary-950 { --say-g-to: var(--say-color-primary-950); } }
+@container (min-width:800px){ .\@xl\:to-primary-950 { --say-g-to: var(--say-color-primary-950); } }
+@container (min-width:960px){ .\@2xl\:to-primary-950 { --say-g-to: var(--say-color-primary-950); } }
 @container (min-width:320px){ .\@sm\:from-success { --say-g-from: var(--say-color-success); } }
 @container (min-width:480px){ .\@md\:from-success { --say-g-from: var(--say-color-success); } }
 @container (min-width:640px){ .\@lg\:from-success { --say-g-from: var(--say-color-success); } }
@@ -14244,6 +15324,26 @@
 @container (min-width:640px){ .\@lg\:to-primary { --say-g-to: var(--say-color-primary); } }
 @container (min-width:800px){ .\@xl\:to-primary { --say-g-to: var(--say-color-primary); } }
 @container (min-width:960px){ .\@2xl\:to-primary { --say-g-to: var(--say-color-primary); } }
+@container (min-width:320px){ .\@sm\:from-white { --say-g-from: #fff; } }
+@container (min-width:480px){ .\@md\:from-white { --say-g-from: #fff; } }
+@container (min-width:640px){ .\@lg\:from-white { --say-g-from: #fff; } }
+@container (min-width:800px){ .\@xl\:from-white { --say-g-from: #fff; } }
+@container (min-width:960px){ .\@2xl\:from-white { --say-g-from: #fff; } }
+@container (min-width:320px){ .\@sm\:to-white { --say-g-to: #fff; } }
+@container (min-width:480px){ .\@md\:to-white { --say-g-to: #fff; } }
+@container (min-width:640px){ .\@lg\:to-white { --say-g-to: #fff; } }
+@container (min-width:800px){ .\@xl\:to-white { --say-g-to: #fff; } }
+@container (min-width:960px){ .\@2xl\:to-white { --say-g-to: #fff; } }
+@container (min-width:320px){ .\@sm\:from-black { --say-g-from: #000; } }
+@container (min-width:480px){ .\@md\:from-black { --say-g-from: #000; } }
+@container (min-width:640px){ .\@lg\:from-black { --say-g-from: #000; } }
+@container (min-width:800px){ .\@xl\:from-black { --say-g-from: #000; } }
+@container (min-width:960px){ .\@2xl\:from-black { --say-g-from: #000; } }
+@container (min-width:320px){ .\@sm\:to-black { --say-g-to: #000; } }
+@container (min-width:480px){ .\@md\:to-black { --say-g-to: #000; } }
+@container (min-width:640px){ .\@lg\:to-black { --say-g-to: #000; } }
+@container (min-width:800px){ .\@xl\:to-black { --say-g-to: #000; } }
+@container (min-width:960px){ .\@2xl\:to-black { --say-g-to: #000; } }
 @container (min-width:320px){ .\@sm\:bg-clip-text { -webkit-background-clip: text; background-clip: text; color: transparent; } }
 @container (min-width:480px){ .\@md\:bg-clip-text { -webkit-background-clip: text; background-clip: text; color: transparent; } }
 @container (min-width:640px){ .\@lg\:bg-clip-text { -webkit-background-clip: text; background-clip: text; color: transparent; } }
@@ -15999,6 +17099,11 @@
 @container (min-width:640px){ .\@lg\:outline-double { outline-style:double; } }
 @container (min-width:800px){ .\@xl\:outline-double { outline-style:double; } }
 @container (min-width:960px){ .\@2xl\:outline-double { outline-style:double; } }
+@container (min-width:320px){ .\@sm\:ring { box-shadow:0 0 0 3px var(--say-color-ring); } }
+@container (min-width:480px){ .\@md\:ring { box-shadow:0 0 0 3px var(--say-color-ring); } }
+@container (min-width:640px){ .\@lg\:ring { box-shadow:0 0 0 3px var(--say-color-ring); } }
+@container (min-width:800px){ .\@xl\:ring { box-shadow:0 0 0 3px var(--say-color-ring); } }
+@container (min-width:960px){ .\@2xl\:ring { box-shadow:0 0 0 3px var(--say-color-ring); } }
 @container (min-width:320px){ .\@sm\:ring-0 { box-shadow:var(--say-shadow-none); } }
 @container (min-width:480px){ .\@md\:ring-0 { box-shadow:var(--say-shadow-none); } }
 @container (min-width:640px){ .\@lg\:ring-0 { box-shadow:var(--say-shadow-none); } }
@@ -17239,6 +18344,71 @@
 @container (min-width:640px){ .\@lg\:ring-rose-950 { --say-color-ring: var(--say-color-rose-950); } }
 @container (min-width:800px){ .\@xl\:ring-rose-950 { --say-color-ring: var(--say-color-rose-950); } }
 @container (min-width:960px){ .\@2xl\:ring-rose-950 { --say-color-ring: var(--say-color-rose-950); } }
+@container (min-width:320px){ .\@sm\:ring-primary-50 { --say-color-ring: var(--say-color-primary-50); } }
+@container (min-width:480px){ .\@md\:ring-primary-50 { --say-color-ring: var(--say-color-primary-50); } }
+@container (min-width:640px){ .\@lg\:ring-primary-50 { --say-color-ring: var(--say-color-primary-50); } }
+@container (min-width:800px){ .\@xl\:ring-primary-50 { --say-color-ring: var(--say-color-primary-50); } }
+@container (min-width:960px){ .\@2xl\:ring-primary-50 { --say-color-ring: var(--say-color-primary-50); } }
+@container (min-width:320px){ .\@sm\:ring-primary-100 { --say-color-ring: var(--say-color-primary-100); } }
+@container (min-width:480px){ .\@md\:ring-primary-100 { --say-color-ring: var(--say-color-primary-100); } }
+@container (min-width:640px){ .\@lg\:ring-primary-100 { --say-color-ring: var(--say-color-primary-100); } }
+@container (min-width:800px){ .\@xl\:ring-primary-100 { --say-color-ring: var(--say-color-primary-100); } }
+@container (min-width:960px){ .\@2xl\:ring-primary-100 { --say-color-ring: var(--say-color-primary-100); } }
+@container (min-width:320px){ .\@sm\:ring-primary-200 { --say-color-ring: var(--say-color-primary-200); } }
+@container (min-width:480px){ .\@md\:ring-primary-200 { --say-color-ring: var(--say-color-primary-200); } }
+@container (min-width:640px){ .\@lg\:ring-primary-200 { --say-color-ring: var(--say-color-primary-200); } }
+@container (min-width:800px){ .\@xl\:ring-primary-200 { --say-color-ring: var(--say-color-primary-200); } }
+@container (min-width:960px){ .\@2xl\:ring-primary-200 { --say-color-ring: var(--say-color-primary-200); } }
+@container (min-width:320px){ .\@sm\:ring-primary-300 { --say-color-ring: var(--say-color-primary-300); } }
+@container (min-width:480px){ .\@md\:ring-primary-300 { --say-color-ring: var(--say-color-primary-300); } }
+@container (min-width:640px){ .\@lg\:ring-primary-300 { --say-color-ring: var(--say-color-primary-300); } }
+@container (min-width:800px){ .\@xl\:ring-primary-300 { --say-color-ring: var(--say-color-primary-300); } }
+@container (min-width:960px){ .\@2xl\:ring-primary-300 { --say-color-ring: var(--say-color-primary-300); } }
+@container (min-width:320px){ .\@sm\:ring-primary-400 { --say-color-ring: var(--say-color-primary-400); } }
+@container (min-width:480px){ .\@md\:ring-primary-400 { --say-color-ring: var(--say-color-primary-400); } }
+@container (min-width:640px){ .\@lg\:ring-primary-400 { --say-color-ring: var(--say-color-primary-400); } }
+@container (min-width:800px){ .\@xl\:ring-primary-400 { --say-color-ring: var(--say-color-primary-400); } }
+@container (min-width:960px){ .\@2xl\:ring-primary-400 { --say-color-ring: var(--say-color-primary-400); } }
+@container (min-width:320px){ .\@sm\:ring-primary-500 { --say-color-ring: var(--say-color-primary-500); } }
+@container (min-width:480px){ .\@md\:ring-primary-500 { --say-color-ring: var(--say-color-primary-500); } }
+@container (min-width:640px){ .\@lg\:ring-primary-500 { --say-color-ring: var(--say-color-primary-500); } }
+@container (min-width:800px){ .\@xl\:ring-primary-500 { --say-color-ring: var(--say-color-primary-500); } }
+@container (min-width:960px){ .\@2xl\:ring-primary-500 { --say-color-ring: var(--say-color-primary-500); } }
+@container (min-width:320px){ .\@sm\:ring-primary-600 { --say-color-ring: var(--say-color-primary-600); } }
+@container (min-width:480px){ .\@md\:ring-primary-600 { --say-color-ring: var(--say-color-primary-600); } }
+@container (min-width:640px){ .\@lg\:ring-primary-600 { --say-color-ring: var(--say-color-primary-600); } }
+@container (min-width:800px){ .\@xl\:ring-primary-600 { --say-color-ring: var(--say-color-primary-600); } }
+@container (min-width:960px){ .\@2xl\:ring-primary-600 { --say-color-ring: var(--say-color-primary-600); } }
+@container (min-width:320px){ .\@sm\:ring-primary-700 { --say-color-ring: var(--say-color-primary-700); } }
+@container (min-width:480px){ .\@md\:ring-primary-700 { --say-color-ring: var(--say-color-primary-700); } }
+@container (min-width:640px){ .\@lg\:ring-primary-700 { --say-color-ring: var(--say-color-primary-700); } }
+@container (min-width:800px){ .\@xl\:ring-primary-700 { --say-color-ring: var(--say-color-primary-700); } }
+@container (min-width:960px){ .\@2xl\:ring-primary-700 { --say-color-ring: var(--say-color-primary-700); } }
+@container (min-width:320px){ .\@sm\:ring-primary-800 { --say-color-ring: var(--say-color-primary-800); } }
+@container (min-width:480px){ .\@md\:ring-primary-800 { --say-color-ring: var(--say-color-primary-800); } }
+@container (min-width:640px){ .\@lg\:ring-primary-800 { --say-color-ring: var(--say-color-primary-800); } }
+@container (min-width:800px){ .\@xl\:ring-primary-800 { --say-color-ring: var(--say-color-primary-800); } }
+@container (min-width:960px){ .\@2xl\:ring-primary-800 { --say-color-ring: var(--say-color-primary-800); } }
+@container (min-width:320px){ .\@sm\:ring-primary-900 { --say-color-ring: var(--say-color-primary-900); } }
+@container (min-width:480px){ .\@md\:ring-primary-900 { --say-color-ring: var(--say-color-primary-900); } }
+@container (min-width:640px){ .\@lg\:ring-primary-900 { --say-color-ring: var(--say-color-primary-900); } }
+@container (min-width:800px){ .\@xl\:ring-primary-900 { --say-color-ring: var(--say-color-primary-900); } }
+@container (min-width:960px){ .\@2xl\:ring-primary-900 { --say-color-ring: var(--say-color-primary-900); } }
+@container (min-width:320px){ .\@sm\:ring-primary-950 { --say-color-ring: var(--say-color-primary-950); } }
+@container (min-width:480px){ .\@md\:ring-primary-950 { --say-color-ring: var(--say-color-primary-950); } }
+@container (min-width:640px){ .\@lg\:ring-primary-950 { --say-color-ring: var(--say-color-primary-950); } }
+@container (min-width:800px){ .\@xl\:ring-primary-950 { --say-color-ring: var(--say-color-primary-950); } }
+@container (min-width:960px){ .\@2xl\:ring-primary-950 { --say-color-ring: var(--say-color-primary-950); } }
+@container (min-width:320px){ .\@sm\:ring-white { --say-color-ring: #fff; } }
+@container (min-width:480px){ .\@md\:ring-white { --say-color-ring: #fff; } }
+@container (min-width:640px){ .\@lg\:ring-white { --say-color-ring: #fff; } }
+@container (min-width:800px){ .\@xl\:ring-white { --say-color-ring: #fff; } }
+@container (min-width:960px){ .\@2xl\:ring-white { --say-color-ring: #fff; } }
+@container (min-width:320px){ .\@sm\:ring-black { --say-color-ring: #000; } }
+@container (min-width:480px){ .\@md\:ring-black { --say-color-ring: #000; } }
+@container (min-width:640px){ .\@lg\:ring-black { --say-color-ring: #000; } }
+@container (min-width:800px){ .\@xl\:ring-black { --say-color-ring: #000; } }
+@container (min-width:960px){ .\@2xl\:ring-black { --say-color-ring: #000; } }
 @container (min-width:320px){ .\@sm\:ring-offset-0 { --say-tw-ring-offset-width:0px; } }
 @container (min-width:480px){ .\@md\:ring-offset-0 { --say-tw-ring-offset-width:0px; } }
 @container (min-width:640px){ .\@lg\:ring-offset-0 { --say-tw-ring-offset-width:0px; } }

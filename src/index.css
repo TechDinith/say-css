@@ -2,7 +2,7 @@
  * Say CSS — Core architecture
  * Layer order: later layers win without !important
  */
-@layer say.reset, say.tokens, say.base, say.utilities, say.components, say.variants, say.compat;
+@layer say.reset, say.tokens, say.base, say.components, say.utilities, say.variants, say.compat;
 
 @import "./reset.css" layer(say.reset);
 @import "./colors.css" layer(say.tokens);

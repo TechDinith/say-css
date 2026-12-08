@@ -138,6 +138,9 @@
     --say-color-destructive-foreground: #ffffff;
     --say-color-input: var(--say-color-border);
     --say-color-ring: var(--say-color-primary-500);
+    /* Links flip to a lighter primary in dark mode for AA contrast. */
+    --say-color-link: var(--say-color-primary-600);
+    --say-color-link-hover: var(--say-color-primary-700);
 
     /* ---------- Transitions ---------- */
     --say-duration-75: 75ms;
@@ -165,6 +168,8 @@
       --say-color-bg-muted: var(--say-color-neutral-800);
       --say-color-border: var(--say-color-neutral-800);
       --say-color-border-strong: var(--say-color-neutral-700);
+      --say-color-link: var(--say-color-primary-400);
+      --say-color-link-hover: var(--say-color-primary-300);
     }
   }
 
@@ -180,5 +185,7 @@
     --say-color-bg-muted: var(--say-color-neutral-800);
     --say-color-border: var(--say-color-neutral-800);
     --say-color-border-strong: var(--say-color-neutral-700);
+    --say-color-link: var(--say-color-primary-400);
+    --say-color-link-hover: var(--say-color-primary-300);
   }
 }

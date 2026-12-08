@@ -1,47 +1,81 @@
 {
   "name": "@say-css/core",
   "version": "0.1.0",
-  "description": "Say CSS — utility-first CSS library. Simple, fast, modern, zero-config.",
+  "description": "Say CSS - a modern, utility-first CSS library with 20+ OKLCH color scales, ready-made components, dark mode, container queries, and zero-config Vite support.",
   "type": "module",
   "main": "dist/say.css",
   "style": "dist/say.css",
+  "types": "./types/index.d.ts",
+  "sideEffects": [
+    "**/*.css"
+  ],
   "exports": {
-    ".": "./dist/say.css",
+    ".": {
+      "types": "./types/index.d.ts",
+      "style": "./dist/say.css",
+      "default": "./dist/say.css"
+    },
+    "./say.css": "./dist/say.css",
+    "./say.min.css": "./dist/say.min.css",
+    "./index.css": "./src/index.css",
+    "./reset.css": "./src/reset.css",
+    "./base.css": "./src/base.css",
+    "./colors.css": "./src/colors.css",
+    "./components.css": "./src/components.css",
+    "./tokens.css": "./src/tokens.css",
+    "./utilities.css": "./src/utilities.css",
     "./container-variants.css": "./src/container-variants.css",
     "./jit.css": "./src/jit.css",
-    "./components.css": "./src/components.css",
-    "./vite": "./plugins/vite.mjs"
+    "./vite": "./plugins/vite.mjs",
+    "./package.json": "./package.json"
   },
-  "types": "./types/index.d.ts",
   "files": [
     "dist",
     "src",
     "scripts",
     "plugins",
-    "types"
+    "types/index.d.ts"
   ],
   "scripts": {
     "build": "node scripts/build.mjs",
     "build:jit": "node scripts/jit.mjs",
     "gen:utilities": "node scripts/gen-utilities.mjs",
+    "gen:types": "node scripts/gen-types.mjs",
     "dev": "node scripts/build.mjs",
+    "prepublishOnly": "node scripts/build.mjs",
     "lint": "echo \"lint not yet implemented\""
   },
   "keywords": [
     "css",
+    "css-framework",
     "utility",
     "utility-first",
     "tailwind-alternative",
+    "design-system",
+    "components",
+    "oklch",
+    "dark-mode",
+    "container-queries",
     "say-css",
     "modern-css",
     "vite",
     "plugin"
   ],
-  "author": "",
+  "author": "Say CSS",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/say-css/say-css"
+    "url": "git+https://github.com/TechDinith/say-css.git"
+  },
+  "homepage": "https://github.com/TechDinith/say-css#readme",
+  "bugs": {
+    "url": "https://github.com/TechDinith/say-css/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
   },
   "devDependencies": {
     "lightningcss": "^1.33.0",

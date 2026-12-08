@@ -43,11 +43,12 @@
   }
 
   a {
-    color: var(--say-color-primary-600);
+    color: var(--say-color-link);
     text-decoration: none;
   }
 
   a:hover {
+    color: var(--say-color-link-hover);
     text-decoration: underline;
   }
 
