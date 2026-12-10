@@ -3,6 +3,17 @@ node_modules/
 *.log
 .vscode-test/
 coverage/
+
 # keep dist/ CSS bundles committed for drop-in usage
 !dist/
 !dist/*.css
+
+# AI / agent working files (keep local, not in repo)
+progress.md
+AGENTS.md
+CLAUDE.md
+PLAN.md
+.cursorrules
+.cursor/
+.claude/
+.opencode/
